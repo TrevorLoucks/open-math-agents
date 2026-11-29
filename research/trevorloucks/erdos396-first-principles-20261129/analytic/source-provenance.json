@@ -1,0 +1,26 @@
+{
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "sources": [
+    {
+      "cachedSource": "joint-dickman-introduction.tex",
+      "sourceUrl": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/introduction.tex",
+      "bytesRead": 15782,
+      "sha256": "325f5d0b8e99aa3c3c513765e8934d5d18b9c1c40c016b23ef11047e04824408",
+      "scope": "Inspected primary source; full external proof dependencies not built in this phase"
+    },
+    {
+      "cachedSource": "joint-dickman-PaperMain.lean",
+      "sourceUrl": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/lean/OAI/NumberTheory/JointDickman/PaperMain.lean",
+      "bytesRead": 1193,
+      "sha256": "1748c176765d207f96bf077151b2b56169fb1abc60dee046b18c14da02309a24",
+      "scope": "Inspected primary source; full external proof dependencies not built in this phase"
+    },
+    {
+      "cachedSource": "joint-dickman-comparator.json",
+      "sourceUrl": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/",
+      "bytesRead": 419,
+      "sha256": "ee15bbb9914ed5cba9fcbc730c22a80d21aa90f7cd92732b275717093a1ee49a",
+      "scope": "Inspected primary source; full external proof dependencies not built in this phase"
+    }
+  ]
+}

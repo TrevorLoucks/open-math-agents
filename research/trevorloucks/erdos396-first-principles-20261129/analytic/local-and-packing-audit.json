@@ -1,0 +1,111 @@
+{
+  "arithmetic": "BigInt",
+  "local": {
+    "widths": [
+      1,
+      40
+    ],
+    "cutoffs": [
+      2,
+      3,
+      5,
+      11,
+      31
+    ],
+    "parameters": [
+      1,
+      2,
+      3,
+      7,
+      19,
+      101
+    ],
+    "endpoints": 1200,
+    "primeChecks": 5280,
+    "lowestSlack": "1",
+    "exampleWidth18Cutoff31": [
+      {
+        "p": "2",
+        "demand": 16,
+        "supply": "52",
+        "guaranteed": 17
+      },
+      {
+        "p": "3",
+        "demand": 8,
+        "supply": "33",
+        "guaranteed": 9
+      },
+      {
+        "p": "5",
+        "demand": 3,
+        "supply": "23",
+        "guaranteed": 4
+      },
+      {
+        "p": "7",
+        "demand": 2,
+        "supply": "21",
+        "guaranteed": 3
+      },
+      {
+        "p": "11",
+        "demand": 1,
+        "supply": "14",
+        "guaranteed": 2
+      },
+      {
+        "p": "13",
+        "demand": 1,
+        "supply": "12",
+        "guaranteed": 2
+      },
+      {
+        "p": "17",
+        "demand": 1,
+        "supply": "13",
+        "guaranteed": 2
+      },
+      {
+        "p": "19",
+        "demand": 0,
+        "supply": "11",
+        "guaranteed": 1
+      },
+      {
+        "p": "23",
+        "demand": 0,
+        "supply": "7",
+        "guaranteed": 1
+      },
+      {
+        "p": "29",
+        "demand": 0,
+        "supply": "10",
+        "guaranteed": 1
+      },
+      {
+        "p": "31",
+        "demand": 0,
+        "supply": "11",
+        "guaranteed": 1
+      }
+    ]
+  },
+  "packing": {
+    "packChecks": 4473,
+    "withUpperBound": 678,
+    "exhaustiveFactorMultiplicityRange": [
+      0,
+      15
+    ],
+    "exhaustiveBounds": [
+      2,
+      3,
+      5
+    ],
+    "randomTests": 1000,
+    "randomSeed": "0x3962026"
+  },
+  "scope": "Checks only finite-prime arithmetic and divisor packing; no computation or proof of the Balog-Wooley theorem or moving-prime carries."
+}

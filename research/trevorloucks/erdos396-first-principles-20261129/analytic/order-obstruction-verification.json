@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "certificateRule": "full recursive Lucas primality criterion",
+  "prime": "271613602977153099649378586566681",
+  "certifiedPrimes": 26,
+  "modularChecks": 94,
+  "n": "5080205616336551365807863517421057612496829492637697081118927610489209772128075777",
+  "demand": 1,
+  "centralBinomialValuation": "0",
+  "digits": [
+    "0",
+    "46354474432876857191429500455534",
+    "68861782011251443"
+  ],
+  "order": 210,
+  "cyclotomicFactors": [
+    {
+      "index": 2,
+      "value": "7"
+    },
+    {
+      "index": 6,
+      "value": "31"
+    },
+    {
+      "index": 10,
+      "value": "1111"
+    },
+    {
+      "index": 14,
+      "value": "39991"
+    },
+    {
+      "index": 30,
+      "value": "1950271"
+    },
+    {
+      "index": 42,
+      "value": "2527867231"
+    },
+    {
+      "index": 70,
+      "value": "5527380987932078311"
+    },
+    {
+      "index": 210,
+      "value": "19336444009546506317138910956268587071"
+    }
+  ],
+  "universalFactorBound": "36703368217294125441230211032033660188801",
+  "universalBoundSquaredBelow2N": true
+}

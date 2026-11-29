@@ -1,0 +1,5 @@
+import PrimePowerWindowBarrier
+
+#print axioms Erdos396PrimePowerWindow.cofactor_lower_bound
+#print axioms Erdos396PrimePowerWindow.prime_power_square_bound
+#print axioms Erdos396PrimePowerWindow.prime_power_component_of_window

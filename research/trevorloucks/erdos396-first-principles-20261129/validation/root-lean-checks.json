@@ -1,0 +1,56 @@
+{
+  "scope": "Three new local Lean modules; analytic joint theorem not formalized; main conjecture remains open",
+  "date": "2026-11-29",
+  "formalConjecturesCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlibCommit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "4.33.1",
+  "checks": [
+    {
+      "source": "conditional/PeriodicCoefficientCarry.lean",
+      "check": "job-7bb4df9865c3b334914b75592505feb5",
+      "state": "completed",
+      "exitCode": 0,
+      "durationMs": 7930,
+      "publicTheoremsAudited": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Independent root compilation with warnings as errors and axiom audit"
+    },
+    {
+      "source": "fresh/SuccessorProductCounterexample.lean",
+      "check": "job-b3a05b4277115987c8f30206bb765090",
+      "state": "completed",
+      "exitCode": 0,
+      "durationMs": 11587,
+      "publicTheoremsAudited": 6,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Independent root compilation with warnings as errors and axiom audit"
+    },
+    {
+      "source": "lemmas/PrimePowerWindowBarrier.lean",
+      "check": "job-ca486993a3de3823cb579d11d2a6ee77",
+      "state": "completed",
+      "exitCode": 0,
+      "durationMs": 1147,
+      "publicTheoremsAudited": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Axiom audit after separate successful warnings-as-errors compilation"
+    }
+  ],
+  "primePowerCompilation": {
+    "job": "job-a1c80e8e0e29421ac6fb27d62312158c",
+    "exitCode": 0,
+    "durationMs": 1265
+  }
+}

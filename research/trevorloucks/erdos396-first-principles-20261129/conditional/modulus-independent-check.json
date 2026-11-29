@@ -1,0 +1,87 @@
+{
+  "claim": "Finite arithmetic checks, not a proof of arbitrary width or simultaneous prime values",
+  "rows": [
+    {
+      "B": "24",
+      "y": "23",
+      "s": "198",
+      "exponent": "8257",
+      "modulus": "279841",
+      "powerResidue": "104743",
+      "upperBandNumerators": [
+        "270271",
+        "148693"
+      ],
+      "bandDenominator": "279841",
+      "fullIntegerCheck": true,
+      "M_decimalDigits": 11397,
+      "plusRatio": 0.9658020089979668,
+      "minusRatio": 0.5313481584185306
+    },
+    {
+      "B": "120",
+      "y": "119",
+      "s": "5310",
+      "exponent": "1155847",
+      "modulus": "200533921",
+      "powerResidue": "75194911",
+      "upperBandNumerators": [
+        "199259191",
+        "101520445"
+      ],
+      "bandDenominator": "200533921"
+    },
+    {
+      "B": "840",
+      "y": "839",
+      "s": "263970",
+      "exponent": "405898132",
+      "modulus": "495504774241",
+      "powerResidue": "185814026371",
+      "upperBandNumerators": [
+        "495061302331",
+        "248194803145"
+      ],
+      "bandDenominator": "495504774241"
+    },
+    {
+      "B": "9240",
+      "y": "9239",
+      "s": "32009670",
+      "exponent": "542169123457",
+      "modulus": "7286179537892641",
+      "powerResidue": "2732317294700071",
+      "upperBandNumerators": [
+        "7285587999165631",
+        "3643681179634645"
+      ],
+      "bandDenominator": "7286179537892641"
+    },
+    {
+      "B": "120120",
+      "y": "120119",
+      "s": "5410715310",
+      "exponent": "1191535100603347",
+      "modulus": "208183752319476853921",
+      "powerResidue": "78068907114393104911",
+      "upperBandNumerators": [
+        "208182452449230449191",
+        "104093176008341970445"
+      ],
+      "bandDenominator": "208183752319476853921"
+    },
+    {
+      "B": "2042040",
+      "y": "2042039",
+      "s": "1563721229070",
+      "exponent": "5854162065436292107",
+      "modulus": "17388260140411478783905441",
+      "powerResidue": "6520597552652740822735471",
+      "upperBandNumerators": [
+        "17388253754048881558084231",
+        "8694136456562081732857645"
+      ],
+      "bandDenominator": "17388260140411478783905441"
+    }
+  ]
+}

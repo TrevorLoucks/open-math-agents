@@ -1,0 +1,16 @@
+{
+  "record_type": "observed_result_summary_not_executor_receipt",
+  "provenance": "Python body copied verbatim from the already-executed tool command; stdout recovered from that original execution log. Checks were not rerun when saving these files.",
+  "observed_execution_id": "job-7db2421dafb9fd40a1febc2262ebef65",
+  "observed_exit_code": 0,
+  "original_stdout": "{'exact_truncated_demand_cases': 45, 'simple_root_branch_bijection_and_count_cases': 48, 'nonlinear_repeated_root_bound_cases': 72, 'all_passed': True}\n",
+  "observed_results": {
+    "exact_truncated_demand_cases": 45,
+    "simple_root_branch_bijection_and_count_cases": 48,
+    "nonlinear_repeated_root_bound_cases": 72,
+    "all_passed": true
+  },
+  "script_file": "independent-count-checks.py",
+  "script_sha256": "bdb28350f65bce8c8e680d317f0519858f6e84bca08457a260f2504e3cdbea54",
+  "original_stdout_sha256": "895ba0ef4dfa79fd3e06182dc3012319c00cf20cfa0842eaca300fbb93482a03"
+}

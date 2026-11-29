@@ -1,0 +1,25 @@
+{
+  "scope": "Written algebraic follow-up, finite exact base independently checked; no proof of Erdos 396 or arbitrary disjoint exponents",
+  "files": {
+    "pure-cyclotomic-lifting.md": {
+      "bytes": 13459,
+      "sha256": "6515fbe0555d68de2a2330cb7c94aa4c076eecf3fc0a90ad91def16e7d4d97bf"
+    },
+    "cyclotomic-extension.ts": {
+      "bytes": 1640,
+      "sha256": "dbb07b18784b7a82a5f564f993b902b1a1532ea2811f99ed5d422d9acbf825ac"
+    },
+    "cyclotomic-extension.json": {
+      "bytes": 6056,
+      "sha256": "0f1a56817883b8a445d75d1b43a2ae2ce5786236cd1463833a7d062d08a8576f"
+    },
+    "cyclotomic-extension-audit.ts": {
+      "bytes": 1699,
+      "sha256": "0b8e7c74209006416baef31875561e5c7df776469906eb8b16e648e4f6761504"
+    },
+    "cyclotomic-extension-audit.json": {
+      "bytes": 2252,
+      "sha256": "b9c60bef0e28f3a2dc48ef1d55827c3553f2a90084b67a401e519439b1517e47"
+    }
+  }
+}

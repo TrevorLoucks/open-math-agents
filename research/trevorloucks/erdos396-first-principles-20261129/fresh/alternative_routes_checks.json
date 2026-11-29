@@ -1,0 +1,64 @@
+{
+  "logIdentityCases": 825,
+  "denominatorPrimeChecks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "firstRecurrenceFailure": {
+    "m": 988,
+    "n": 977132,
+    "start": [
+      {
+        "p": 2,
+        "e": 2,
+        "valuation": 7
+      },
+      {
+        "p": 13,
+        "e": 1,
+        "valuation": 1
+      },
+      {
+        "p": 19,
+        "e": 1,
+        "valuation": 1
+      }
+    ],
+    "rejects": [
+      {
+        "p": 23,
+        "e": 1,
+        "valuation": 0,
+        "digitsLittleEndian": [
+          0,
+          3,
+          7,
+          11,
+          3
+        ]
+      },
+      {
+        "p": 43,
+        "e": 1,
+        "valuation": 0,
+        "digitsLittleEndian": [
+          0,
+          20,
+          12,
+          12
+        ]
+      }
+    ]
+  },
+  "independentCarryCases": 45000,
+  "negativeCoefficientCases": 24
+}

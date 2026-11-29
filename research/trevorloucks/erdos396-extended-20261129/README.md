@@ -253,3 +253,5 @@ Primary sources used in the investigation:
 - [Pomerance, Remarks on the middle binomial coefficient](https://math.dartmouth.edu/~carlp/binomint.pdf): its upward-product conclusion does not establish the descending-product question.
 
 Additional attribution: the Lucas/modular-exponentiation helpers in the larger finite Aurifeuillian example are adapted from @Salofe's accepted length-18 witness proof, as recorded in that Lean file.
+
+Follow-up: [first-principles construction and all five directions](../erdos396-first-principles-20261129/README.md) gives a joint smoothness/growing-prime partial theorem, three further checked Lean modules, and the exact remaining gaps. Erdős 396 remains open.

@@ -1,0 +1,19 @@
+{
+  "scope": "Byte provenance for whitespace-only publication changes; no mathematical text changed",
+  "changes": [
+    {
+      "path": "JOINT_CONSTRUCTION.md",
+      "reviewedSourceSha256": "9b8bbe848e1054e1c1996502eb6514cf3a079ffcaa7705c43f749ed385c7d8c4",
+      "publishedSourceSha256": "43b2140959d363bf1925ba6a3fa85867450d8773c60fc5691e5d112633f4b88b",
+      "transformation": "Remove only redundant final LF bytes; retain one terminal LF",
+      "removedBytes": 1
+    },
+    {
+      "path": "witnesses/README.md",
+      "reviewedSourceSha256": "27166094e36e03e59312cff325b76a66f1b07ec5434662894d6c1e50230b53cc",
+      "publishedSourceSha256": "ddfb399c191a2d2ceece53db1bfee2b9e6ce7671e15573f5e0d6509fdc0fc4ff",
+      "transformation": "Remove only redundant final LF bytes; retain one terminal LF",
+      "removedBytes": 1
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Independent mathematical review of JOINT_CONSTRUCTION.md",
+  "reviewed_on": "2026-11-29",
+  "reviewer": {
+    "role": "first-principles research agent",
+    "agent": "/root/first_principles",
+    "signing_scope": "Role-signed internal mathematical review; not an external peer-review or Lean verification claim."
+  },
+  "source": {
+    "path": "/home/trevor/Work/left-to-solve/open-math-agents/.oma/research/first-principles-20261129/JOINT_CONSTRUCTION.md",
+    "sha256": "9b8bbe848e1054e1c1996502eb6514cf3a079ffcaa7705c43f749ed385c7d8c4",
+    "initial_full_review_sha256": "ae55aa9ed2cf0999ab830933f51abda1d3f96e12d9f7b544c99b9a19e9a0e2fa",
+    "final_edit_verification": "The final two inserted derivations were reread. Reversing exactly those edits reproduces the SHA-256 of the fully reviewed initial file."
+  },
+  "verdict": "PASS: the written joint theorem and the quantitative lower count follow from the cited moving-prime reduction and the displayed construction. No unresolved mathematical defect identified in this review.",
+  "checks": [
+    {
+      "item": "Finite-prime surplus",
+      "finding": "Q contains each prime p≤B0 exactly once, so v_p(M)=v_p(w!)+1. M>w since Q≥2 and w!≥w. For j≤w, v_p(j)≤v_p(w!), and n≡−1 mod M gives v_p(n+1−j)=v_p(j). The initial v_p(w!)+1 digits equal p−1 and all carry. Thus strict surplus holds for the whole product and survives every parameter substitution."
+    },
+    {
+      "item": "CRT integrality",
+      "finding": "For each prime ell in the finite support M·product(b_i), pairwise coprimality of the gamma_i makes the congruences for E_ell compatible. Adding a multiple of D allows E_ell≥max(0,max_i(v_ell(b_i)−v_ell(M))). Therefore every exponent E_ell+v_ell(M)−v_ell(b_i) is nonnegative and divisible by gamma_i. Primes outside the finite support have exponent zero. Hence C is a positive integer and every MC/b_i is an integer gamma_i-th power."
+    },
+    {
+      "item": "Uniform family smoothness",
+      "finding": "For odd gamma_i, X^gamma_i+1=product_{d|gamma_i} Phi_{2d}(X). Squarefreeness of gamma_i gives phi(d)≤phi(gamma_i), so all displayed factor degrees are <eta D. Each fixed integer factor value is O(t^(eta D)); eta<epsilon absorbs constants because F(t) asymptotic to MC t^D. The finitely many primes in the b_i are eventually below F(t)^epsilon. No irreducibility of displayed compositions is assumed."
+    },
+    {
+      "item": "Squarefree shifted fibers and progression",
+      "finding": "F−i=MC t^D+b_i has b_i>0, so it is coprime to its derivative over Q. Distinct fibers differ by nonzero constants. The fixed invertible affine substitution preserves squarefreeness, degree and eventual smoothness. The congruence F(t)≡−1 mod M is automatic for every integer t, hence is retained."
+    },
+    {
+      "item": "Positive surviving parameter count",
+      "finding": "Choose J≥2 with J·2^J>16wD. Then Dw S(J,1)<1/4. The limsup estimate implies, for every sufficiently large integer T, fewer than 3T/8 bad parameters in [1,T]. The upper half contains at least T/2 integers, so at least T/8 survive. This uses full valuation demand, not squarefree numerical values."
+    },
+    {
+      "item": "Exponent and cutoff",
+      "finding": "Since w≥1, choose any gamma_i. The chain 1/D≤1/gamma_i≤phi(gamma_i)/gamma_i<eta≤epsilon/2 implies 0<alpha=1/(2DJ)<epsilon. On [T/2,T], G(u)≤K T^D eventually, hence G(u)^alpha≤K^alpha T^(1/(2J))≤T^(1/J) for large T. All primes p≤n^alpha are therefore covered."
+    },
+    {
+      "item": "Quantitative endpoint count",
+      "finding": "Take K>0 with G(u)≤K u^D eventually and T=floor((X/K)^(1/D)). Every upper-half survivor then gives n≤X, and for large X, T≥(X/K)^(1/D)/2. Eventual strict monotonicity makes these endpoints distinct. At least T/8≥X^(1/D)/(16K^(1/D)) endpoints result. Thus c=1/(16K^(1/D)) is safe for all sufficiently large X, not just a subsequence."
+    },
+    {
+      "item": "Remaining gap and quantifiers",
+      "finding": "Every family coefficient, exponent, progression and J is fixed before the parameter limit. The result leaves possible unpaid primes in (n^alpha,n^epsilon]. Rebuilding the family for smaller epsilon changes D,J,alpha. The construction does not establish Erdős 396 or positive natural density in endpoints."
+    }
+  ],
+  "ford_konyagin_overlap": {
+    "source_url": "https://www.ford126.web.illinois.edu/wwwpapers/binomial.pdf",
+    "location": "Proposition 1, section 2 (Small prime factors), page 5 of the author manuscript dated January 24, 2025",
+    "statement": "For fixed ell∈N and 0<delta≤1, write n=A_n B_n with P+(A_n)≤x^delta<P−(B_n). The proposition bounds #{n≤x:A_n^ell does not divide binom(2n,n)} by O_ell(x exp(−1/(300 ell delta))).",
+    "precise_overlap": "The digit-tail exclusion of small-prime failures, including their full exponents, is already present there for the single-row linear parametrization, even for higher demand ell·v_p(n). The present proof uses the same kind of ingredient and extends its implementation through fixed polynomial root branches, a finite-prime correcting progression, and a whole consecutive window. It does not reprove their difficult large-prime density machinery, does not establish priority for the small-prime mechanism, and makes no priority claim for the joint construction."
+  },
+  "proof_status": {
+    "joint_theorem": "Written analytic argument, not Lean formalized.",
+    "dependencies": "Relies on fresh/moving_prime_reduction.md for the analytic parameter-count theorem; exact tests are supporting checks, not substitutes for its proof.",
+    "lean_scope": "The separately checked Lean files certify narrower identities and counterexamples only."
+  }
+}

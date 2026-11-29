@@ -1,0 +1,35 @@
+{
+  "source": "JOINT_CONSTRUCTION.md",
+  "source_sha256": "9b8bbe848e1054e1c1996502eb6514cf3a079ffcaa7705c43f749ed385c7d8c4",
+  "reviewer": "asymptotic_reframe",
+  "date": "2026-11-29",
+  "status": "endorsed_written_argument",
+  "mathematical_corrections_required": false,
+  "lean_verified_joint_theorem": false,
+  "erdos396_solved": false,
+  "checks": [
+    "prime-by-prime coefficient CRT",
+    "uniform eventual row smoothness",
+    "squarefree and coprime shifted fibers",
+    "fixed AP and degree preservation",
+    "full valuation counting input",
+    "safe wD factor bound",
+    "positive interval count",
+    "endpoint cutoff conversion",
+    "alpha strictly less than epsilon",
+    "c X^(1/D) endpoint count",
+    "fixed quantifier order",
+    "remaining moving-prime gap"
+  ],
+  "alpha_epsilon_justification": "Dmax >= 2 and Dmax < eta D <= epsilon D/2 give epsilon > 4/D; alpha = 1/(2DJ) <= 1/(4D).",
+  "analytic_input": {
+    "path": "fresh/moving_prime_reduction.md",
+    "sha256": "71dc2804aee1d575e49152ec8526b296d7f9bfadda32fd2c3f95c65c92d95459",
+    "assurance": "written theorem; separately reviewed; not Lean formalized"
+  },
+  "review_note": "analytic/joint-construction-review.md",
+  "final_additions_reviewed": [
+    "explicit alpha < epsilon inequality",
+    "safe c=1/(16 K^(1/D)) endpoint count constant"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "scope": "Three new Lean modules and thirteen public theorem audits; joint analytic theorem is not formalized",
+  "checkedAt": "2026-11-29T21:57:57.988Z",
+  "pins": {
+    "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "toolchain": "leanprover/lean4:v4.33.1"
+  },
+  "sourceHashes": [
+    {
+      "name": "PrimePowerOffsets",
+      "source": "../erdos396-20261129/PrimePowerOffsets.lean",
+      "dependency": true,
+      "sha256": "c6a323ebb2e98e69bc9ed201428ce295bf23a1abfd0c3d0fffcbd0676ed85604",
+      "stagedSha256": "c6a323ebb2e98e69bc9ed201428ce295bf23a1abfd0c3d0fffcbd0676ed85604"
+    },
+    {
+      "name": "PeriodicCoefficientCarry",
+      "source": "conditional/PeriodicCoefficientCarry.lean",
+      "dependency": false,
+      "sha256": "55ea247b761c4f9adc38bed813a60f2dbd6522ae11c5bd5d759835d1417c831a",
+      "stagedSha256": "55ea247b761c4f9adc38bed813a60f2dbd6522ae11c5bd5d759835d1417c831a"
+    },
+    {
+      "name": "SuccessorProductCounterexample",
+      "source": "fresh/SuccessorProductCounterexample.lean",
+      "dependency": false,
+      "sha256": "87941501eedde2e4630c7999e398569cb864d432da796329f870d45a9b776b3d",
+      "stagedSha256": "87941501eedde2e4630c7999e398569cb864d432da796329f870d45a9b776b3d"
+    },
+    {
+      "name": "PrimePowerWindowBarrier",
+      "source": "lemmas/PrimePowerWindowBarrier.lean",
+      "dependency": false,
+      "sha256": "ab73a29a47c7448dd214b3f11df6e3c279ca0562e574a50bf3274dbd008b293f",
+      "stagedSha256": "ba0a4a2f7c75a31f86ab23c6995290c41068565827d523af1e0bbbc7f2ad2a78"
+    }
+  ],
+  "checks": [
+    {
+      "module": "PrimePowerOffsets",
+      "exitCode": 0,
+      "durationMs": 3488
+    },
+    {
+      "module": "PeriodicCoefficientCarry",
+      "exitCode": 0,
+      "durationMs": 10045
+    },
+    {
+      "module": "SuccessorProductCounterexample",
+      "exitCode": 0,
+      "durationMs": 3377
+    },
+    {
+      "module": "PrimePowerWindowBarrier",
+      "exitCode": 0,
+      "durationMs": 1250
+    }
+  ],
+  "audit": {
+    "durationMs": 3050,
+    "theorems": [
+      {
+        "theorem": "Erdos396PeriodicCoefficient.carry_of_inverse_period",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PeriodicCoefficient.carry_of_divisible_perturbation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PeriodicCoefficient.finite_periodic_carries",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PeriodicCoefficient.prime_power_dvd_of_periodic_coefficient",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.starting_value_good",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.rejecting_valuation_23",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.rejecting_valuation_43",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.transformed_value_bad",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.recurrence_counterexample",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396SuccessorProduct.recurrence_not_preserving",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PrimePowerWindow.cofactor_lower_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PrimePowerWindow.prime_power_square_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "theorem": "Erdos396PrimePowerWindow.prime_power_component_of_window",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  "allPassed": true
+}

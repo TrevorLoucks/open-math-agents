@@ -1,0 +1,6 @@
+import PeriodicCoefficientCarry
+
+#print axioms Erdos396PeriodicCoefficient.carry_of_inverse_period
+#print axioms Erdos396PeriodicCoefficient.carry_of_divisible_perturbation
+#print axioms Erdos396PeriodicCoefficient.finite_periodic_carries
+#print axioms Erdos396PeriodicCoefficient.prime_power_dvd_of_periodic_coefficient

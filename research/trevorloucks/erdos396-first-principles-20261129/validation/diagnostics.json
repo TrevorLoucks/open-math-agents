@@ -1,0 +1,168 @@
+{
+  "scope": "Bounded reproducible diagnostics; finite checks do not prove analytic limits or Erdős 396",
+  "checkedAt": "2026-11-29T21:57:21.006Z",
+  "runtime": "v26.3.0",
+  "bun": "1.4.4",
+  "checks": [
+    {
+      "script": "fresh/small_prime_counts.ts",
+      "output": "fresh/small_prime_counts_results.json",
+      "mode": "file",
+      "sourceSha256": "d195037ae22152fd5a634e135a6de6cb3abb9ec114261fd5c087ce5b169205a7",
+      "referenceSha256": "01bc305641d1597636dd880fa36217e524dabc45ea6b13cbfb44f759c31513a1",
+      "exitCode": 0,
+      "durationMs": 59,
+      "result": "passed"
+    },
+    {
+      "script": "fresh/alternative_routes_checks.ts",
+      "output": "fresh/alternative_routes_checks.json",
+      "mode": "file",
+      "sourceSha256": "840da5404b8f2a098a82e0f788abc0eb3a16fba9557d3fe3f913cd4f30e29137",
+      "referenceSha256": "b2c0d00f33c2c9e87620e0b27426634eaec1197e9251e01005cc9d9cfc71dbbf",
+      "exitCode": 0,
+      "durationMs": 15,
+      "result": "passed"
+    },
+    {
+      "script": "fresh/split_cubic_search.ts",
+      "args": [
+        "800"
+      ],
+      "output": "fresh/split_cubic_search_800.json",
+      "mode": "file",
+      "sourceSha256": "d7e059c8447b4bba70895f1ffebec94562137cb446489b7f9b0c212f078f4f5f",
+      "referenceSha256": "e28b2b8dd5d6ed6806b16a4f07ff33361832c0342ef25a35867c1dc1f2062d33",
+      "exitCode": 0,
+      "durationMs": 177,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/composite-conductor.ts",
+      "output": "conditional/composite-conductor.json",
+      "mode": "stdout",
+      "sourceSha256": "60cb7325cd04ef3c8d5d8e900fa7f3f34b38f5c6f7e3ef29b236943d62c38ad3",
+      "referenceSha256": "43c3d42d602af1062c98c053e5f9cebe3393d64a727ef74f5d8401377af04e5b",
+      "exitCode": 0,
+      "durationMs": 78,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/composite-conductor.ts",
+      "args": [
+        "--coefficients"
+      ],
+      "output": "conditional/coefficient-bands.json",
+      "mode": "stdout",
+      "sourceSha256": "60cb7325cd04ef3c8d5d8e900fa7f3f34b38f5c6f7e3ef29b236943d62c38ad3",
+      "referenceSha256": "4245be5341e9982a74299c45ee0ba50a5ca0344fd2266844009c7eb40cfc118b",
+      "exitCode": 0,
+      "durationMs": 1240,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/composite-conductor.ts",
+      "args": [
+        "--search"
+      ],
+      "output": "conditional/composite-coefficient-search.json",
+      "mode": "stdout",
+      "sourceSha256": "60cb7325cd04ef3c8d5d8e900fa7f3f34b38f5c6f7e3ef29b236943d62c38ad3",
+      "referenceSha256": "1d0727e74e5072a79601cb8f14a8989fd1efb89dcc98638041fe1a8cd3436f63",
+      "exitCode": 0,
+      "durationMs": 2663,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/coefficient-band-audit.ts",
+      "output": "conditional/coefficient-band-audit.json",
+      "mode": "stdout",
+      "sourceSha256": "35081b1d01d8667521f93143fe685a8d3cbd42885dddae4e7e4ec2293516690d",
+      "referenceSha256": "1b6187dbb35b801943ab9bf2cdddd3360ca6cb30cd2d634c8b5b5a89d88f00ff",
+      "exitCode": 0,
+      "durationMs": 57,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/modulus-independent-check.ts",
+      "output": "conditional/modulus-independent-check.json",
+      "mode": "file",
+      "sourceSha256": "2ca51d0b739d82eb691cd9f39b6bb80a090af4b839a2268dad51a3fa86a0096a",
+      "referenceSha256": "cf28fc2563ad0b132c2d1fa7c18a43b6ddd933897c8e08c6e82a570ad724de7b",
+      "exitCode": 0,
+      "durationMs": 5,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/cyclotomic-extension.ts",
+      "output": "conditional/cyclotomic-extension.json",
+      "mode": "stdout",
+      "sourceSha256": "dbb07b18784b7a82a5f564f993b902b1a1532ea2811f99ed5d422d9acbf825ac",
+      "referenceSha256": "0f1a56817883b8a445d75d1b43a2ae2ce5786236cd1463833a7d062d08a8576f",
+      "exitCode": 0,
+      "durationMs": 25,
+      "result": "passed"
+    },
+    {
+      "script": "conditional/cyclotomic-extension-audit.ts",
+      "output": "conditional/cyclotomic-extension-audit.json",
+      "mode": "stdout",
+      "sourceSha256": "0b8e7c74209006416baef31875561e5c7df776469906eb8b16e648e4f6761504",
+      "referenceSha256": "b9c60bef0e28f3a2dc48ef1d55827c3553f2a90084b67a401e519439b1517e47",
+      "exitCode": 0,
+      "durationMs": 8,
+      "result": "passed"
+    },
+    {
+      "script": "analytic/audit-local-and-packing.ts",
+      "output": "analytic/local-and-packing-audit.json",
+      "mode": "stdout",
+      "sourceSha256": "f103cd5388b608f642b407c211abbb1aa7409fd62ef8d48749de7ca748d69af3",
+      "referenceSha256": "fe8dbe93baa83c9827d1edf04a16c2a39b1d6ef96dc0b6e2697d70371fb7d4cf",
+      "exitCode": 0,
+      "durationMs": 28,
+      "result": "passed"
+    },
+    {
+      "script": "analytic/verify-order-obstruction.ts",
+      "output": "analytic/order-obstruction-verification.json",
+      "mode": "stdout",
+      "sourceSha256": "c51a846f552458c80f077c9801df6e1a851bc52636249823f2beb59328f7eb35",
+      "referenceSha256": "129ae7f0b47a94a0e6ea53f3c43b419124b4ca7035b3fd366ddc9e0f4f3c58bd",
+      "exitCode": 0,
+      "durationMs": 5,
+      "result": "passed"
+    },
+    {
+      "script": "analytic/cyclotomic-remainder-probe.ts",
+      "output": "analytic/cyclotomic-remainder-probe.json",
+      "mode": "stdout",
+      "sourceSha256": "c7d4456d8cb3c79707f5a3724e49956e82a72a97289450ab9cdf0f0c81a35de8",
+      "referenceSha256": "9bf4c2311eae16e232510c6e17493f8d4e938e1f308285371a845fe6e73711d2",
+      "exitCode": 0,
+      "durationMs": 2160,
+      "result": "passed"
+    },
+    {
+      "script": "witnesses/profile-witnesses.ts",
+      "output": "witnesses/profiles.json",
+      "mode": "file",
+      "sourceSha256": "08ab8234e4f9b0d052ab5e07757f1e7683d04b8b1014010838786df8b9621128",
+      "referenceSha256": "d57237a8b67791c5a00c3fa5575a8a6fd0b4cc077fcaceed2f54258179639ff1",
+      "exitCode": 0,
+      "durationMs": 10,
+      "result": "passed"
+    },
+    {
+      "script": "witnesses/quadratic-structure.ts",
+      "output": "witnesses/quadratic-structure.json",
+      "mode": "file",
+      "sourceSha256": "0a38ce8cfb0181709ab62fbaa1c0f22cf0db1f625905d1f17d5d8a8145b6117b",
+      "referenceSha256": "457ca82f659969e7fa5458f183bd93294d2a2f8795b56da3f50270985a3795ea",
+      "exitCode": 0,
+      "durationMs": 5,
+      "result": "passed"
+    }
+  ],
+  "allPassed": true
+}

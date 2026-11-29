@@ -1,0 +1,1448 @@
+{
+  "scope": "Finite exact polynomial identities and quotient-band tests, not a theorem for arbitrary conductors",
+  "rows": [
+    {
+      "d": 3,
+      "primeFactors": [
+        3
+      ],
+      "degree": 2,
+      "totientRatio": [
+        2,
+        3
+      ],
+      "identityChecked": true,
+      "quotientDegree": 2,
+      "remainderDegree": 3,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 3,
+          "M": 28,
+          "u": "16",
+          "v": "20",
+          "a": 3,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 28,
+          "u": "20",
+          "v": "16",
+          "a": 3,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 364,
+          "u": "216",
+          "v": "184",
+          "a": 3,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 28,
+          "u": "16",
+          "v": "20",
+          "a": 3,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 28,
+          "u": "20",
+          "v": "16",
+          "a": 3,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 364,
+          "u": "216",
+          "v": "184",
+          "a": 3,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 3,
+      "reducedA": "18",
+      "reducedB": "18",
+      "Adivd2": "2",
+      "Bdivd2": "2"
+    },
+    {
+      "d": 7,
+      "primeFactors": [
+        7
+      ],
+      "degree": 6,
+      "totientRatio": [
+        6,
+        7
+      ],
+      "identityChecked": true,
+      "quotientDegree": 2,
+      "remainderDegree": 11,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 88,
+          "u": "60",
+          "v": "48",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 172,
+          "u": "96",
+          "v": "100",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 9,
+          "M": 568,
+          "u": "412",
+          "v": "352",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 88,
+          "u": "60",
+          "v": "48",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 172,
+          "u": "96",
+          "v": "100",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 568,
+          "u": "412",
+          "v": "352",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 424,
+          "u": "328",
+          "v": "292",
+          "a": 7,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 10,
+      "reducedA": "98",
+      "reducedB": "98",
+      "Adivd2": "2",
+      "Bdivd2": "2"
+    },
+    {
+      "d": 11,
+      "primeFactors": [
+        11
+      ],
+      "degree": 10,
+      "totientRatio": [
+        10,
+        11
+      ],
+      "identityChecked": true,
+      "quotientDegree": 2,
+      "remainderDegree": 19,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 7,
+          "M": 36,
+          "u": "28",
+          "v": "24",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 108,
+          "u": "100",
+          "v": "60",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 180,
+          "u": "136",
+          "v": "168",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 892,
+          "u": "636",
+          "v": "740",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 36,
+          "u": "24",
+          "v": "28",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 148,
+          "u": "92",
+          "v": "96",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 444,
+          "u": "240",
+          "v": "244",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 2476,
+          "u": "1396",
+          "v": "1564",
+          "a": 11,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 7,
+          "M": 36,
+          "u": "28",
+          "v": "24",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 108,
+          "u": "100",
+          "v": "60",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 180,
+          "u": "136",
+          "v": "168",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 892,
+          "u": "636",
+          "v": "740",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 36,
+          "u": "24",
+          "v": "28",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 148,
+          "u": "92",
+          "v": "96",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 444,
+          "u": "240",
+          "v": "244",
+          "a": 11,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 2476,
+          "u": "1396",
+          "v": "1564",
+          "a": 11,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 8,
+      "reducedA": "242",
+      "reducedB": "242",
+      "Adivd2": "2",
+      "Bdivd2": "2"
+    },
+    {
+      "d": 15,
+      "primeFactors": [
+        3,
+        5
+      ],
+      "degree": 8,
+      "totientRatio": [
+        8,
+        15
+      ],
+      "identityChecked": true,
+      "quotientDegree": 14,
+      "remainderDegree": 15,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 9,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 9,
+          "M": 64,
+          "u": "36",
+          "v": "0",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 76,
+          "u": "64",
+          "v": "56",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 304,
+          "u": "292",
+          "v": "208",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 13,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 15,
+          "M": 844,
+          "u": "608",
+          "v": "740",
+          "a": 15,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 9,
+          "M": 64,
+          "u": "36",
+          "v": "0",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 76,
+          "u": "64",
+          "v": "56",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 304,
+          "u": "292",
+          "v": "208",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 844,
+          "u": "608",
+          "v": "740",
+          "a": 15,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 8,
+      "reducedA": "4050",
+      "reducedB": "14850",
+      "Adivd2": "18",
+      "Bdivd2": "66"
+    },
+    {
+      "d": 35,
+      "primeFactors": [
+        5,
+        7
+      ],
+      "degree": 24,
+      "totientRatio": [
+        24,
+        35
+      ],
+      "identityChecked": true,
+      "quotientDegree": 22,
+      "remainderDegree": 47,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 3,
+          "M": 316,
+          "u": "216",
+          "v": "200",
+          "a": 35,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 52,
+          "u": "40",
+          "v": "0",
+          "a": 35,
+          "lowerHalf": false
+        },
+        {
+          "y": 11,
+          "M": 1412,
+          "u": "1332",
+          "v": "1016",
+          "a": 35,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 316,
+          "u": "216",
+          "v": "200",
+          "a": 35,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 1412,
+          "u": "1332",
+          "v": "1016",
+          "a": 35,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 3,
+      "reducedA": "316050",
+      "reducedB": "1619450",
+      "Adivd2": "258",
+      "Bdivd2": "1322"
+    },
+    {
+      "d": 39,
+      "primeFactors": [
+        3,
+        13
+      ],
+      "degree": 24,
+      "totientRatio": [
+        24,
+        39
+      ],
+      "identityChecked": true,
+      "quotientDegree": 30,
+      "remainderDegree": 47,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 3,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 88,
+          "u": "60",
+          "v": "48",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 352,
+          "u": "324",
+          "v": "224",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 488,
+          "u": "360",
+          "v": "428",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 976,
+          "u": "848",
+          "v": "916",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 9,
+          "M": 3160,
+          "u": "2120",
+          "v": "2028",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 88,
+          "u": "60",
+          "v": "48",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 352,
+          "u": "324",
+          "v": "224",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 488,
+          "u": "360",
+          "v": "428",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 976,
+          "u": "848",
+          "v": "916",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 3160,
+          "u": "2120",
+          "v": "2028",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 80,
+          "u": "68",
+          "v": "0",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 944,
+          "u": "548",
+          "v": "592",
+          "a": 39,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 4388,
+          "u": "4040",
+          "v": "3624",
+          "a": 39,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 13,
+      "reducedA": "5648994",
+      "reducedB": "36586134",
+      "Adivd2": "3714",
+      "Bdivd2": "24054"
+    },
+    {
+      "d": 55,
+      "primeFactors": [
+        5,
+        11
+      ],
+      "degree": 40,
+      "totientRatio": [
+        40,
+        55
+      ],
+      "identityChecked": true,
+      "quotientDegree": 30,
+      "remainderDegree": 79,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 28,
+          "u": "16",
+          "v": "0",
+          "a": 27,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 496,
+          "u": "356",
+          "v": "256",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 32,
+          "u": "16",
+          "v": "20",
+          "a": 23,
+          "lowerHalf": false
+        },
+        {
+          "y": 7,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 7,
+          "M": 2696,
+          "u": "2100",
+          "v": "1440",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 2228,
+          "u": "2024",
+          "v": "1124",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 496,
+          "u": "356",
+          "v": "256",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 2696,
+          "u": "2100",
+          "v": "1440",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 2228,
+          "u": "2024",
+          "v": "1124",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 512,
+          "u": "308",
+          "v": "272",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 13,
+          "M": 1328,
+          "u": "1104",
+          "v": "724",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 13,
+          "M": 2324,
+          "u": "2100",
+          "v": "1388",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 476,
+          "u": "380",
+          "v": "252",
+          "a": 55,
+          "lowerHalf": true
+        },
+        {
+          "y": 15,
+          "M": 1768,
+          "u": "1196",
+          "v": "1680",
+          "a": 55,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 18,
+      "reducedA": "418569250",
+      "reducedB": "2805330550",
+      "Adivd2": "138370",
+      "Bdivd2": "927382"
+    },
+    {
+      "d": 87,
+      "primeFactors": [
+        3,
+        29
+      ],
+      "degree": 56,
+      "totientRatio": [
+        56,
+        87
+      ],
+      "identityChecked": true,
+      "quotientDegree": 62,
+      "remainderDegree": 111,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 196,
+          "u": "140",
+          "v": "152",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 392,
+          "u": "336",
+          "v": "348",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 128,
+          "u": "84",
+          "v": "112",
+          "a": 87,
+          "lowerHalf": false
+        },
+        {
+          "y": 7,
+          "M": 52,
+          "u": "40",
+          "v": "36",
+          "a": 35,
+          "lowerHalf": false
+        },
+        {
+          "y": 7,
+          "M": 328,
+          "u": "168",
+          "v": "220",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 196,
+          "u": "140",
+          "v": "152",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 392,
+          "u": "336",
+          "v": "348",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 328,
+          "u": "168",
+          "v": "220",
+          "a": 87,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 376,
+          "u": "224",
+          "v": "220",
+          "a": 87,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 12,
+      "reducedA": "2492819874",
+      "reducedB": "41660578314",
+      "Adivd2": "329346",
+      "Bdivd2": "5504106"
+    },
+    {
+      "d": 95,
+      "primeFactors": [
+        5,
+        19
+      ],
+      "degree": 72,
+      "totientRatio": [
+        72,
+        95
+      ],
+      "identityChecked": true,
+      "quotientDegree": 46,
+      "remainderDegree": 143,
+      "leadingRSign": -1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 12,
+          "u": "0",
+          "v": "8",
+          "a": 11,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 48,
+          "u": "36",
+          "v": "32",
+          "a": 47,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 8,
+          "u": "0",
+          "v": "4",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 856,
+          "u": "656",
+          "v": "540",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 216,
+          "u": "188",
+          "v": "144",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 264,
+          "u": "212",
+          "v": "192",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 792,
+          "u": "476",
+          "v": "720",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 2376,
+          "u": "1268",
+          "v": "2304",
+          "a": 95,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 856,
+          "u": "656",
+          "v": "540",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 216,
+          "u": "188",
+          "v": "144",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 264,
+          "u": "212",
+          "v": "192",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 792,
+          "u": "476",
+          "v": "720",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 2376,
+          "u": "1268",
+          "v": "2304",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 388,
+          "u": "296",
+          "v": "232",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 1164,
+          "u": "684",
+          "v": "620",
+          "a": 95,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 1552,
+          "u": "1072",
+          "v": "1396",
+          "a": 95,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 21,
+      "reducedA": "-4271478350",
+      "reducedB": "-111575407150",
+      "Adivd2": "-473294",
+      "Bdivd2": "-12362926"
+    },
+    {
+      "d": 119,
+      "primeFactors": [
+        7,
+        17
+      ],
+      "degree": 96,
+      "totientRatio": [
+        96,
+        119
+      ],
+      "identityChecked": true,
+      "quotientDegree": 46,
+      "remainderDegree": 191,
+      "leadingRSign": 1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 40,
+          "u": "20",
+          "v": "0",
+          "a": 39,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 60,
+          "u": "40",
+          "v": "40",
+          "a": 59,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 1072,
+          "u": "664",
+          "v": "700",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 8,
+          "u": "4",
+          "v": "0",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 48,
+          "u": "28",
+          "v": "40",
+          "a": 23,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 372,
+          "u": "364",
+          "v": "304",
+          "a": 119,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 3,
+          "M": 16,
+          "u": "8",
+          "v": "12",
+          "a": 7,
+          "lowerHalf": true
+        },
+        {
+          "y": 3,
+          "M": 1072,
+          "u": "664",
+          "v": "700",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 48,
+          "u": "28",
+          "v": "40",
+          "a": 23,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 372,
+          "u": "364",
+          "v": "304",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 992,
+          "u": "860",
+          "v": "552",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 5,
+          "M": 2976,
+          "u": "1852",
+          "v": "2536",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 1944,
+          "u": "1384",
+          "v": "1540",
+          "a": 119,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 964,
+          "u": "564",
+          "v": "800",
+          "a": 119,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 28,
+      "reducedA": "5511036370",
+      "reducedB": "15409008930",
+      "Adivd2": "389170",
+      "Bdivd2": "1088130"
+    },
+    {
+      "d": 143,
+      "primeFactors": [
+        11,
+        13
+      ],
+      "degree": 120,
+      "totientRatio": [
+        120,
+        143
+      ],
+      "identityChecked": true,
+      "quotientDegree": 46,
+      "remainderDegree": 239,
+      "leadingRSign": -1,
+      "integralQuotients": true,
+      "goodBandExamples": [
+        {
+          "y": 1,
+          "M": 8,
+          "u": "0",
+          "v": "4",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 12,
+          "u": "8",
+          "v": "8",
+          "a": 11,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 36,
+          "u": "20",
+          "v": "32",
+          "a": 35,
+          "lowerHalf": false
+        },
+        {
+          "y": 1,
+          "M": 72,
+          "u": "56",
+          "v": "68",
+          "a": 71,
+          "lowerHalf": false
+        },
+        {
+          "y": 3,
+          "M": 56,
+          "u": "44",
+          "v": "32",
+          "a": 31,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 8,
+          "u": "0",
+          "v": "4",
+          "a": 7,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 12,
+          "u": "8",
+          "v": "8",
+          "a": 11,
+          "lowerHalf": false
+        },
+        {
+          "y": 5,
+          "M": 3576,
+          "u": "2720",
+          "v": "2540",
+          "a": 143,
+          "lowerHalf": true
+        }
+      ],
+      "goodBandExamplesWithLowerCoefficient": [
+        {
+          "y": 5,
+          "M": 3576,
+          "u": "2720",
+          "v": "2540",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 292,
+          "u": "156",
+          "v": "172",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 876,
+          "u": "740",
+          "v": "464",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 7,
+          "M": 2336,
+          "u": "1908",
+          "v": "1632",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 9,
+          "M": 32,
+          "u": "0",
+          "v": "20",
+          "a": 15,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 412,
+          "u": "344",
+          "v": "244",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 824,
+          "u": "756",
+          "v": "656",
+          "a": 143,
+          "lowerHalf": true
+        },
+        {
+          "y": 11,
+          "M": 2884,
+          "u": "1992",
+          "v": "1892",
+          "a": 143,
+          "lowerHalf": true
+        }
+      ],
+      "countGoodBands": 24,
+      "reducedA": "-5344081908022",
+      "reducedB": "-37584768483834",
+      "Adivd2": "-261337078",
+      "Bdivd2": "-1837975866"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "scope": "Independent exact finite algebraic checks, no main divisibility witnesses or prime polynomial values",
+  "out": [
+    {
+      "M": 72,
+      "y": 13,
+      "a": 23,
+      "L": 4,
+      "startIndex": 12,
+      "pairwiseCoprime": true,
+      "totientSupport": true,
+      "allStrictBands": true,
+      "rows": [
+        {
+          "d": 887,
+          "primeFactors": [
+            887
+          ],
+          "h": 1,
+          "u": "52",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 959,
+          "primeFactors": [
+            7,
+            137
+          ],
+          "h": 143,
+          "u": "64",
+          "v": "60",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 1031,
+          "primeFactors": [
+            1031
+          ],
+          "h": 1,
+          "u": "52",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 1103,
+          "primeFactors": [
+            1103
+          ],
+          "h": 1,
+          "u": "52",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        }
+      ]
+    },
+    {
+      "M": 72,
+      "y": 13,
+      "a": 23,
+      "L": 4,
+      "startIndex": 197,
+      "pairwiseCoprime": true,
+      "totientSupport": true,
+      "allStrictBands": true,
+      "rows": [
+        {
+          "d": 14207,
+          "primeFactors": [
+            14207
+          ],
+          "h": 1,
+          "u": "52",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 14279,
+          "primeFactors": [
+            109,
+            131
+          ],
+          "h": 239,
+          "u": "56",
+          "v": "60",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 14351,
+          "primeFactors": [
+            113,
+            127
+          ],
+          "h": 239,
+          "u": "68",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 14423,
+          "primeFactors": [
+            14423
+          ],
+          "h": 1,
+          "u": "52",
+          "v": "48",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        }
+      ]
+    },
+    {
+      "M": 360,
+      "y": 61,
+      "a": 119,
+      "L": 5,
+      "startIndex": 15,
+      "pairwiseCoprime": true,
+      "totientSupport": true,
+      "allStrictBands": true,
+      "rows": [
+        {
+          "d": 5519,
+          "primeFactors": [
+            5519
+          ],
+          "h": 1,
+          "u": "244",
+          "v": "240",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 5879,
+          "primeFactors": [
+            5879
+          ],
+          "h": 1,
+          "u": "244",
+          "v": "240",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 6239,
+          "primeFactors": [
+            17,
+            367
+          ],
+          "h": 383,
+          "u": "320",
+          "v": "252",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 6599,
+          "primeFactors": [
+            6599
+          ],
+          "h": 1,
+          "u": "244",
+          "v": "240",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        },
+        {
+          "d": 6959,
+          "primeFactors": [
+            6959
+          ],
+          "h": 1,
+          "u": "244",
+          "v": "240",
+          "method": "Newton Gauss coefficients plus ordinary long division modulo M",
+          "match": true
+        }
+      ]
+    }
+  ]
+}

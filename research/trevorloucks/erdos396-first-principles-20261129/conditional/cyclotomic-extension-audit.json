@@ -1,0 +1,125 @@
+{
+  "scope": "Independent exact polynomial division for the finite base and two failures of uniform H positivity",
+  "base": [
+    {
+      "e": 1,
+      "phi": 1,
+      "H": {
+        "degree": 0,
+        "leadingCoefficient": "1"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 2,
+        "leadingCoefficient": "-13530"
+      }
+    },
+    {
+      "e": 3,
+      "phi": 2,
+      "H": {
+        "degree": 1,
+        "leadingCoefficient": "3"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 5,
+        "leadingCoefficient": "-4455"
+      }
+    },
+    {
+      "e": 5,
+      "phi": 4,
+      "H": {
+        "degree": 2,
+        "leadingCoefficient": "1"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 10,
+        "leadingCoefficient": "-528"
+      }
+    },
+    {
+      "e": 11,
+      "phi": 10,
+      "H": {
+        "degree": 2,
+        "leadingCoefficient": "1"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 22,
+        "leadingCoefficient": "-105"
+      }
+    },
+    {
+      "e": 15,
+      "phi": 8,
+      "H": {
+        "degree": 7,
+        "leadingCoefficient": "18"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 23,
+        "leadingCoefficient": "-990"
+      }
+    },
+    {
+      "e": 33,
+      "phi": 20,
+      "H": {
+        "degree": 15,
+        "leadingCoefficient": "3"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 55,
+        "leadingCoefficient": "-30"
+      }
+    },
+    {
+      "e": 55,
+      "phi": 40,
+      "H": {
+        "degree": 30,
+        "leadingCoefficient": "1"
+      },
+      "j": 3,
+      "remainderOfX165Plus1": {
+        "degree": 110,
+        "leadingCoefficient": "-3"
+      }
+    },
+    {
+      "e": 165,
+      "phi": 80,
+      "H": {
+        "degree": 79,
+        "leadingCoefficient": "96"
+      },
+      "j": 2,
+      "remainderOfX165Plus1": {
+        "degree": 159,
+        "leadingCoefficient": "-1"
+      }
+    }
+  ],
+  "failedUniformH": [
+    {
+      "e": 195,
+      "H": {
+        "degree": 95,
+        "leadingCoefficient": "-558"
+      }
+    },
+    {
+      "e": 385,
+      "H": {
+        "degree": 238,
+        "leadingCoefficient": "-6"
+      }
+    }
+  ]
+}

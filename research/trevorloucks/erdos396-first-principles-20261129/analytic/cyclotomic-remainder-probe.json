@@ -1,0 +1,1489 @@
+[
+  {
+    "gamma": 3,
+    "d": 3,
+    "cyclotomicIndex": 6,
+    "degree": 2,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 5,
+    "d": 5,
+    "cyclotomicIndex": 10,
+    "degree": 4,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 7,
+    "d": 7,
+    "cyclotomicIndex": 14,
+    "degree": 6,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 15,
+    "d": 15,
+    "cyclotomicIndex": 30,
+    "degree": 8,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 21,
+    "d": 21,
+    "cyclotomicIndex": 42,
+    "degree": 12,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 35,
+    "d": 35,
+    "cyclotomicIndex": 70,
+    "degree": 24,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 105,
+    "d": 1,
+    "cyclotomicIndex": 2,
+    "degree": 1,
+    "maximumCarryLevel": 105,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 103,
+        "firstInversePower": 1,
+        "firstCoefficient": "105"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 102,
+        "firstInversePower": 1,
+        "firstCoefficient": "-5460"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 101,
+        "firstInversePower": 1,
+        "firstCoefficient": "187460"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 100,
+        "firstInversePower": 1,
+        "firstCoefficient": "-4780230"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 99,
+        "firstInversePower": 1,
+        "firstCoefficient": "96560646"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 98,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1609344100"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 97,
+        "firstInversePower": 1,
+        "firstCoefficient": "22760723700"
+      },
+      {
+        "j": 9,
+        "polynomialPartDegree": 96,
+        "firstInversePower": 1,
+        "firstCoefficient": "-278818865325"
+      },
+      {
+        "j": 10,
+        "polynomialPartDegree": 95,
+        "firstInversePower": 1,
+        "firstCoefficient": "3005047770725"
+      },
+      {
+        "j": 11,
+        "polynomialPartDegree": 94,
+        "firstInversePower": 1,
+        "firstCoefficient": "-28848458598960"
+      },
+      {
+        "j": 12,
+        "polynomialPartDegree": 93,
+        "firstInversePower": 1,
+        "firstCoefficient": "249145778809200"
+      },
+      {
+        "j": 13,
+        "polynomialPartDegree": 92,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1951641934005400"
+      },
+      {
+        "j": 14,
+        "polynomialPartDegree": 91,
+        "firstInversePower": 1,
+        "firstCoefficient": "13961746143269400"
+      },
+      {
+        "j": 15,
+        "polynomialPartDegree": 90,
+        "firstInversePower": 1,
+        "firstCoefficient": "-91748617512913200"
+      },
+      {
+        "j": 16,
+        "polynomialPartDegree": 89,
+        "firstInversePower": 1,
+        "firstCoefficient": "556608279578340080"
+      },
+      {
+        "j": 17,
+        "polynomialPartDegree": 88,
+        "firstInversePower": 1,
+        "firstCoefficient": "-3130921572628162950"
+      },
+      {
+        "j": 18,
+        "polynomialPartDegree": 87,
+        "firstInversePower": 1,
+        "firstCoefficient": "16391295291994500150"
+      },
+      {
+        "j": 19,
+        "polynomialPartDegree": 86,
+        "firstInversePower": 1,
+        "firstCoefficient": "-80135221427528667400"
+      },
+      {
+        "j": 20,
+        "polynomialPartDegree": 85,
+        "firstInversePower": 1,
+        "firstCoefficient": "366934961273420740200"
+      },
+      {
+        "j": 21,
+        "polynomialPartDegree": 84,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1577820333475709182860"
+      },
+      {
+        "j": 22,
+        "polynomialPartDegree": 83,
+        "firstInversePower": 1,
+        "firstCoefficient": "6386415635496918121100"
+      },
+      {
+        "j": 23,
+        "polynomialPartDegree": 82,
+        "firstInversePower": 1,
+        "firstCoefficient": "-24384496062806414644200"
+      },
+      {
+        "j": 24,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 1,
+        "firstCoefficient": "87996224922301409368200"
+      },
+      {
+        "j": 25,
+        "polynomialPartDegree": 80,
+        "firstInversePower": 1,
+        "firstCoefficient": "-300653768484529815341350"
+      },
+      {
+        "j": 26,
+        "polynomialPartDegree": 79,
+        "firstInversePower": 1,
+        "firstCoefficient": "974118209889876601705974"
+      },
+      {
+        "j": 27,
+        "polynomialPartDegree": 78,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2997286799661158774479920"
+      },
+      {
+        "j": 28,
+        "polynomialPartDegree": 77,
+        "firstInversePower": 1,
+        "firstCoefficient": "8769839154564131229033840"
+      },
+      {
+        "j": 29,
+        "polynomialPartDegree": 76,
+        "firstInversePower": 1,
+        "firstCoefficient": "-24430266216285794138022840"
+      },
+      {
+        "j": 30,
+        "polynomialPartDegree": 75,
+        "firstInversePower": 1,
+        "firstCoefficient": "64866568919103660297508920"
+      },
+      {
+        "j": 31,
+        "polynomialPartDegree": 74,
+        "firstInversePower": 1,
+        "firstCoefficient": "-164328641261729272753689264"
+      },
+      {
+        "j": 32,
+        "polynomialPartDegree": 73,
+        "firstInversePower": 1,
+        "firstCoefficient": "397569293375151466339570800"
+      },
+      {
+        "j": 33,
+        "polynomialPartDegree": 72,
+        "firstInversePower": 1,
+        "firstCoefficient": "-919378990930037765910257475"
+      },
+      {
+        "j": 34,
+        "polynomialPartDegree": 71,
+        "firstInversePower": 1,
+        "firstCoefficient": "2033777767814932027619660475"
+      },
+      {
+        "j": 35,
+        "polynomialPartDegree": 70,
+        "firstInversePower": 1,
+        "firstCoefficient": "-4306823508313973705547516300"
+      },
+      {
+        "j": 36,
+        "polynomialPartDegree": 69,
+        "firstInversePower": 1,
+        "firstCoefficient": "8736699116865489516967818780"
+      },
+      {
+        "j": 37,
+        "polynomialPartDegree": 68,
+        "firstInversePower": 1,
+        "firstCoefficient": "-16988026060571785171881869850"
+      },
+      {
+        "j": 38,
+        "polynomialPartDegree": 67,
+        "firstInversePower": 1,
+        "firstCoefficient": "31680372923769004779995919450"
+      },
+      {
+        "j": 39,
+        "polynomialPartDegree": 66,
+        "firstInversePower": 1,
+        "firstCoefficient": "-56691193653060324343150592700"
+      },
+      {
+        "j": 40,
+        "polynomialPartDegree": 65,
+        "firstInversePower": 1,
+        "firstCoefficient": "97392563455257480281822813100"
+      },
+      {
+        "j": 41,
+        "polynomialPartDegree": 64,
+        "firstInversePower": 1,
+        "firstCoefficient": "-160697729701174842465007641615"
+      },
+      {
+        "j": 42,
+        "polynomialPartDegree": 63,
+        "firstInversePower": 1,
+        "firstCoefficient": "254764693428691823420134065975"
+      },
+      {
+        "j": 43,
+        "polynomialPartDegree": 62,
+        "firstInversePower": 1,
+        "firstCoefficient": "-388212866177054207116394767200"
+      },
+      {
+        "j": 44,
+        "polynomialPartDegree": 61,
+        "firstInversePower": 1,
+        "firstCoefficient": "568776989980335233682159775200"
+      },
+      {
+        "j": 45,
+        "polynomialPartDegree": 60,
+        "firstInversePower": 1,
+        "firstCoefficient": "-801458485881381465643043319600"
+      },
+      {
+        "j": 46,
+        "polynomialPartDegree": 59,
+        "firstInversePower": 1,
+        "firstCoefficient": "1086421503083650431205014277680"
+      },
+      {
+        "j": 47,
+        "polynomialPartDegree": 58,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1417071525761283171136975144800"
+      },
+      {
+        "j": 48,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "1778877021700334193554926245600"
+      },
+      {
+        "j": 49,
+        "polynomialPartDegree": 56,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2149476401221237150545535880100"
+      },
+      {
+        "j": 50,
+        "polynomialPartDegree": 55,
+        "firstInversePower": 1,
+        "firstCoefficient": "2500411323869602399614194799300"
+      },
+      {
+        "j": 51,
+        "polynomialPartDegree": 54,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2800460682733954687567898175216"
+      },
+      {
+        "j": 52,
+        "polynomialPartDegree": 53,
+        "firstInversePower": 1,
+        "firstCoefficient": "3020104657850343290514399992880"
+      },
+      {
+        "j": 53,
+        "polynomialPartDegree": 52,
+        "firstInversePower": 1,
+        "firstCoefficient": "-3136262529306125724764953838760"
+      },
+      {
+        "j": 54,
+        "polynomialPartDegree": 51,
+        "firstInversePower": 1,
+        "firstCoefficient": "3136262529306125724764953838760"
+      },
+      {
+        "j": 55,
+        "polynomialPartDegree": 50,
+        "firstInversePower": 1,
+        "firstCoefficient": "-3020104657850343290514399992880"
+      },
+      {
+        "j": 56,
+        "polynomialPartDegree": 49,
+        "firstInversePower": 1,
+        "firstCoefficient": "2800460682733954687567898175216"
+      },
+      {
+        "j": 57,
+        "polynomialPartDegree": 48,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2500411323869602399614194799300"
+      },
+      {
+        "j": 58,
+        "polynomialPartDegree": 47,
+        "firstInversePower": 1,
+        "firstCoefficient": "2149476401221237150545535880100"
+      },
+      {
+        "j": 59,
+        "polynomialPartDegree": 46,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1778877021700334193554926245600"
+      },
+      {
+        "j": 60,
+        "polynomialPartDegree": 45,
+        "firstInversePower": 1,
+        "firstCoefficient": "1417071525761283171136975144800"
+      },
+      {
+        "j": 61,
+        "polynomialPartDegree": 44,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1086421503083650431205014277680"
+      },
+      {
+        "j": 62,
+        "polynomialPartDegree": 43,
+        "firstInversePower": 1,
+        "firstCoefficient": "801458485881381465643043319600"
+      },
+      {
+        "j": 63,
+        "polynomialPartDegree": 42,
+        "firstInversePower": 1,
+        "firstCoefficient": "-568776989980335233682159775200"
+      },
+      {
+        "j": 64,
+        "polynomialPartDegree": 41,
+        "firstInversePower": 1,
+        "firstCoefficient": "388212866177054207116394767200"
+      },
+      {
+        "j": 65,
+        "polynomialPartDegree": 40,
+        "firstInversePower": 1,
+        "firstCoefficient": "-254764693428691823420134065975"
+      },
+      {
+        "j": 66,
+        "polynomialPartDegree": 39,
+        "firstInversePower": 1,
+        "firstCoefficient": "160697729701174842465007641615"
+      },
+      {
+        "j": 67,
+        "polynomialPartDegree": 38,
+        "firstInversePower": 1,
+        "firstCoefficient": "-97392563455257480281822813100"
+      },
+      {
+        "j": 68,
+        "polynomialPartDegree": 37,
+        "firstInversePower": 1,
+        "firstCoefficient": "56691193653060324343150592700"
+      },
+      {
+        "j": 69,
+        "polynomialPartDegree": 36,
+        "firstInversePower": 1,
+        "firstCoefficient": "-31680372923769004779995919450"
+      },
+      {
+        "j": 70,
+        "polynomialPartDegree": 35,
+        "firstInversePower": 1,
+        "firstCoefficient": "16988026060571785171881869850"
+      },
+      {
+        "j": 71,
+        "polynomialPartDegree": 34,
+        "firstInversePower": 1,
+        "firstCoefficient": "-8736699116865489516967818780"
+      },
+      {
+        "j": 72,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "4306823508313973705547516300"
+      },
+      {
+        "j": 73,
+        "polynomialPartDegree": 32,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2033777767814932027619660475"
+      },
+      {
+        "j": 74,
+        "polynomialPartDegree": 31,
+        "firstInversePower": 1,
+        "firstCoefficient": "919378990930037765910257475"
+      },
+      {
+        "j": 75,
+        "polynomialPartDegree": 30,
+        "firstInversePower": 1,
+        "firstCoefficient": "-397569293375151466339570800"
+      },
+      {
+        "j": 76,
+        "polynomialPartDegree": 29,
+        "firstInversePower": 1,
+        "firstCoefficient": "164328641261729272753689264"
+      },
+      {
+        "j": 77,
+        "polynomialPartDegree": 28,
+        "firstInversePower": 1,
+        "firstCoefficient": "-64866568919103660297508920"
+      },
+      {
+        "j": 78,
+        "polynomialPartDegree": 27,
+        "firstInversePower": 1,
+        "firstCoefficient": "24430266216285794138022840"
+      },
+      {
+        "j": 79,
+        "polynomialPartDegree": 26,
+        "firstInversePower": 1,
+        "firstCoefficient": "-8769839154564131229033840"
+      },
+      {
+        "j": 80,
+        "polynomialPartDegree": 25,
+        "firstInversePower": 1,
+        "firstCoefficient": "2997286799661158774479920"
+      },
+      {
+        "j": 81,
+        "polynomialPartDegree": 24,
+        "firstInversePower": 1,
+        "firstCoefficient": "-974118209889876601705974"
+      },
+      {
+        "j": 82,
+        "polynomialPartDegree": 23,
+        "firstInversePower": 1,
+        "firstCoefficient": "300653768484529815341350"
+      },
+      {
+        "j": 83,
+        "polynomialPartDegree": 22,
+        "firstInversePower": 1,
+        "firstCoefficient": "-87996224922301409368200"
+      },
+      {
+        "j": 84,
+        "polynomialPartDegree": 21,
+        "firstInversePower": 1,
+        "firstCoefficient": "24384496062806414644200"
+      },
+      {
+        "j": 85,
+        "polynomialPartDegree": 20,
+        "firstInversePower": 1,
+        "firstCoefficient": "-6386415635496918121100"
+      },
+      {
+        "j": 86,
+        "polynomialPartDegree": 19,
+        "firstInversePower": 1,
+        "firstCoefficient": "1577820333475709182860"
+      },
+      {
+        "j": 87,
+        "polynomialPartDegree": 18,
+        "firstInversePower": 1,
+        "firstCoefficient": "-366934961273420740200"
+      },
+      {
+        "j": 88,
+        "polynomialPartDegree": 17,
+        "firstInversePower": 1,
+        "firstCoefficient": "80135221427528667400"
+      },
+      {
+        "j": 89,
+        "polynomialPartDegree": 16,
+        "firstInversePower": 1,
+        "firstCoefficient": "-16391295291994500150"
+      },
+      {
+        "j": 90,
+        "polynomialPartDegree": 15,
+        "firstInversePower": 1,
+        "firstCoefficient": "3130921572628162950"
+      },
+      {
+        "j": 91,
+        "polynomialPartDegree": 14,
+        "firstInversePower": 1,
+        "firstCoefficient": "-556608279578340080"
+      },
+      {
+        "j": 92,
+        "polynomialPartDegree": 13,
+        "firstInversePower": 1,
+        "firstCoefficient": "91748617512913200"
+      },
+      {
+        "j": 93,
+        "polynomialPartDegree": 12,
+        "firstInversePower": 1,
+        "firstCoefficient": "-13961746143269400"
+      },
+      {
+        "j": 94,
+        "polynomialPartDegree": 11,
+        "firstInversePower": 1,
+        "firstCoefficient": "1951641934005400"
+      },
+      {
+        "j": 95,
+        "polynomialPartDegree": 10,
+        "firstInversePower": 1,
+        "firstCoefficient": "-249145778809200"
+      },
+      {
+        "j": 96,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "28848458598960"
+      },
+      {
+        "j": 97,
+        "polynomialPartDegree": 8,
+        "firstInversePower": 1,
+        "firstCoefficient": "-3005047770725"
+      },
+      {
+        "j": 98,
+        "polynomialPartDegree": 7,
+        "firstInversePower": 1,
+        "firstCoefficient": "278818865325"
+      },
+      {
+        "j": 99,
+        "polynomialPartDegree": 6,
+        "firstInversePower": 1,
+        "firstCoefficient": "-22760723700"
+      },
+      {
+        "j": 100,
+        "polynomialPartDegree": 5,
+        "firstInversePower": 1,
+        "firstCoefficient": "1609344100"
+      },
+      {
+        "j": 101,
+        "polynomialPartDegree": 4,
+        "firstInversePower": 1,
+        "firstCoefficient": "-96560646"
+      },
+      {
+        "j": 102,
+        "polynomialPartDegree": 3,
+        "firstInversePower": 1,
+        "firstCoefficient": "4780230"
+      },
+      {
+        "j": 103,
+        "polynomialPartDegree": 2,
+        "firstInversePower": 1,
+        "firstCoefficient": "-187460"
+      },
+      {
+        "j": 104,
+        "polynomialPartDegree": 1,
+        "firstInversePower": 1,
+        "firstCoefficient": "5460"
+      },
+      {
+        "j": 105,
+        "polynomialPartDegree": 0,
+        "firstInversePower": 1,
+        "firstCoefficient": "-105"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 3,
+    "cyclotomicIndex": 6,
+    "degree": 2,
+    "maximumCarryLevel": 52,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 101,
+        "firstInversePower": 1,
+        "firstCoefficient": "35"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 99,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1785"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 97,
+        "firstInversePower": 1,
+        "firstCoefficient": "39270"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 95,
+        "firstInversePower": 1,
+        "firstCoefficient": "-464695"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 93,
+        "firstInversePower": 1,
+        "firstCoefficient": "2607528"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 91,
+        "firstInversePower": 1,
+        "firstCoefficient": "6817272"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 89,
+        "firstInversePower": 1,
+        "firstCoefficient": "-268888048"
+      },
+      {
+        "j": 9,
+        "polynomialPartDegree": 87,
+        "firstInversePower": 1,
+        "firstCoefficient": "2618041140"
+      },
+      {
+        "j": 10,
+        "polynomialPartDegree": 85,
+        "firstInversePower": 1,
+        "firstCoefficient": "-14948607960"
+      },
+      {
+        "j": 11,
+        "polynomialPartDegree": 83,
+        "firstInversePower": 1,
+        "firstCoefficient": "50335722008"
+      },
+      {
+        "j": 12,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 1,
+        "firstCoefficient": "-39519637248"
+      },
+      {
+        "j": 13,
+        "polynomialPartDegree": 79,
+        "firstInversePower": 1,
+        "firstCoefficient": "-627140594808"
+      },
+      {
+        "j": 14,
+        "polynomialPartDegree": 77,
+        "firstInversePower": 1,
+        "firstCoefficient": "4243315780200"
+      },
+      {
+        "j": 15,
+        "polynomialPartDegree": 75,
+        "firstInversePower": 1,
+        "firstCoefficient": "-15169745022840"
+      },
+      {
+        "j": 16,
+        "polynomialPartDegree": 73,
+        "firstInversePower": 1,
+        "firstCoefficient": "32024726893440"
+      },
+      {
+        "j": 17,
+        "polynomialPartDegree": 71,
+        "firstInversePower": 1,
+        "firstCoefficient": "-18680001774090"
+      },
+      {
+        "j": 18,
+        "polynomialPartDegree": 69,
+        "firstInversePower": 1,
+        "firstCoefficient": "-138385648251090"
+      },
+      {
+        "j": 19,
+        "polynomialPartDegree": 67,
+        "firstInversePower": 1,
+        "firstCoefficient": "601185225491550"
+      },
+      {
+        "j": 20,
+        "polynomialPartDegree": 65,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1320844822565100"
+      },
+      {
+        "j": 21,
+        "polynomialPartDegree": 63,
+        "firstInversePower": 1,
+        "firstCoefficient": "1559902987572930"
+      },
+      {
+        "j": 22,
+        "polynomialPartDegree": 61,
+        "firstInversePower": 1,
+        "firstCoefficient": "213619009366620"
+      },
+      {
+        "j": 23,
+        "polynomialPartDegree": 59,
+        "firstInversePower": 1,
+        "firstCoefficient": "-5075183775285780"
+      },
+      {
+        "j": 24,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "11162770587961200"
+      },
+      {
+        "j": 25,
+        "polynomialPartDegree": 55,
+        "firstInversePower": 1,
+        "firstCoefficient": "-12716724282005250"
+      },
+      {
+        "j": 26,
+        "polynomialPartDegree": 53,
+        "firstInversePower": 1,
+        "firstCoefficient": "4083378298654746"
+      },
+      {
+        "j": 27,
+        "polynomialPartDegree": 51,
+        "firstInversePower": 1,
+        "firstCoefficient": "12861464440111434"
+      },
+      {
+        "j": 28,
+        "polynomialPartDegree": 49,
+        "firstInversePower": 1,
+        "firstCoefficient": "-26349846426291276"
+      },
+      {
+        "j": 29,
+        "polynomialPartDegree": 47,
+        "firstInversePower": 1,
+        "firstCoefficient": "23858325458574810"
+      },
+      {
+        "j": 30,
+        "polynomialPartDegree": 45,
+        "firstInversePower": 1,
+        "firstCoefficient": "-5584051912100760"
+      },
+      {
+        "j": 31,
+        "polynomialPartDegree": 43,
+        "firstInversePower": 1,
+        "firstCoefficient": "-13797416335227336"
+      },
+      {
+        "j": 32,
+        "polynomialPartDegree": 41,
+        "firstInversePower": 1,
+        "firstCoefficient": "19424015746917936"
+      },
+      {
+        "j": 33,
+        "polynomialPartDegree": 39,
+        "firstInversePower": 1,
+        "firstCoefficient": "-10652271221968299"
+      },
+      {
+        "j": 34,
+        "polynomialPartDegree": 37,
+        "firstInversePower": 1,
+        "firstCoefficient": "-981845541675180"
+      },
+      {
+        "j": 35,
+        "polynomialPartDegree": 35,
+        "firstInversePower": 1,
+        "firstCoefficient": "5726208301260720"
+      },
+      {
+        "j": 36,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "-3703461158716956"
+      },
+      {
+        "j": 37,
+        "polynomialPartDegree": 31,
+        "firstInversePower": 1,
+        "firstCoefficient": "423072777290436"
+      },
+      {
+        "j": 38,
+        "polynomialPartDegree": 29,
+        "firstInversePower": 1,
+        "firstCoefficient": "807361261549206"
+      },
+      {
+        "j": 39,
+        "polynomialPartDegree": 27,
+        "firstInversePower": 1,
+        "firstCoefficient": "-481933616796450"
+      },
+      {
+        "j": 40,
+        "polynomialPartDegree": 25,
+        "firstInversePower": 1,
+        "firstCoefficient": "35611592903880"
+      },
+      {
+        "j": 41,
+        "polynomialPartDegree": 23,
+        "firstInversePower": 1,
+        "firstCoefficient": "65980284053005"
+      },
+      {
+        "j": 42,
+        "polynomialPartDegree": 21,
+        "firstInversePower": 1,
+        "firstCoefficient": "-22406811044205"
+      },
+      {
+        "j": 43,
+        "polynomialPartDegree": 19,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2426530434405"
+      },
+      {
+        "j": 44,
+        "polynomialPartDegree": 17,
+        "firstInversePower": 1,
+        "firstCoefficient": "2268054261550"
+      },
+      {
+        "j": 45,
+        "polynomialPartDegree": 15,
+        "firstInversePower": 1,
+        "firstCoefficient": "-43734044025"
+      },
+      {
+        "j": 46,
+        "polynomialPartDegree": 13,
+        "firstInversePower": 1,
+        "firstCoefficient": "-115219379520"
+      },
+      {
+        "j": 47,
+        "polynomialPartDegree": 11,
+        "firstInversePower": 1,
+        "firstCoefficient": "20358520"
+      },
+      {
+        "j": 48,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "3234405720"
+      },
+      {
+        "j": 49,
+        "polynomialPartDegree": 7,
+        "firstInversePower": 1,
+        "firstCoefficient": "358981350"
+      },
+      {
+        "j": 50,
+        "polynomialPartDegree": 5,
+        "firstInversePower": 1,
+        "firstCoefficient": "14911975"
+      },
+      {
+        "j": 51,
+        "polynomialPartDegree": 3,
+        "firstInversePower": 1,
+        "firstCoefficient": "247299"
+      },
+      {
+        "j": 52,
+        "polynomialPartDegree": 1,
+        "firstInversePower": 1,
+        "firstCoefficient": "1326"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 5,
+    "cyclotomicIndex": 10,
+    "degree": 4,
+    "maximumCarryLevel": 26,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 97,
+        "firstInversePower": 3,
+        "firstCoefficient": "21"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 93,
+        "firstInversePower": 2,
+        "firstCoefficient": "-210"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 89,
+        "firstInversePower": 1,
+        "firstCoefficient": "1330"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 85,
+        "firstInversePower": 1,
+        "firstCoefficient": "-29925"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 1,
+        "firstCoefficient": "305235"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 77,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1899240"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 73,
+        "firstInversePower": 1,
+        "firstCoefficient": "8139600"
+      },
+      {
+        "j": 9,
+        "polynomialPartDegree": 69,
+        "firstInversePower": 1,
+        "firstCoefficient": "-25319970"
+      },
+      {
+        "j": 10,
+        "polynomialPartDegree": 65,
+        "firstInversePower": 1,
+        "firstCoefficient": "56751100"
+      },
+      {
+        "j": 11,
+        "polynomialPartDegree": 61,
+        "firstInversePower": 1,
+        "firstCoefficient": "-80830750"
+      },
+      {
+        "j": 12,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "19399380"
+      },
+      {
+        "j": 13,
+        "polynomialPartDegree": 53,
+        "firstInversePower": 1,
+        "firstCoefficient": "252191940"
+      },
+      {
+        "j": 14,
+        "polynomialPartDegree": 49,
+        "firstInversePower": 1,
+        "firstCoefficient": "-790997284"
+      },
+      {
+        "j": 15,
+        "polynomialPartDegree": 45,
+        "firstInversePower": 1,
+        "firstCoefficient": "1429468800"
+      },
+      {
+        "j": 16,
+        "polynomialPartDegree": 41,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1793425200"
+      },
+      {
+        "j": 17,
+        "polynomialPartDegree": 37,
+        "firstInversePower": 1,
+        "firstCoefficient": "1598704650"
+      },
+      {
+        "j": 18,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "-953147160"
+      },
+      {
+        "j": 19,
+        "polynomialPartDegree": 29,
+        "firstInversePower": 1,
+        "firstCoefficient": "279454014"
+      },
+      {
+        "j": 20,
+        "polynomialPartDegree": 25,
+        "firstInversePower": 1,
+        "firstCoefficient": "84728770"
+      },
+      {
+        "j": 21,
+        "polynomialPartDegree": 21,
+        "firstInversePower": 1,
+        "firstCoefficient": "-135928275"
+      },
+      {
+        "j": 22,
+        "polynomialPartDegree": 17,
+        "firstInversePower": 1,
+        "firstCoefficient": "66848925"
+      },
+      {
+        "j": 23,
+        "polynomialPartDegree": 13,
+        "firstInversePower": 1,
+        "firstCoefficient": "-15534200"
+      },
+      {
+        "j": 24,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "941460"
+      },
+      {
+        "j": 25,
+        "polynomialPartDegree": 5,
+        "firstInversePower": 1,
+        "firstCoefficient": "176475"
+      },
+      {
+        "j": 26,
+        "polynomialPartDegree": 1,
+        "firstInversePower": 1,
+        "firstCoefficient": "325"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 7,
+    "cyclotomicIndex": 14,
+    "degree": 6,
+    "maximumCarryLevel": 17,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 93,
+        "firstInversePower": 5,
+        "firstCoefficient": "15"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 87,
+        "firstInversePower": 4,
+        "firstCoefficient": "-105"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 3,
+        "firstCoefficient": "455"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 75,
+        "firstInversePower": 2,
+        "firstCoefficient": "-1365"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 69,
+        "firstInversePower": 1,
+        "firstCoefficient": "3003"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 63,
+        "firstInversePower": 1,
+        "firstCoefficient": "-35035"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "180180"
+      },
+      {
+        "j": 9,
+        "polynomialPartDegree": 51,
+        "firstInversePower": 1,
+        "firstCoefficient": "-540540"
+      },
+      {
+        "j": 10,
+        "polynomialPartDegree": 45,
+        "firstInversePower": 1,
+        "firstCoefficient": "1051050"
+      },
+      {
+        "j": 11,
+        "polynomialPartDegree": 39,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1387386"
+      },
+      {
+        "j": 12,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "1261260"
+      },
+      {
+        "j": 13,
+        "polynomialPartDegree": 27,
+        "firstInversePower": 1,
+        "firstCoefficient": "-778960"
+      },
+      {
+        "j": 14,
+        "polynomialPartDegree": 21,
+        "firstInversePower": 1,
+        "firstCoefficient": "307475"
+      },
+      {
+        "j": 15,
+        "polynomialPartDegree": 15,
+        "firstInversePower": 1,
+        "firstCoefficient": "-62475"
+      },
+      {
+        "j": 16,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "-952"
+      },
+      {
+        "j": 17,
+        "polynomialPartDegree": 3,
+        "firstInversePower": 1,
+        "firstCoefficient": "2380"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 15,
+    "cyclotomicIndex": 30,
+    "degree": 8,
+    "maximumCarryLevel": 13,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 89,
+        "firstInversePower": 1,
+        "firstCoefficient": "7"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 1,
+        "firstCoefficient": "-378"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 73,
+        "firstInversePower": 1,
+        "firstCoefficient": "3990"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 65,
+        "firstInversePower": 1,
+        "firstCoefficient": "-13475"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "33810"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 49,
+        "firstInversePower": 1,
+        "firstCoefficient": "-153916"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 41,
+        "firstInversePower": 1,
+        "firstCoefficient": "186276"
+      },
+      {
+        "j": 9,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "380574"
+      },
+      {
+        "j": 10,
+        "polynomialPartDegree": 25,
+        "firstInversePower": 1,
+        "firstCoefficient": "-575345"
+      },
+      {
+        "j": 11,
+        "polynomialPartDegree": 17,
+        "firstInversePower": 1,
+        "firstCoefficient": "529650"
+      },
+      {
+        "j": 12,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "17160"
+      },
+      {
+        "j": 13,
+        "polynomialPartDegree": 1,
+        "firstInversePower": 1,
+        "firstCoefficient": "91"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 21,
+    "cyclotomicIndex": 42,
+    "degree": 12,
+    "maximumCarryLevel": 8,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 81,
+        "firstInversePower": 3,
+        "firstCoefficient": "5"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 69,
+        "firstInversePower": 1,
+        "firstCoefficient": "-30"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 1,
+        "firstCoefficient": "600"
+      },
+      {
+        "j": 5,
+        "polynomialPartDegree": 45,
+        "firstInversePower": 1,
+        "firstCoefficient": "-1575"
+      },
+      {
+        "j": 6,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 1,
+        "firstCoefficient": "-2961"
+      },
+      {
+        "j": 7,
+        "polynomialPartDegree": 21,
+        "firstInversePower": 1,
+        "firstCoefficient": "7301"
+      },
+      {
+        "j": 8,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "-112"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 35,
+    "cyclotomicIndex": 70,
+    "degree": 24,
+    "maximumCarryLevel": 4,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 57,
+        "firstInversePower": 13,
+        "firstCoefficient": "3"
+      },
+      {
+        "j": 3,
+        "polynomialPartDegree": 33,
+        "firstInversePower": 2,
+        "firstCoefficient": "-3"
+      },
+      {
+        "j": 4,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "-12"
+      }
+    ]
+  },
+  {
+    "gamma": 105,
+    "d": 105,
+    "cyclotomicIndex": 210,
+    "degree": 48,
+    "maximumCarryLevel": 2,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 9,
+        "firstInversePower": 1,
+        "firstCoefficient": "3"
+      }
+    ]
+  },
+  {
+    "gamma": 315,
+    "d": 315,
+    "cyclotomicIndex": 630,
+    "degree": 144,
+    "maximumCarryLevel": 2,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 27,
+        "firstInversePower": 3,
+        "firstCoefficient": "3"
+      }
+    ]
+  },
+  {
+    "gamma": 385,
+    "d": 385,
+    "cyclotomicIndex": 770,
+    "degree": 240,
+    "maximumCarryLevel": 1,
+    "rows": []
+  },
+  {
+    "gamma": 1155,
+    "d": 1155,
+    "cyclotomicIndex": 2310,
+    "degree": 480,
+    "maximumCarryLevel": 2,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 195,
+        "firstInversePower": 1,
+        "firstCoefficient": "263"
+      }
+    ]
+  },
+  {
+    "gamma": 15015,
+    "d": 15015,
+    "cyclotomicIndex": 30030,
+    "degree": 5760,
+    "maximumCarryLevel": 2,
+    "rows": [
+      {
+        "j": 2,
+        "polynomialPartDegree": 3495,
+        "firstInversePower": 1,
+        "firstCoefficient": "-5850"
+      }
+    ]
+  }
+]

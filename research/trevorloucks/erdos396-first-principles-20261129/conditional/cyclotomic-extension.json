@@ -1,0 +1,265 @@
+{
+  "scope": "Exact bounded coefficient identities; no construction of arbitrarily many coprime exponents",
+  "rows": [
+    {
+      "e": 3,
+      "phi": 2,
+      "top": {
+        "qDegree": -1,
+        "sign": 1,
+        "remainderDegree": 3,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 1,
+        "leadingCoefficient": "3",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 5,
+      "phi": 4,
+      "top": {
+        "qDegree": -3,
+        "sign": 1,
+        "remainderDegree": 5,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 2,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 7,
+      "phi": 6,
+      "top": {
+        "qDegree": -5,
+        "sign": 1,
+        "remainderDegree": 7,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 2,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 15,
+      "phi": 8,
+      "top": {
+        "qDegree": -1,
+        "sign": 1,
+        "remainderDegree": 15,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 7,
+        "leadingCoefficient": "18",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 21,
+      "phi": 12,
+      "top": {
+        "qDegree": -3,
+        "sign": 1,
+        "remainderDegree": 21,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 11,
+        "leadingCoefficient": "3",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 33,
+      "phi": 20,
+      "top": {
+        "qDegree": -7,
+        "sign": 1,
+        "remainderDegree": 33,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 15,
+        "leadingCoefficient": "3",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 35,
+      "phi": 24,
+      "top": {
+        "qDegree": -13,
+        "sign": 1,
+        "remainderDegree": 35,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 22,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 55,
+      "phi": 40,
+      "top": {
+        "qDegree": -25,
+        "sign": 1,
+        "remainderDegree": 55,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 30,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 65,
+      "phi": 48,
+      "top": {
+        "qDegree": -31,
+        "sign": 1,
+        "remainderDegree": 65,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 34,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 77,
+      "phi": 60,
+      "top": {
+        "qDegree": -43,
+        "sign": 1,
+        "remainderDegree": 77,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 34,
+        "leadingCoefficient": "1",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 105,
+      "phi": 48,
+      "top": {
+        "qDegree": 9,
+        "sign": 1,
+        "remainderDegree": 95,
+        "leadingCoefficient": "3",
+        "firstIndex": 10
+      },
+      "squareComplementRemainder": {
+        "degree": 47,
+        "leadingCoefficient": "171",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 165,
+      "phi": 80,
+      "top": {
+        "qDegree": 5,
+        "sign": -1,
+        "remainderDegree": 159,
+        "leadingCoefficient": "-1",
+        "firstIndex": 6
+      },
+      "squareComplementRemainder": {
+        "degree": 79,
+        "leadingCoefficient": "96",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 195,
+      "phi": 96,
+      "top": {
+        "qDegree": 3,
+        "sign": -1,
+        "remainderDegree": 191,
+        "leadingCoefficient": "-4",
+        "firstIndex": 4
+      },
+      "squareComplementRemainder": {
+        "degree": 95,
+        "leadingCoefficient": "-558",
+        "sign": -1,
+        "negativeCubeRemainderForEveryOddMultiple": false
+      }
+    },
+    {
+      "e": 255,
+      "phi": 128,
+      "top": {
+        "qDegree": -1,
+        "sign": 1,
+        "remainderDegree": 255,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 127,
+        "leadingCoefficient": "432",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    },
+    {
+      "e": 385,
+      "phi": 240,
+      "top": {
+        "qDegree": -95,
+        "sign": 1,
+        "remainderDegree": 385,
+        "reason": "2φ(e)>e, quotient zero"
+      },
+      "squareComplementRemainder": {
+        "degree": 238,
+        "leadingCoefficient": "-6",
+        "sign": -1,
+        "negativeCubeRemainderForEveryOddMultiple": false
+      }
+    },
+    {
+      "e": 15015,
+      "phi": 5760,
+      "top": {
+        "qDegree": 3495,
+        "sign": -1,
+        "remainderDegree": 11519,
+        "leadingCoefficient": "-5850",
+        "firstIndex": 3496
+      },
+      "squareComplementRemainder": {
+        "degree": 5759,
+        "leadingCoefficient": "90289479",
+        "sign": 1,
+        "negativeCubeRemainderForEveryOddMultiple": true
+      }
+    }
+  ]
+}
