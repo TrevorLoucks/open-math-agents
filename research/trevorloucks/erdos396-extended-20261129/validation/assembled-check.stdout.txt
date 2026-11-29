@@ -1,0 +1,1 @@
+{'exit': 0, 'wall_seconds': 819.596, 'max_rss_kib': 8695372, 'user_seconds': 806.321348, 'system_seconds': 12.589485, 'cgroup_memory.peak': '2940399616', 'cgroup_memory.max': '6442450944', 'cgroup_memory.events': 'low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0'}

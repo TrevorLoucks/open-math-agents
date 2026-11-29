@@ -1,0 +1,27 @@
+'Erdos396OverlapCompact.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396OverlapCompact.large_prime_every_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396OverlapCompact.no_nine_359_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396OverlapCompact.even_count_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396OverlapCompact.all_count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396CompositeCarry.prime_factorization_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396CompositeCarry.composite_carry_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396CompositeCarry.concrete_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.cofactor_square_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.cofactor_square_carry_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.small_cofactors_force_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.AurifeuillianBarrier.fails_governor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.AurifeuillianBarrier.three_composite_base_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Constructive396.AurifeuillianPrimeDivisor.rejecting_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.AurifeuillianPrimeDivisor.fails_governor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.AurifeuillianPrimeDivisor.three_factor_base_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Constructive396.negative_binomial_remainder_degree_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.negative_binomial_remainder_half_degree_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Constructive396.negative_remainder_degree_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Constructive396.negative_remainder_half_degree_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

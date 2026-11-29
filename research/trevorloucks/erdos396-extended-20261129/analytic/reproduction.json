@@ -1,0 +1,22 @@
+{
+  "status": "all six curated scripts reproduced expected results",
+  "candidate_count": 15,
+  "best_model_cost": 1.0331320853475305,
+  "files": {
+    "README.md": "fb6636f082a282b97c2bafe3cc602a6377a733405adf4a66a27bdbc4a1aa976a",
+    "audit_candidates.ts": "0fbcfe547ba000ef2748ab46200b47c166e546b334f1b3fdad5ca391e0b7e831",
+    "audit_dual_families.ts": "9628257c2d1b7eec139df958e10d0740bab1f34247fb091e76a27d1503a77ac8",
+    "automatic-carries.json": "a705e1bd4d7a73f0739e523f82fb99ca4007cf1df332f82de71aaf0d3134a2ae",
+    "candidate-audit.json": "7b82eee155ed7c59e27b0adce6476ea38890fc3243c6338a10903166a5abcf8d",
+    "candidate-inputs.json": "69e441b1d3c81a67368ce3298a00d6860bf57acc80df1653a51a7ff6a31e47c6",
+    "dual-families.json": "46931e27375edb32b8254297ed7710c3e85556dbc467a6241c786bb63e37def2",
+    "even-families.json": "2614f7b5e8ed6a6381fa79615790b9546bb8fd4ed1c4d729a3b2a5a0f719e96a",
+    "exploratory-top12.json": "bfc33009f4e6a35c660dd26ec52e894d2fe04de56462eea1e2b5e278d6ef0e69",
+    "explore_ideal_budgets.ts": "c61e0488be31418543d38fc3295d275d8f37af9c28f25ee7bdc0f5e93de01b0a",
+    "generate_even_families.ts": "728fe4d13347e8da45006d577bea851a024694c6b5e89cd567430bf91a9972fd",
+    "noneven-search.json": "72ee4b8ff26ce9b7c87ff61790f35794286e393fb9509eeff708d8b18d992f70",
+    "screen_automatic_carries.ts": "20723277c186ecf1143e204245ca263bdf31c0fd3f1213277e56993181206eac",
+    "search_noneven_quartics.ts": "8e688dc661c395f3645f306857b39e0e630cadb5453bdb0665a7ad280144fc8d"
+  },
+  "native_receipt": "job-8a6039fca27db969227e38a7ee469c9b"
+}

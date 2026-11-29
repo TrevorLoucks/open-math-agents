@@ -1,0 +1,18 @@
+{
+  "status": "independent_agent_cross_check",
+  "scope": "finite arithmetic and claim boundaries; not external academic peer review",
+  "retained_families_checked": 398,
+  "distinct_retained_families": 398,
+  "candidate_records": 15,
+  "distinct_candidates": 14,
+  "maximum_retained_modulus": 9878400,
+  "maximum_raw_quadratic_residue_expression": 97583043430098,
+  "noneven_moment_key_upper_bound": 730223167590600,
+  "javascript_exact_integer_limit": 9007199254740992,
+  "corrections": [
+    "Four-squares argument excludes four split pure quadratics, not fewer than three.",
+    "Removed secondary residue equivalence claim absent from curated exact inputs.",
+    "Separated exact residue counts from approximate logarithmic model costs."
+  ],
+  "analytic_conclusion": "No proved density estimate and no solution of the all-width conjecture."
+}

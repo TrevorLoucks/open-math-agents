@@ -1,0 +1,24 @@
+{
+  "exit_code": 1,
+  "source_sha256": "d17b3ed178019375eb6041d12bd7605c57796ba64d1b799fe030fc8fe1fc5e28",
+  "lint_sha256": "c2980dc4937e730d76ae841c119e43605a0705d10f7fed1f371fb3877c93e67f",
+  "latest_upstream_checked": "38ef944b14cfea1fe6773e376b06e04a4ff9a8c7",
+  "upstream_step_rule": "Still requires positive OMA.solution; independently read without modifying the checkout.",
+  "stdout": {
+    "file": "proofs/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R2.H1.R2.H2.lean",
+    "type": "step",
+    "problem": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R2.H1.R2.H2",
+    "ok": false,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Erdos396_erdos_396_R1_H2_R1_H2_R2_H2_R1_H2_R2_H1_R2",
+    "errors": [
+      "must contain exactly one `theorem OMA.solution : OMA.R_Erdos396_erdos_396_R1_H2_R1_H2_R2_H2_R1_H2_R2_H1_R2.H2 := ...`"
+    ],
+    "target": "OMA.R_Erdos396_erdos_396_R1_H2_R1_H2_R2_H2_R1_H2_R2_H1_R2.H2",
+    "prerequisite": "reductions/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R2.H1.R2.lean",
+    "needsReduction": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R2.H1.R2"
+  },
+  "stderr": ""
+}

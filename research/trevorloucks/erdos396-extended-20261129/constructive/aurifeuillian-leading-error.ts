@@ -1,0 +1,7 @@
+// Exact coefficient checks at seven primes; the general argument is in conditional-gap.md.
+function powm(a:number,n:number,p:number){let r=1;for(;n;n=Math.floor(n/2),a=a*a%p)if(n%2)r=r*a%p;return r;}
+function chi(t:number,p:number){return powm(t,(p-1)/2,p)===1?1n:-1n;}
+function cyclicMul(a:bigint[],b:bigint[]){const p=a.length,z=Array<bigint>(p).fill(0n);for(let i=0;i<p;i++)if(a[i])for(let j=0;j<p;j++)if(b[j])z[(i+j)%p]+=a[i]*b[j];return z;}
+function top(p:number){const zero=()=>Array<bigint>(p).fill(0n),tau=Array.from({length:p},(_,i)=>i?chi(i,p):0n);let cs=Array.from({length:4},zero);cs[0][0]=1n;for(let t=1;t<p;t++){const c=zero();c[t%2?(t+p)/2:t/2]=chi(t,p);const next=Array.from({length:4},zero);for(let j=0;j<4;j++){const u=cyclicMul(tau,cs[j]),v=j?cyclicMul(c,cs[j-1]):zero();next[j]=u.map((x,i)=>x+v[i]);}cs=next;}
+const f=cs.map(z=>{if(!z.slice(1).every(x=>x===z[1]))throw Error('Not rational');return -(z[0]-z[1]);});if(f[1]===f[0]){f[1]=-f[1];f[3]=-f[3];}if(f[1]!==-f[0])throw Error('Unexpected first coefficient');return f;}
+const out=[];for(const p0 of [3,7,11,19,23,31,43]){const p=BigInt(p0),f=top(p0),c1=2n*f[0]*f[1],c2=2n*f[0]*f[2]+f[1]*f[1],c3=2n*f[0]*f[3]+2n*f[1]*f[2],actual=-(p*c3+2n*p*c2+(2n*p+1n)*c1),chi3=p0===3?0n:chi(3,p0),pred=p**(p-1n)*(4n*p+6n-2n*chi3)/3n;if(actual!==pred)throw Error('Mismatch');out.push({p:p0,chi3:String(chi3),normalizedLeadingError:String(actual/(p**(p-1n))),top:f.map(String),match:true});}console.log(JSON.stringify(out,null,2));

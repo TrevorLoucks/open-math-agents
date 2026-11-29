@@ -124,3 +124,7 @@ c++ -std=c++20 -O2 -Wall -Wextra -Werror independent-smooth-check.cpp -o indepen
 ## Remaining mathematical work
 
 The open all-width conjecture requires simultaneous control of all relevant prime factors across arbitrarily long consecutive windows. These local counting identities do not supply that joint conclusion. For the overlap diagnostic, a compact Lean-checked completeness certificate would be needed before an official disproof of the exact auxiliary target can be submitted.
+
+## Follow-up
+
+The [extended research package](../erdos396-extended-20261129/) now supplies a complete compact Lean refutation of the auxiliary Y-uniform even/full overlap hypothesis, plus general polynomial carry barriers and broader bounded searches. Erdős #396 itself remains open.
