@@ -1,0 +1,24 @@
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8690 file(s)
+ℹ [8706/8711] Built PrimePowerOffsets (2.8s)
+info: PrimePowerOffsets.lean:415:0: 'Erdos396Offsets.block_carry_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:416:0: 'Erdos396Offsets.least_odd_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:417:0: 'Erdos396Offsets.least_binary_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:418:0: 'Erdos396Offsets.row_offset_paid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:419:0: 'Erdos396Offsets.rejects_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:420:0: 'Erdos396Offsets.single_prime_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimePowerOffsets.lean:421:0: 'Erdos396Offsets.residual_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8707/8711] Built CarryCounts (874ms)
+info: CarryCounts.lean:147:0: 'Erdos396Offsets.payingCount_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CarryCounts.lean:148:0: 'Erdos396Offsets.prime_power_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8708/8711] Built MovingPrimeCounts (1.2s)
+info: MovingPrimeCounts.lean:208:0: 'Erdos396Moving.movingCount_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MovingPrimeCounts.lean:209:0: 'Erdos396Moving.movingTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MovingPrimeCounts.lean:210:0: 'Erdos396Moving.moving_row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MovingPrimeCounts.lean:211:0: 'Erdos396Moving.window_count_by_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8710/8711] Built EvenWindowCounterexample (14s)
+info: EvenWindowCounterexample.lean:65:0: 'OMA.EvenWindowCounterexample.local_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EvenWindowCounterexample.lean:66:0: 'OMA.EvenWindowCounterexample.witness_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8711 jobs).
