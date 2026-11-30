@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "purpose": "Exact pair-map, digit, full valuation, and progression-count checks; not a verification of the PNT asymptotic.",
+  "results": [
+    {
+      "m": 1,
+      "T": 1000000,
+      "K": 250,
+      "pairCount": 283079,
+      "parameterCount": 283079,
+      "digitChecks": 283079,
+      "expectedLimitRelativeProportion": 0.6931471805599453,
+      "observedRelativeProportion": 0.566158,
+      "progressionChecks": [
+        {
+          "L": 1,
+          "counts": [
+            283079
+          ]
+        },
+        {
+          "L": 2,
+          "counts": [
+            154077,
+            129002
+          ]
+        },
+        {
+          "L": 3,
+          "counts": [
+            101130,
+            80836,
+            101113
+          ]
+        },
+        {
+          "L": 5,
+          "counts": [
+            59611,
+            44599,
+            59619,
+            59624,
+            59626
+          ]
+        },
+        {
+          "L": 7,
+          "counts": [
+            42213,
+            29765,
+            42221,
+            42227,
+            42233,
+            42202,
+            42218
+          ]
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "T": 1000000,
+      "K": 25,
+      "pairCount": 158006,
+      "parameterCount": 158006,
+      "digitChecks": 158006,
+      "expectedLimitRelativeProportion": 0.4054651081081644,
+      "observedRelativeProportion": 0.316012,
+      "progressionChecks": [
+        {
+          "L": 1,
+          "counts": [
+            158006
+          ]
+        },
+        {
+          "L": 2,
+          "counts": [
+            92066,
+            65940
+          ]
+        },
+        {
+          "L": 3,
+          "counts": [
+            59422,
+            39171,
+            59413
+          ]
+        },
+        {
+          "L": 5,
+          "counts": [
+            34440,
+            20239,
+            34453,
+            34452,
+            34422
+          ]
+        },
+        {
+          "L": 7,
+          "counts": [
+            24376,
+            11718,
+            24371,
+            24364,
+            24416,
+            24365,
+            24396
+          ]
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "T": 1000000,
+      "K": 7,
+      "pairCount": 101865,
+      "parameterCount": 101865,
+      "digitChecks": 101865,
+      "expectedLimitRelativeProportion": 0.2876820724517809,
+      "observedRelativeProportion": 0.20373,
+      "progressionChecks": [
+        {
+          "L": 1,
+          "counts": [
+            101865
+          ]
+        },
+        {
+          "L": 2,
+          "counts": [
+            64970,
+            36895
+          ]
+        },
+        {
+          "L": 3,
+          "counts": [
+            40662,
+            20531,
+            40672
+          ]
+        },
+        {
+          "L": 5,
+          "counts": [
+            23365,
+            8392,
+            23395,
+            23361,
+            23352
+          ]
+        },
+        {
+          "L": 7,
+          "counts": [
+            15969,
+            6178,
+            15902,
+            15921,
+            15966,
+            15978,
+            15951
+          ]
+        }
+      ]
+    }
+  ]
+}

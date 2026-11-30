@@ -1,0 +1,17 @@
+// Fixed exhaustive subset screen, with explicit unresolved caps.
+function factors(n:number){const a:number[]=[];for(let p=2;p*p<=n;p++)if(n%p===0){a.push(p);while(n%p===0)n/=p}if(n>1)a.push(n);return a}
+function phi(n:number){let r=n;for(const p of factors(n))r=r/p*(p-1);return r}
+function divisors(n:number){let a=[1];for(const p of factors(n))a=[...a,...a.map(x=>x*p)];return a.sort((x,y)=>x-y)}
+function inverse(e:number,k:number,N:number){const a=Array<bigint>(N+1).fill(0n);a[0]=1n;const r=factors(e).length;for(const t of divisors(e)){if(t>N)continue;const mu=(r-factors(t).length)%2?-1:1;for(let c=0;c<k;c++){if(mu===1){for(let i=t;i<=N;i++)a[i]-=a[i-t]}else{for(let i=N;i>=t;i--)a[i]+=a[i-t]}}}return a}
+function parityPrefix(b:bigint[],t:number){let p=0n;for(let k=0;k<=t;k++)p^=b[k]&1n;return Number(p)}
+function acceptable(parity:number,lc:bigint){return parity===0?lc<0n:lc>0n}
+function leading(g:number,e:number,j:number){const d=phi(e),r=g-j*d;if(r<0)return{j,degree:g,lc:'1',parity:0,carry:false};const b=inverse(e,j,g),parity=parityPrefix(b,r);for(let k=r+1;k<=g;k++){const c=b[k]+(k===g?1n:0n);if(c)return{j,degree:g-k,lc:String(c),parity,carry:acceptable(parity,c)}}throw Error('zero remainder')}
+const hCache=new Map<number,any>();
+function h2(e:number){if(hCache.has(e))return hCache.get(e);const d=phi(e),L=e-d;if(2*L<d){const v={degree:2*L,lc:1n,atMinusOneParity:0};hCache.set(e,v);return v}const b=inverse(e,3,2*L),t=2*e-3*d;const p=t<0?0:parityPrefix(b,t);for(let j=d-1;j>=0;j--){const c=b[2*L-j]+(e-2*d-j>=0?2n*b[e-2*d-j]:0n);if(c){const v={degree:j,lc:c,atMinusOneParity:p};hCache.set(e,v);return v}}throw Error('zero H2')}
+function factorScreen(g:number,e:number){if(e===1)return{e,status:'good',j:3,reason:'q=(X+1)/2: negative quadratic coefficient in q'};const d=phi(e),s=g/e;if(2*d<e){const z=leading(e,e,2);if(z.carry)return{e,status:'good',j:2,reason:'own normalized square scales by odd multiplier',base:z}}
+if(s>=3&&e<3*d){const h=h2(e);if(2*d+h.degree>e){const parity=Number((BigInt(s*(s-1)/2)&1n))*h.atMinusOneParity;const lc=-BigInt(s*(s-1)/2)*h.lc;if(acceptable(parity,lc))return{e,status:'good',j:3,reason:'exact normalized cube criterion',degree:2*d+h.degree,lc:String(lc),parity}}}
+const maxJ=Math.floor(g/d),tested=[];for(let j=2;j<=Math.min(12,maxJ);j++){const z=leading(g,e,j);tested.push(z);if(z.carry)return{e,status:'good',j,reason:'exact reciprocal-series remainder and quotient parity',...z}}
+return{e,status:maxJ<=12?'bad':'unknown',maxJ,tested};}
+const primes=[3,5,7,11,13,17,19,23,29,31],maxG=15015;let candidates=[1];for(const p of primes)candidates=[...candidates,...candidates.filter(x=>x*p<=maxG).map(x=>x*p)];candidates=candidates.filter(g=>g>1&&2*phi(g)<g).sort((a,b)=>a-b);
+const rows=[];for(const g of candidates){const top=factorScreen(g,g);if(top.status!=='good'){rows.push({g,phi:phi(g),factors:factors(g),status:top.status,firstFailure:top});continue}const fs=divisors(g).map(e=>e===g?top:factorScreen(g,e));const fail=fs.find(x=>x.status!=='good');rows.push({g,phi:phi(g),factors:factors(g),status:fail?.status??'good',firstFailure:fail,certificates:fs});}
+console.log(JSON.stringify({scope:'All subsets of ten stated odd primes, g<=15015 and phi(g)<g/2; each rejected factor exhausts every possible power when marked bad. Unknown means the stated cap of 12 was reached.',primes,maxG,counts:{candidates:rows.length,good:rows.filter(x=>x.status==='good').length,bad:rows.filter(x=>x.status==='bad').length,unknown:rows.filter(x=>x.status==='unknown').length},rows},null,2));

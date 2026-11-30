@@ -1,0 +1,8 @@
+import SignIndependentRemainder
+import ResiduePhaseCarry
+
+#print axioms Constructive396.binomial_remainder_degree_barrier_of_ne_constant
+#print axioms Constructive396.binomial_remainder_half_degree_barrier_of_ne_constant
+#print axioms Erdos396ResiduePhase.carry_of_inverse_phase
+#print axioms Erdos396ResiduePhase.finite_inverse_phase_carries
+#print axioms Erdos396ResiduePhase.prime_power_dvd_of_inverse_phase_carries

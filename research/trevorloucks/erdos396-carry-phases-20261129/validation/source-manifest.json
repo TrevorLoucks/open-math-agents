@@ -1,0 +1,337 @@
+{
+  "scope": "Written research and bounded reproducible evidence; original scratch files are not an official proof submission",
+  "copiedAt": "2026-11-30T00:47:37.411Z",
+  "files": [
+    {
+      "source": "cofactor/SignIndependentRemainder.lean",
+      "path": "cofactor/SignIndependentRemainder.lean",
+      "sourceSha256": "66ab809dcb762c7f51376a5547bd34ac7448b132bb2bdf9a096ec054c6302240",
+      "publishedSha256": "66ab809dcb762c7f51376a5547bd34ac7448b132bb2bdf9a096ec054c6302240",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/SignIndependentRemainderAudit.lean",
+      "path": "cofactor/SignIndependentRemainderAudit.lean",
+      "sourceSha256": "8bbeea02aa5a0bb1a14a751f825d324acef9d3c8138157864eaa13415641a352",
+      "publishedSha256": "8bbeea02aa5a0bb1a14a751f825d324acef9d3c8138157864eaa13415641a352",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/carry-block-audit.json",
+      "path": "cofactor/carry-block-audit.json",
+      "sourceSha256": "a32752c7c52a47c511e0d93548218c9bc769e4c290ecd5f22db4f0cd1fe4c83f",
+      "publishedSha256": "a32752c7c52a47c511e0d93548218c9bc769e4c290ecd5f22db4f0cd1fe4c83f",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/carry-block-audit.ts",
+      "path": "cofactor/carry-block-audit.ts",
+      "sourceSha256": "0de6ece4d896548662d8164b72d428d2261a2d18aa5f3160eccc93b7659dbd5b",
+      "publishedSha256": "0de6ece4d896548662d8164b72d428d2261a2d18aa5f3160eccc93b7659dbd5b",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/eventual-remainder-review.md",
+      "path": "cofactor/eventual-remainder-review.md",
+      "sourceSha256": "ee5328d343eb899743b2e5c9cb1897849b7333557eacb5b68bf27c0d13034b92",
+      "publishedSha256": "70dae8463d17062d6a40695ef534a458396c60d542b511f823ba8aaee6227ae7",
+      "changedForPublication": true
+    },
+    {
+      "source": "cofactor/nonbinomial-composition.md",
+      "path": "cofactor/nonbinomial-composition.md",
+      "sourceSha256": "d5feb0ed6c99f06422252b2e99a621fa489f99e8dfa6f90dccbd91c4467551f8",
+      "publishedSha256": "d5feb0ed6c99f06422252b2e99a621fa489f99e8dfa6f90dccbd91c4467551f8",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/pell-doubling-audit.json",
+      "path": "cofactor/pell-doubling-audit.json",
+      "sourceSha256": "1a90c726469cd2425a54d3b522a265fd5874d176b5666a537f2054cbc92bba76",
+      "publishedSha256": "1a90c726469cd2425a54d3b522a265fd5874d176b5666a537f2054cbc92bba76",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/pell-doubling-audit.ts",
+      "path": "cofactor/pell-doubling-audit.ts",
+      "sourceSha256": "eda8205f6ed5fe269c10b1e9ad69416cd6e6df6586b8a011e73969c53cd8e4d0",
+      "publishedSha256": "eda8205f6ed5fe269c10b1e9ad69416cd6e6df6586b8a011e73969c53cd8e4d0",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/positive-remainder-carry-block.md",
+      "path": "cofactor/positive-remainder-carry-block.md",
+      "sourceSha256": "f0ce18f181924484bb015ef420d02807f9eaff7316c71453343ebf5d2f166638",
+      "publishedSha256": "f0ce18f181924484bb015ef420d02807f9eaff7316c71453343ebf5d2f166638",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/rational-maps-and-pell.md",
+      "path": "cofactor/rational-maps-and-pell.md",
+      "sourceSha256": "4d12afcb4929dd3590c66295b815623f1701c21de5193bc684b23ed2935df38f",
+      "publishedSha256": "4d12afcb4929dd3590c66295b815623f1701c21de5193bc684b23ed2935df38f",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/sign-independent-remainder.md",
+      "path": "cofactor/sign-independent-remainder.md",
+      "sourceSha256": "5cb37175e478898d51d64f9bed6a98bce8c6d269a9a0d08175dd430dc728b41a",
+      "publishedSha256": "5cb37175e478898d51d64f9bed6a98bce8c6d269a9a0d08175dd430dc728b41a",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/cofactor-positivity-check.json",
+      "path": "conductors/cofactor-positivity-check.json",
+      "sourceSha256": "747afceb66476dc040c17cd9bfe02b9cb727a57bfea48fa4749463d68ee0fddf",
+      "publishedSha256": "747afceb66476dc040c17cd9bfe02b9cb727a57bfea48fa4749463d68ee0fddf",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/cofactor-positivity-check.ts",
+      "path": "conductors/cofactor-positivity-check.ts",
+      "sourceSha256": "3cc49cee1653967e67058e55b408a10168e24cf96b6b71e593bf98fdceff1cc7",
+      "publishedSha256": "3cc49cee1653967e67058e55b408a10168e24cf96b6b71e593bf98fdceff1cc7",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/direct-power-audit.json",
+      "path": "conductors/direct-power-audit.json",
+      "sourceSha256": "d2d8c1946a508484714ce25ca6fbeb9834a1ceae0fe6cdda4ff7465430ebe0df",
+      "publishedSha256": "d2d8c1946a508484714ce25ca6fbeb9834a1ceae0fe6cdda4ff7465430ebe0df",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/direct-power-audit.ts",
+      "path": "conductors/direct-power-audit.ts",
+      "sourceSha256": "057f8b03c4e424eb28c388fe13b8275c8abcdf4d347de0f938501aab365a05b5",
+      "publishedSha256": "057f8b03c4e424eb28c388fe13b8275c8abcdf4d347de0f938501aab365a05b5",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/negative-quotient-saturation.md",
+      "path": "conductors/negative-quotient-saturation.md",
+      "sourceSha256": "8601e1dc1778c816fb4ab94b408e0206c1f1165bbd2184d74776d25482513809",
+      "publishedSha256": "f6b63d3537114f275d5fbb18d7b40f9207d29f7f59d9cd8bea49f2b88020a103",
+      "changedForPublication": true
+    },
+    {
+      "source": "conductors/normalized-all-factor-screen.json",
+      "path": "conductors/normalized-all-factor-screen.json",
+      "sourceSha256": "3984f13401649f31d2c093e6b19d909218d8d620acc9e42ff2464086d5ea4a90",
+      "publishedSha256": "3984f13401649f31d2c093e6b19d909218d8d620acc9e42ff2464086d5ea4a90",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/normalized-all-factor-screen.ts",
+      "path": "conductors/normalized-all-factor-screen.ts",
+      "sourceSha256": "9db17f0a3873761cc275d711ac9469e330f011ede0d67572df3690373be4172b",
+      "publishedSha256": "9db17f0a3873761cc275d711ac9469e330f011ede0d67572df3690373be4172b",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/normalized-and-hermite-audit.json",
+      "path": "conductors/normalized-and-hermite-audit.json",
+      "sourceSha256": "5c743de42a42e610126a4a5cf5203c56fd66bd4f2c6af83fbc3e83fbbdfe5f78",
+      "publishedSha256": "5c743de42a42e610126a4a5cf5203c56fd66bd4f2c6af83fbc3e83fbbdfe5f78",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/normalized-and-hermite-audit.ts",
+      "path": "conductors/normalized-and-hermite-audit.ts",
+      "sourceSha256": "b14be96e7a741cbe8bf5e12ca5a5afd3640c938c959af8cd25a5e6416e045c0a",
+      "publishedSha256": "845bc530d99db9808bc5cc85b7892a1bd19e14b01266b4cee1f431192e8426c6",
+      "changedForPublication": true
+    },
+    {
+      "source": "conductors/positive-quotient-and-nonvanishing.md",
+      "path": "conductors/positive-quotient-and-nonvanishing.md",
+      "sourceSha256": "66f10320901cc5a17e5487ffe4fa77ec44f903fc8bb55aa11c4d389216b08f80",
+      "publishedSha256": "66f10320901cc5a17e5487ffe4fa77ec44f903fc8bb55aa11c4d389216b08f80",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/proper-factor-powers.json",
+      "path": "conductors/proper-factor-powers.json",
+      "sourceSha256": "8e53afe25e34d134c957afecb283cea43fbedb9f13945cfa3f42ed7c537610cc",
+      "publishedSha256": "8e53afe25e34d134c957afecb283cea43fbedb9f13945cfa3f42ed7c537610cc",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/proper-factor-powers.ts",
+      "path": "conductors/proper-factor-powers.ts",
+      "sourceSha256": "cf96085421404d62fb732bbe51a0a935890f61a2d36244aca31bbb2098f827c7",
+      "publishedSha256": "cf96085421404d62fb732bbe51a0a935890f61a2d36244aca31bbb2098f827c7",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/quartic-criterion-probe.json",
+      "path": "conductors/quartic-criterion-probe.json",
+      "sourceSha256": "48747df3dd1343ee2afc857f61cf805b790d82b99098e8cbb699d84ee3ef3467",
+      "publishedSha256": "48747df3dd1343ee2afc857f61cf805b790d82b99098e8cbb699d84ee3ef3467",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/quartic-criterion-probe.ts",
+      "path": "conductors/quartic-criterion-probe.ts",
+      "sourceSha256": "0fa5414df6d2e86ddd120a42f73048dadf69987b43afad2da8f8bd8d5177d666",
+      "publishedSha256": "0fa5414df6d2e86ddd120a42f73048dadf69987b43afad2da8f8bd8d5177d666",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/rough-conductor-checkpoint.md",
+      "path": "conductors/rough-conductor-checkpoint.md",
+      "sourceSha256": "d0a6034d3cab6e0446bc9f6ae3bb682bd6736fca6b018f46a7637f663e114bef",
+      "publishedSha256": "d0a6034d3cab6e0446bc9f6ae3bb682bd6736fca6b018f46a7637f663e114bef",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/rough-top-audit.json",
+      "path": "conductors/rough-top-audit.json",
+      "sourceSha256": "e9f2c4b160e9730cdb8839982a93d8e2518e239fc481caa70368abe77ac6af16",
+      "publishedSha256": "6410bbaa2ac9b0cfe6ca91ccb6c0078598e08033bd9dcacb5022496ecd56b16b",
+      "changedForPublication": true
+    },
+    {
+      "source": "conductors/rough-top-audit.ts",
+      "path": "conductors/rough-top-audit.ts",
+      "sourceSha256": "44c55b217d40852dca790519edcf977925649fe4f910239e81ef7795e2dfca55",
+      "publishedSha256": "ae62b70b6b7693482e081e986d94795c760355f7f0f7fdbf9a3241296cfddec8",
+      "changedForPublication": true
+    },
+    {
+      "source": "conductors/top-quotient-values.json",
+      "path": "conductors/top-quotient-values.json",
+      "sourceSha256": "9c549490598e7273bdb8487837a6a06e684c3cd5cfefe8ebac411eee01177e39",
+      "publishedSha256": "9c549490598e7273bdb8487837a6a06e684c3cd5cfefe8ebac411eee01177e39",
+      "changedForPublication": false
+    },
+    {
+      "source": "conductors/top-quotient-values.ts",
+      "path": "conductors/top-quotient-values.ts",
+      "sourceSha256": "0968fd1df5aac5056b96da96691ede1fded854696853501675933335a340dd61",
+      "publishedSha256": "8e50775f54878f4702318c49e7d6b9575185720b3e0c318aa9fce100210180a6",
+      "changedForPublication": true
+    },
+    {
+      "source": "analytic/check_cofactor_obstruction.ts",
+      "path": "analytic/check_cofactor_obstruction.ts",
+      "sourceSha256": "08ee7b6d1cd044ed131629860b15251ffdba52a361711d0ad05bd4af50652925",
+      "publishedSha256": "08ee7b6d1cd044ed131629860b15251ffdba52a361711d0ad05bd4af50652925",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/check_linear_phase.ts",
+      "path": "analytic/check_linear_phase.ts",
+      "sourceSha256": "83369d4566a126523d4e5084f1801683218cae3a79de1b1fb4a60308cbe8c521",
+      "publishedSha256": "0f54d389d5a16482dad9f1843c08820a753c87837687974d2479ba68c30fdd02",
+      "changedForPublication": true
+    },
+    {
+      "source": "analytic/cofactor_obstruction_checks.json",
+      "path": "analytic/cofactor_obstruction_checks.json",
+      "sourceSha256": "d09d8b589b03c8839bf46d7d602b4b7424d92059640f69992b038dec78b5fa4f",
+      "publishedSha256": "d09d8b589b03c8839bf46d7d602b4b7424d92059640f69992b038dec78b5fa4f",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/factor_weighted_first_moment_target.md",
+      "path": "analytic/factor_weighted_first_moment_target.md",
+      "sourceSha256": "24bedfbf262990c9f9bc17886b7789b81cf587040e3d5f647e520d60e557f2cd",
+      "publishedSha256": "af49cbc14f24def0bfa057a0130235126f2481334730cc19aa1b11e57426f344",
+      "changedForPublication": true
+    },
+    {
+      "source": "analytic/fixed_coefficient_small_dimension_sieve.md",
+      "path": "analytic/fixed_coefficient_small_dimension_sieve.md",
+      "sourceSha256": "fcc6907edd6b1ae00b732db7e0dd3eb1670c88eae1b3763c2df4200b6a486ee0",
+      "publishedSha256": "f9f80e60dc6d909b052d8d528d4e251cdc42ec85a320d73d3b400538ed1496ed",
+      "changedForPublication": true
+    },
+    {
+      "source": "analytic/linear_factor_denominator_phases.md",
+      "path": "analytic/linear_factor_denominator_phases.md",
+      "sourceSha256": "a54019e1cbf1c2da6d85c2c0f9f97f77311581a80ea3baa13a2b063f07340e0d",
+      "publishedSha256": "a54019e1cbf1c2da6d85c2c0f9f97f77311581a80ea3baa13a2b063f07340e0d",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/linear_phase_checks.json",
+      "path": "analytic/linear_phase_checks.json",
+      "sourceSha256": "2eabd2aeb7d75bbc8b8d0bfc858a81ee2e2c8a1c6c4f4128dbe36414c7be8274",
+      "publishedSha256": "2eabd2aeb7d75bbc8b8d0bfc858a81ee2e2c8a1c6c4f4128dbe36414c7be8274",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/positive_density_cofactor_obstruction.md",
+      "path": "analytic/positive_density_cofactor_obstruction.md",
+      "sourceSha256": "b33ccf8ecfb7ae322ea9fb27057adb6c6b2fc9305c4581d947413a7eeb3e1dd1",
+      "publishedSha256": "b33ccf8ecfb7ae322ea9fb27057adb6c6b2fc9305c4581d947413a7eeb3e1dd1",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/three_row_moment_frontier.md",
+      "path": "analytic/three_row_moment_frontier.md",
+      "sourceSha256": "13053e0f095b474e10df3b7a9d7efc24fab873d902b182523640a157498b23e4",
+      "publishedSha256": "13053e0f095b474e10df3b7a9d7efc24fab873d902b182523640a157498b23e4",
+      "changedForPublication": false
+    },
+    {
+      "source": "analytic/two_row_central_step_audit.md",
+      "path": "analytic/two_row_central_step_audit.md",
+      "sourceSha256": "9db851d6dace6c824303d53123fc2e8b5d82baea818c08a3c20d67ef82c7b7a9",
+      "publishedSha256": "9db851d6dace6c824303d53123fc2e8b5d82baea818c08a3c20d67ef82c7b7a9",
+      "changedForPublication": false
+    },
+    {
+      "source": "root/eventual_negative_remainders.md",
+      "path": "algebra/eventual_negative_remainders.md",
+      "sourceSha256": "788446bf5dcbe1ab66839f1a73d8307f800e60afdf331f74ee8758823e84c7fa",
+      "publishedSha256": "788446bf5dcbe1ab66839f1a73d8307f800e60afdf331f74ee8758823e84c7fa",
+      "changedForPublication": false
+    },
+    {
+      "source": "root/eventual-remainder-diagnostics.ts",
+      "path": "algebra/eventual-remainder-diagnostics.ts",
+      "sourceSha256": "9b5fcc4f9e016510f6f96c1fae125fe296e0f65e47d40216db7b0bbddbbc442f",
+      "publishedSha256": "b19ba002ded3294b0243ee314ad43cd82df3fbb297187079a9ac7c3ba5f4af2d",
+      "changedForPublication": true
+    },
+    {
+      "source": "root/eventual-remainder-diagnostics.json",
+      "path": "algebra/eventual-remainder-diagnostics.json",
+      "sourceSha256": "b42661a8ad2e03567b60af845babab43d2fc8850269d223300e39980089ee701",
+      "publishedSha256": "b42661a8ad2e03567b60af845babab43d2fc8850269d223300e39980089ee701",
+      "changedForPublication": false
+    },
+    {
+      "source": "root/ResiduePhaseCarry.lean",
+      "path": "algebra/ResiduePhaseCarry.lean",
+      "sourceSha256": "13b9c20c2db84c71ae7c7b120b2cf984a1695d6ed9efa6b9045096e287577044",
+      "publishedSha256": "13b9c20c2db84c71ae7c7b120b2cf984a1695d6ed9efa6b9045096e287577044",
+      "changedForPublication": false
+    },
+    {
+      "source": "root/Audit.lean",
+      "path": "algebra/Audit.lean",
+      "sourceSha256": "2a4ca22dceb5b3751bcc8402943dde0ec8becf29a9760f9d24176d6e61550c82",
+      "publishedSha256": "2a4ca22dceb5b3751bcc8402943dde0ec8becf29a9760f9d24176d6e61550c82",
+      "changedForPublication": false
+    },
+    {
+      "source": "root/fixed-coefficient-carry-bridge.md",
+      "path": "algebra/fixed-coefficient-carry-bridge.md",
+      "sourceSha256": "496334f14469be63491e063a4dd2a522347a898b25b01e29c16ea248032be7cf",
+      "publishedSha256": "496334f14469be63491e063a4dd2a522347a898b25b01e29c16ea248032be7cf",
+      "changedForPublication": false
+    },
+    {
+      "source": "cofactor/coefficient-sieve-bridge-review.md",
+      "path": "cofactor/coefficient-sieve-bridge-review.md",
+      "sourceSha256": "c28a144bb59cc3b95ba4701762d6cd4c3a71e43ef70fc1a99ca4ccefaccdeae9",
+      "publishedSha256": "78000dfc722db4e9a5c011a507c186e6bc3ddc23c9d44835f0683f25d9a557f7",
+      "changedForPublication": true
+    }
+  ],
+  "refreshedAt": "2026-11-30T00:58:32.282Z",
+  "publicationChanges": "Portable program URLs and relative links; final LF normalization; replay timing/RSS metadata; explicit initial-run timing label. The bridge strict-exponent strengthening and general prime-power divisor-moment inequality were independently reviewed before publication."
+}

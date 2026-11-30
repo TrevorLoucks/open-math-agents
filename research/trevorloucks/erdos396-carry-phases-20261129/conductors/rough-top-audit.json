@@ -1,0 +1,43 @@
+{
+  "scope": "Two fixed rough supports; independent ordinary-x Euler recurrence in descending divisor order; exact BigInt arithmetic; 200 MiB RSS and 45 second guards per support.",
+  "rows": [
+    {
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        37
+      ],
+      "h": 59814755,
+      "phi": 29859840,
+      "r": 95075,
+      "quotientAtMinusOne": "-7562123296517902",
+      "firstRemainderCoefficient": "-74322712269080",
+      "elapsedMs": 1065,
+      "peakRSSBytes": 49238016,
+      "divisorFactors": 97
+    },
+    {
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23
+      ],
+      "h": 37182145,
+      "phi": 18247680,
+      "r": 686785,
+      "quotientAtMinusOne": "-176477141303352762683",
+      "firstRemainderCoefficient": "82409319267826633",
+      "elapsedMs": 7559,
+      "peakRSSBytes": 202276864,
+      "divisorFactors": 119
+    }
+  ]
+}

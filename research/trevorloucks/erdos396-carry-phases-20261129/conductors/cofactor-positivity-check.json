@@ -1,0 +1,110 @@
+{
+  "scope": "Exactly six listed conductor supports, largest h=15015.",
+  "rows": [
+    {
+      "h": 105,
+      "ps": [
+        3,
+        5,
+        7
+      ],
+      "D": 56,
+      "min": "0",
+      "max": "3",
+      "sum": "105",
+      "negativeCount": 0,
+      "firstNegative": null
+    },
+    {
+      "h": 1155,
+      "ps": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "D": 674,
+      "min": "-8",
+      "max": "11",
+      "sum": "1155",
+      "negativeCount": 200,
+      "firstNegative": {
+        "index": 7,
+        "coefficient": "-1"
+      }
+    },
+    {
+      "h": 1365,
+      "ps": [
+        3,
+        5,
+        7,
+        13
+      ],
+      "D": 788,
+      "min": "-6",
+      "max": "9",
+      "sum": "1365",
+      "negativeCount": 170,
+      "firstNegative": {
+        "index": 7,
+        "coefficient": "-1"
+      }
+    },
+    {
+      "h": 1785,
+      "ps": [
+        3,
+        5,
+        7,
+        17
+      ],
+      "D": 1016,
+      "min": "-4",
+      "max": "7",
+      "sum": "1785",
+      "negativeCount": 120,
+      "firstNegative": {
+        "index": 7,
+        "coefficient": "-1"
+      }
+    },
+    {
+      "h": 3003,
+      "ps": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "D": 1562,
+      "min": "-8",
+      "max": "11",
+      "sum": "3003",
+      "negativeCount": 388,
+      "firstNegative": {
+        "index": 11,
+        "coefficient": "-1"
+      }
+    },
+    {
+      "h": 15015,
+      "ps": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "D": 9254,
+      "min": "-166",
+      "max": "169",
+      "sum": "15015",
+      "negativeCount": 4132,
+      "firstNegative": {
+        "index": 78,
+        "coefficient": "-2"
+      }
+    }
+  ]
+}

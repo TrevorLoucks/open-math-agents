@@ -1,0 +1,719 @@
+{
+  "scope": "The 38 earlier low-totient exponents, eight fixed five-prime exponents, and one specified least-prime-5 exponent; only top quotient values are asserted.",
+  "rows": [
+    {
+      "g": 105,
+      "primeFactors": [
+        3,
+        5,
+        7
+      ],
+      "d": 48,
+      "r": 9,
+      "mu": -1,
+      "quotientAtMinusOne": "0",
+      "firstRemainderCoefficient": "3",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 165,
+      "primeFactors": [
+        3,
+        5,
+        11
+      ],
+      "d": 80,
+      "r": 5,
+      "mu": -1,
+      "quotientAtMinusOne": "-2",
+      "firstRemainderCoefficient": "-1",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 195,
+      "primeFactors": [
+        3,
+        5,
+        13
+      ],
+      "d": 96,
+      "r": 3,
+      "mu": -1,
+      "quotientAtMinusOne": "-2",
+      "firstRemainderCoefficient": "-4",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 1155,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "d": 480,
+      "r": 195,
+      "mu": 1,
+      "quotientAtMinusOne": "47",
+      "firstRemainderCoefficient": "263",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 1365,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        13
+      ],
+      "d": 576,
+      "r": 213,
+      "mu": 1,
+      "quotientAtMinusOne": "56",
+      "firstRemainderCoefficient": "-75",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 1785,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        17
+      ],
+      "d": 768,
+      "r": 249,
+      "mu": 1,
+      "quotientAtMinusOne": "143",
+      "firstRemainderCoefficient": "45",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 1995,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        19
+      ],
+      "d": 864,
+      "r": 267,
+      "mu": 1,
+      "quotientAtMinusOne": "-100",
+      "firstRemainderCoefficient": "-77",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 2145,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        13
+      ],
+      "d": 960,
+      "r": 225,
+      "mu": 1,
+      "quotientAtMinusOne": "-852",
+      "firstRemainderCoefficient": "-162",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 2415,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        23
+      ],
+      "d": 1056,
+      "r": 303,
+      "mu": 1,
+      "quotientAtMinusOne": "360",
+      "firstRemainderCoefficient": "-44",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 2805,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        17
+      ],
+      "d": 1280,
+      "r": 245,
+      "mu": 1,
+      "quotientAtMinusOne": "48",
+      "firstRemainderCoefficient": "37",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3003,
+      "primeFactors": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "d": 1440,
+      "r": 123,
+      "mu": 1,
+      "quotientAtMinusOne": "-553",
+      "firstRemainderCoefficient": "106",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 3045,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        29
+      ],
+      "d": 1344,
+      "r": 357,
+      "mu": 1,
+      "quotientAtMinusOne": "133",
+      "firstRemainderCoefficient": "75",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3135,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        19
+      ],
+      "d": 1440,
+      "r": 255,
+      "mu": 1,
+      "quotientAtMinusOne": "647",
+      "firstRemainderCoefficient": "351",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3255,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        31
+      ],
+      "d": 1440,
+      "r": 375,
+      "mu": 1,
+      "quotientAtMinusOne": "106",
+      "firstRemainderCoefficient": "-7",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3315,
+      "primeFactors": [
+        3,
+        5,
+        13,
+        17
+      ],
+      "d": 1536,
+      "r": 243,
+      "mu": 1,
+      "quotientAtMinusOne": "29",
+      "firstRemainderCoefficient": "-77",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3705,
+      "primeFactors": [
+        3,
+        5,
+        13,
+        19
+      ],
+      "d": 1728,
+      "r": 249,
+      "mu": 1,
+      "quotientAtMinusOne": "-575",
+      "firstRemainderCoefficient": "6",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 3795,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        23
+      ],
+      "d": 1760,
+      "r": 275,
+      "mu": 1,
+      "quotientAtMinusOne": "1348",
+      "firstRemainderCoefficient": "-38",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 3927,
+      "primeFactors": [
+        3,
+        7,
+        11,
+        17
+      ],
+      "d": 1920,
+      "r": 87,
+      "mu": 1,
+      "quotientAtMinusOne": "19",
+      "firstRemainderCoefficient": "-4",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 4389,
+      "primeFactors": [
+        3,
+        7,
+        11,
+        19
+      ],
+      "d": 2160,
+      "r": 69,
+      "mu": 1,
+      "quotientAtMinusOne": "24",
+      "firstRemainderCoefficient": "7",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 4485,
+      "primeFactors": [
+        3,
+        5,
+        13,
+        23
+      ],
+      "d": 2112,
+      "r": 261,
+      "mu": 1,
+      "quotientAtMinusOne": "71",
+      "firstRemainderCoefficient": "59",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 4641,
+      "primeFactors": [
+        3,
+        7,
+        13,
+        17
+      ],
+      "d": 2304,
+      "r": 33,
+      "mu": 1,
+      "quotientAtMinusOne": "-27",
+      "firstRemainderCoefficient": "-7",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 4785,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        29
+      ],
+      "d": 2240,
+      "r": 305,
+      "mu": 1,
+      "quotientAtMinusOne": "60",
+      "firstRemainderCoefficient": "-81",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 4845,
+      "primeFactors": [
+        3,
+        5,
+        17,
+        19
+      ],
+      "d": 2304,
+      "r": 237,
+      "mu": 1,
+      "quotientAtMinusOne": "-599",
+      "firstRemainderCoefficient": "239",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 5115,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        31
+      ],
+      "d": 2400,
+      "r": 315,
+      "mu": 1,
+      "quotientAtMinusOne": "-214",
+      "firstRemainderCoefficient": "-44",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 5187,
+      "primeFactors": [
+        3,
+        7,
+        13,
+        19
+      ],
+      "d": 2592,
+      "r": 3,
+      "mu": 1,
+      "quotientAtMinusOne": "-8",
+      "firstRemainderCoefficient": "1",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 5313,
+      "primeFactors": [
+        3,
+        7,
+        11,
+        23
+      ],
+      "d": 2640,
+      "r": 33,
+      "mu": 1,
+      "quotientAtMinusOne": "23",
+      "firstRemainderCoefficient": "0",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 5655,
+      "primeFactors": [
+        3,
+        5,
+        13,
+        29
+      ],
+      "d": 2688,
+      "r": 279,
+      "mu": 1,
+      "quotientAtMinusOne": "311",
+      "firstRemainderCoefficient": "219",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 5865,
+      "primeFactors": [
+        3,
+        5,
+        17,
+        23
+      ],
+      "d": 2816,
+      "r": 233,
+      "mu": 1,
+      "quotientAtMinusOne": "-50",
+      "firstRemainderCoefficient": "-101",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 6045,
+      "primeFactors": [
+        3,
+        5,
+        13,
+        31
+      ],
+      "d": 2880,
+      "r": 285,
+      "mu": 1,
+      "quotientAtMinusOne": "55",
+      "firstRemainderCoefficient": "29",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 6555,
+      "primeFactors": [
+        3,
+        5,
+        19,
+        23
+      ],
+      "d": 3168,
+      "r": 219,
+      "mu": 1,
+      "quotientAtMinusOne": "-1587",
+      "firstRemainderCoefficient": "-569",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 7395,
+      "primeFactors": [
+        3,
+        5,
+        17,
+        29
+      ],
+      "d": 3584,
+      "r": 227,
+      "mu": 1,
+      "quotientAtMinusOne": "-142",
+      "firstRemainderCoefficient": "-8",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 7905,
+      "primeFactors": [
+        3,
+        5,
+        17,
+        31
+      ],
+      "d": 3840,
+      "r": 225,
+      "mu": 1,
+      "quotientAtMinusOne": "15",
+      "firstRemainderCoefficient": "9",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 8265,
+      "primeFactors": [
+        3,
+        5,
+        19,
+        29
+      ],
+      "d": 4032,
+      "r": 201,
+      "mu": 1,
+      "quotientAtMinusOne": "-109",
+      "firstRemainderCoefficient": "65",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 8835,
+      "primeFactors": [
+        3,
+        5,
+        19,
+        31
+      ],
+      "d": 4320,
+      "r": 195,
+      "mu": 1,
+      "quotientAtMinusOne": "-166",
+      "firstRemainderCoefficient": "-55",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 10005,
+      "primeFactors": [
+        3,
+        5,
+        23,
+        29
+      ],
+      "d": 4928,
+      "r": 149,
+      "mu": 1,
+      "quotientAtMinusOne": "-102",
+      "firstRemainderCoefficient": "48",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 10695,
+      "primeFactors": [
+        3,
+        5,
+        23,
+        31
+      ],
+      "d": 5280,
+      "r": 135,
+      "mu": 1,
+      "quotientAtMinusOne": "-13",
+      "firstRemainderCoefficient": "-64",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 13485,
+      "primeFactors": [
+        3,
+        5,
+        29,
+        31
+      ],
+      "d": 6720,
+      "r": 45,
+      "mu": 1,
+      "quotientAtMinusOne": "8",
+      "firstRemainderCoefficient": "-8",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 15015,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "d": 5760,
+      "r": 3495,
+      "mu": -1,
+      "quotientAtMinusOne": "-271617",
+      "firstRemainderCoefficient": "-5850",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 19635,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        11,
+        17
+      ],
+      "d": 7680,
+      "r": 4275,
+      "mu": -1,
+      "quotientAtMinusOne": "-54518",
+      "firstRemainderCoefficient": "22117",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 21945,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        11,
+        19
+      ],
+      "d": 8640,
+      "r": 4665,
+      "mu": -1,
+      "quotientAtMinusOne": "15276",
+      "firstRemainderCoefficient": "-15506",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 23205,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        13,
+        17
+      ],
+      "d": 9216,
+      "r": 4773,
+      "mu": -1,
+      "quotientAtMinusOne": "-5429",
+      "firstRemainderCoefficient": "15047",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 25935,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        13,
+        19
+      ],
+      "d": 10368,
+      "r": 5199,
+      "mu": -1,
+      "quotientAtMinusOne": "-29219",
+      "firstRemainderCoefficient": "12638",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 26565,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        11,
+        23
+      ],
+      "d": 10560,
+      "r": 5445,
+      "mu": -1,
+      "quotientAtMinusOne": "-25643",
+      "firstRemainderCoefficient": "-21230",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 31395,
+      "primeFactors": [
+        3,
+        5,
+        7,
+        13,
+        23
+      ],
+      "d": 12672,
+      "r": 6051,
+      "mu": -1,
+      "quotientAtMinusOne": "79320",
+      "firstRemainderCoefficient": "145932",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 36465,
+      "primeFactors": [
+        3,
+        5,
+        11,
+        13,
+        17
+      ],
+      "d": 15360,
+      "r": 5745,
+      "mu": -1,
+      "quotientAtMinusOne": "88676",
+      "firstRemainderCoefficient": "65821",
+      "strictNegativeQuotient": false
+    },
+    {
+      "g": 51051,
+      "primeFactors": [
+        3,
+        7,
+        11,
+        13,
+        17
+      ],
+      "d": 23040,
+      "r": 4971,
+      "mu": -1,
+      "quotientAtMinusOne": "-970761",
+      "firstRemainderCoefficient": "-44167",
+      "strictNegativeQuotient": true
+    },
+    {
+      "g": 59814755,
+      "primeFactors": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        37
+      ],
+      "d": 29859840,
+      "r": 95075,
+      "mu": -1,
+      "quotientAtMinusOne": "-7562123296517902",
+      "firstRemainderCoefficient": "-74322712269080",
+      "strictNegativeQuotient": true
+    }
+  ]
+}

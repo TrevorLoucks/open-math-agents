@@ -1,0 +1,290 @@
+{
+  "scope": "Direct division independently confirms all 15 non-linear-factor certificates for g1365, the complete e595 multiplier3 failure, and negative leading-in-s quotient coefficients for e=3,5,9 at j=4e.",
+  "g1365": [
+    {
+      "g": 1365,
+      "e": 3,
+      "j": 4,
+      "degree": 7,
+      "lc": "93576210",
+      "quotientAtMinusOne": "46788105",
+      "parity": 1,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 5,
+      "j": 3,
+      "degree": 10,
+      "lc": "-37128",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 7,
+      "j": 3,
+      "degree": 14,
+      "lc": "-18915",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 13,
+      "j": 3,
+      "degree": 26,
+      "lc": "-5460",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 15,
+      "j": 4,
+      "degree": 31,
+      "lc": "13849290",
+      "quotientAtMinusOne": "6924645",
+      "parity": 1,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 21,
+      "j": 3,
+      "degree": 35,
+      "lc": "-6240",
+      "quotientAtMinusOne": "-56160",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 35,
+      "j": 3,
+      "degree": 70,
+      "lc": "-741",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 39,
+      "j": 4,
+      "degree": 91,
+      "lc": "39270",
+      "quotientAtMinusOne": "1590435",
+      "parity": 1,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 65,
+      "j": 3,
+      "degree": 130,
+      "lc": "-210",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 91,
+      "j": 3,
+      "degree": 182,
+      "lc": "-105",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 105,
+      "j": 3,
+      "degree": 143,
+      "lc": "-13338",
+      "quotientAtMinusOne": "-3744",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 195,
+      "j": 2,
+      "degree": 191,
+      "lc": "-28",
+      "quotientAtMinusOne": "-14",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 273,
+      "j": 3,
+      "degree": 431,
+      "lc": "-1230",
+      "quotientAtMinusOne": "-1950",
+      "parity": 0,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 455,
+      "j": 3,
+      "degree": 863,
+      "lc": "387",
+      "quotientAtMinusOne": "231",
+      "parity": 1,
+      "carry": true
+    },
+    {
+      "g": 1365,
+      "e": 1365,
+      "j": 2,
+      "degree": 1151,
+      "lc": "-75",
+      "quotientAtMinusOne": "56",
+      "parity": 0,
+      "carry": true
+    }
+  ],
+  "e595": [
+    {
+      "g": 1785,
+      "e": 595,
+      "j": 2,
+      "degree": 595,
+      "lc": "3",
+      "quotientAtMinusOne": "0",
+      "parity": 0,
+      "carry": false
+    },
+    {
+      "g": 1785,
+      "e": 595,
+      "j": 3,
+      "degree": 1151,
+      "lc": "321",
+      "quotientAtMinusOne": "-48",
+      "parity": 0,
+      "carry": false
+    },
+    {
+      "g": 1785,
+      "e": 595,
+      "j": 4,
+      "degree": 1535,
+      "lc": "-374436",
+      "quotientAtMinusOne": "-97723",
+      "parity": 1,
+      "carry": false
+    }
+  ],
+  "hermite": [
+    {
+      "e": 3,
+      "j": 12,
+      "sSamples": "1,3,...,23",
+      "differenceOrder": 11,
+      "step": 2,
+      "highestDifference": "-497664",
+      "denominatorOfLeadingCoefficient": "2^11 * 11!",
+      "sampleQuotientValues": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "153",
+        "7017",
+        "56979",
+        "67275",
+        "-1718938",
+        "-15947802",
+        "-85913478",
+        "-351109398"
+      ]
+    },
+    {
+      "e": 5,
+      "j": 20,
+      "sSamples": "1,3,...,39",
+      "differenceOrder": 19,
+      "step": 2,
+      "highestDifference": "-40304640000",
+      "denominatorOfLeadingCoefficient": "2^19 * 19!",
+      "sampleQuotientValues": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11608",
+        "596656",
+        "-38524724",
+        "-1833451532",
+        "-34271683600",
+        "-396586268520",
+        "-3328122309540",
+        "-22023437855820",
+        "-121076606769360",
+        "-573021237835200",
+        "-2395317221920920",
+        "-9015968996547240"
+      ]
+    },
+    {
+      "e": 9,
+      "j": 36,
+      "sSamples": "1,3,...,71",
+      "differenceOrder": 35,
+      "step": 2,
+      "highestDifference": "-4437222213480873984",
+      "denominatorOfLeadingCoefficient": "2^35 * 35!",
+      "sampleQuotientValues": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "6509",
+        "16524234",
+        "7076943747",
+        "-268453907928",
+        "-44041446727743",
+        "-1597701026493183",
+        "-28907498159456283",
+        "-281647766132147691",
+        "-634639698202589901",
+        "26642165076803641089",
+        "531577475331659927163",
+        "6265110792136430212713",
+        "56352057331196135741463",
+        "420059378183981313443183",
+        "2704947472776812138624483",
+        "15438646458077840801075979",
+        "79506596251783212267915054",
+        "374372697280856356889469369",
+        "1628568829484599429221646404",
+        "6599746005454942825180121559",
+        "25087040113228543156243886118",
+        "89965058617790233630273797318",
+        "305863132780231907281916464446",
+        "990003637751207300406006420606"
+      ]
+    }
+  ]
+}

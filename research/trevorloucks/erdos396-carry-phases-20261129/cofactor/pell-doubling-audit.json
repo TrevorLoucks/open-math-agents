@@ -1,0 +1,349 @@
+{
+  "scope": "n-1 row only; not width-two divisibility",
+  "maxR": 6,
+  "trialLimit": "100000",
+  "factorResults": [
+    {
+      "r": 0,
+      "u": "3",
+      "factors": [
+        [
+          "3",
+          1
+        ]
+      ],
+      "unresolved": "1",
+      "complete": true
+    },
+    {
+      "r": 1,
+      "u": "17",
+      "factors": [
+        [
+          "17",
+          1
+        ]
+      ],
+      "unresolved": "1",
+      "complete": true
+    },
+    {
+      "r": 2,
+      "u": "577",
+      "factors": [
+        [
+          "577",
+          1
+        ]
+      ],
+      "unresolved": "1",
+      "complete": true
+    },
+    {
+      "r": 3,
+      "u": "665857",
+      "factors": [
+        [
+          "665857",
+          1
+        ]
+      ],
+      "unresolved": "1",
+      "complete": true
+    },
+    {
+      "r": 4,
+      "u": "886731088897",
+      "factors": [
+        [
+          "257",
+          1
+        ],
+        [
+          "1409",
+          1
+        ],
+        [
+          "2448769",
+          1
+        ]
+      ],
+      "unresolved": "1",
+      "complete": true
+    },
+    {
+      "r": 5,
+      "u": "1572584048032918633353217",
+      "factors": [
+        [
+          "11777",
+          1
+        ]
+      ],
+      "unresolved": "133530105122944606721",
+      "complete": false
+    }
+  ],
+  "rowResults": [
+    {
+      "r": 0,
+      "m": 1,
+      "u": "3",
+      "v": "2",
+      "n": "13",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 2,
+          "paid": 3
+        },
+        {
+          "p": "3",
+          "demand": 1,
+          "paid": 0
+        }
+      ],
+      "failing": [
+        {
+          "p": "3",
+          "demand": 1,
+          "paid": 0
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "m": 2,
+      "u": "17",
+      "v": "12",
+      "n": "433",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 4,
+          "paid": 5
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 2
+        }
+      ],
+      "failing": [
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 2
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "m": 4,
+      "u": "577",
+      "v": "408",
+      "n": "499393",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 6,
+          "paid": 11
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 2
+        },
+        {
+          "p": "17",
+          "demand": 2,
+          "paid": 2
+        }
+      ],
+      "failing": [
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 2
+        }
+      ]
+    },
+    {
+      "r": 3,
+      "m": 8,
+      "u": "665857",
+      "v": "470832",
+      "n": "665048316673",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 8,
+          "paid": 25
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 10
+        },
+        {
+          "p": "17",
+          "demand": 2,
+          "paid": 4
+        },
+        {
+          "p": "577",
+          "demand": 2,
+          "paid": 2
+        }
+      ],
+      "failing": []
+    },
+    {
+      "r": 4,
+      "m": 16,
+      "u": "886731088897",
+      "v": "627013566048",
+      "n": "1179438036024688975014913",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 10,
+          "paid": 44
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 26
+        },
+        {
+          "p": "17",
+          "demand": 2,
+          "paid": 11
+        },
+        {
+          "p": "577",
+          "demand": 2,
+          "paid": 4
+        },
+        {
+          "p": "665857",
+          "demand": 2,
+          "paid": 2
+        }
+      ],
+      "failing": []
+    },
+    {
+      "r": 5,
+      "m": 32,
+      "u": "1572584048032918633353217",
+      "v": "1111984844349868137938112",
+      "n": "3709530882191401409081314865680013296064226373633",
+      "rowPrimeFactorizationComplete": true,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 12,
+          "paid": 74
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 45
+        },
+        {
+          "p": "17",
+          "demand": 2,
+          "paid": 24
+        },
+        {
+          "p": "257",
+          "demand": 2,
+          "paid": 6
+        },
+        {
+          "p": "577",
+          "demand": 2,
+          "paid": 10
+        },
+        {
+          "p": "1409",
+          "demand": 2,
+          "paid": 5
+        },
+        {
+          "p": "665857",
+          "demand": 2,
+          "paid": 4
+        },
+        {
+          "p": "2448769",
+          "demand": 2,
+          "paid": 3
+        }
+      ],
+      "failing": []
+    },
+    {
+      "r": 6,
+      "m": 64,
+      "u": "4946041176255201878775086487573351061418968498177",
+      "v": "3497379255757941172020851852070562919437964212608",
+      "n": "36694984975817911465940106629892520918869136694001402859160775673910417183226380451088036278484993",
+      "rowPrimeFactorizationComplete": false,
+      "checks": [
+        {
+          "p": "2",
+          "demand": 14,
+          "paid": 163
+        },
+        {
+          "p": "3",
+          "demand": 3,
+          "paid": 87
+        },
+        {
+          "p": "17",
+          "demand": 2,
+          "paid": 46
+        },
+        {
+          "p": "257",
+          "demand": 2,
+          "paid": 22
+        },
+        {
+          "p": "577",
+          "demand": 2,
+          "paid": 15
+        },
+        {
+          "p": "1409",
+          "demand": 2,
+          "paid": 15
+        },
+        {
+          "p": "11777",
+          "demand": 2,
+          "paid": 12
+        },
+        {
+          "p": "665857",
+          "demand": 2,
+          "paid": 8
+        },
+        {
+          "p": "2448769",
+          "demand": 2,
+          "paid": 4
+        }
+      ],
+      "failing": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-11-30T00:48:47.753Z",
+  "scope": "Thirteen fixed bounded diagnostics; timing/RSS excluded from exact comparison; no infinite or asymptotic theorem verified by enumeration",
+  "checks": [
+    {
+      "script": "conductors/proper-factor-powers.ts",
+      "sourceSha256": "cf96085421404d62fb732bbe51a0a935890f61a2d36244aca31bbb2098f827c7",
+      "mathematicalSha256": "5e1212d48366c731a81186195399db871f28bac4d4e1fe38a8e6db95069bc38c",
+      "exitCode": 0,
+      "durationMs": 245
+    },
+    {
+      "script": "conductors/quartic-criterion-probe.ts",
+      "sourceSha256": "0fa5414df6d2e86ddd120a42f73048dadf69987b43afad2da8f8bd8d5177d666",
+      "mathematicalSha256": "6b31c7ce464bfdc5e64aa0a0b854b019535c02fdf0ca47cd1b789ff4d90a775e",
+      "exitCode": 0,
+      "durationMs": 23
+    },
+    {
+      "script": "conductors/direct-power-audit.ts",
+      "sourceSha256": "057f8b03c4e424eb28c388fe13b8275c8abcdf4d347de0f938501aab365a05b5",
+      "mathematicalSha256": "810b105b92d797e12b06c33c6d55cffc961637a29990b4b3b3e4b7fcaf73428a",
+      "exitCode": 0,
+      "durationMs": 208
+    },
+    {
+      "script": "conductors/normalized-all-factor-screen.ts",
+      "sourceSha256": "9db17f0a3873761cc275d711ac9469e330f011ede0d67572df3690373be4172b",
+      "mathematicalSha256": "188ea5f8772b83910f8bcd36b953bcfc26ec10a44d5e05f39514dd475e02c19e",
+      "exitCode": 0,
+      "durationMs": 462
+    },
+    {
+      "script": "conductors/top-quotient-values.ts",
+      "sourceSha256": "8e50775f54878f4702318c49e7d6b9575185720b3e0c318aa9fce100210180a6",
+      "mathematicalSha256": "7db85f5bdc1f8ffaf5e07b0540c9d1ff06b3e7393fe91e3d751c6f024c5643ff",
+      "exitCode": 0,
+      "durationMs": 458
+    },
+    {
+      "script": "conductors/rough-top-audit.ts",
+      "sourceSha256": "ae62b70b6b7693482e081e986d94795c760355f7f0f7fdbf9a3241296cfddec8",
+      "mathematicalSha256": "f7ab50d3c3ba084b98f3715de7f1b806ff4bba3a82056ed120594bfe18141d59",
+      "exitCode": 0,
+      "durationMs": 8641
+    },
+    {
+      "script": "conductors/normalized-and-hermite-audit.ts",
+      "sourceSha256": "845bc530d99db9808bc5cc85b7892a1bd19e14b01266b4cee1f431192e8426c6",
+      "mathematicalSha256": "cb1bb6da9d642994c1e216360934763d00716afe1da9111347af51655868d317",
+      "exitCode": 0,
+      "durationMs": 186
+    },
+    {
+      "script": "conductors/cofactor-positivity-check.ts",
+      "sourceSha256": "3cc49cee1653967e67058e55b408a10168e24cf96b6b71e593bf98fdceff1cc7",
+      "mathematicalSha256": "e45edcb3b017ee72a222c138418c9838b9e28ade844cd8c61a203edc5efac852",
+      "exitCode": 0,
+      "durationMs": 12
+    },
+    {
+      "script": "analytic/check_cofactor_obstruction.ts",
+      "sourceSha256": "08ee7b6d1cd044ed131629860b15251ffdba52a361711d0ad05bd4af50652925",
+      "mathematicalSha256": "549d046db28819636fbaad20e0ad14b6888a8504489c7dcf56eef09f11294b39",
+      "exitCode": 0,
+      "durationMs": 294
+    },
+    {
+      "script": "analytic/check_linear_phase.ts",
+      "sourceSha256": "0f54d389d5a16482dad9f1843c08820a753c87837687974d2479ba68c30fdd02",
+      "mathematicalSha256": "da960fca250a93a7999b16db50c9592843540a83c25975fd02874c696ca9f9fd",
+      "exitCode": 0,
+      "durationMs": 16
+    },
+    {
+      "script": "cofactor/carry-block-audit.ts",
+      "sourceSha256": "0de6ece4d896548662d8164b72d428d2261a2d18aa5f3160eccc93b7659dbd5b",
+      "mathematicalSha256": "b83244fe82ce7eab9501fcc407676be2d5d4fefb966d7004bc9bc2cf8ac2d2a9",
+      "exitCode": 0,
+      "durationMs": 111
+    },
+    {
+      "script": "cofactor/pell-doubling-audit.ts",
+      "sourceSha256": "eda8205f6ed5fe269c10b1e9ad69416cd6e6df6586b8a011e73969c53cd8e4d0",
+      "mathematicalSha256": "3b83691b1005fcc2f15f19d03bf45a7b6f1017fb3d61943c6724fc266d0220e9",
+      "exitCode": 0,
+      "durationMs": 14
+    },
+    {
+      "script": "algebra/eventual-remainder-diagnostics.ts",
+      "sourceSha256": "b19ba002ded3294b0243ee314ad43cd82df3fbb297187079a9ac7c3ba5f4af2d",
+      "mathematicalSha256": "8fdf46c73e1bb2c43186348374f1e0dce4b03b4dd8e5dedce450d269312099ac",
+      "exitCode": 0,
+      "durationMs": 59
+    }
+  ],
+  "allPassed": true,
+  "postPublicationRechecks": [
+    {
+      "script": "analytic/check_linear_phase.ts",
+      "reason": "Final trailing-blank-line normalization",
+      "checkedAt": "2026-11-30T00:59:13.182Z",
+      "exactOutputMatched": true
+    }
+  ]
+}

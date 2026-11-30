@@ -1,0 +1,7 @@
+// Fixed 56 triple-prime candidates from {3,5,7,11,13,17,19,23}.
+function divisors(ps:number[]){let a=[{d:1,parity:0}];for(const p of ps)a=[...a,...a.map(x=>({d:x.d*p,parity:x.parity^1}))];return a.sort((x,y)=>x.d-y.d)}
+function inverse(ps:number[],k:number,N:number){const a=Array<bigint>(N+1).fill(0n);a[0]=1n;for(const {d,parity} of divisors(ps)){if(d>N)continue;const mu=(ps.length-parity)%2?-1:1;for(let t=0;t<k;t++){if(mu===1){for(let i=d;i<=N;i++)a[i]-=a[i-d]}else{for(let i=N;i>=d;i--)a[i]+=a[i-d]}}}return a}
+function choose(n:number,k:number){let a=1n;for(let t=0;t<k;t++)a=a*BigInt(n-t)/BigInt(t+1);return a}
+function H(ps:number[],k:number){const e=ps.reduce((a,b)=>a*b,1),d=ps.reduce((a,b)=>a*(b-1),1),L=e-d;if(k*L<d)return{degree:k*L,lc:'1'};const b=inverse(ps,k+1,k*L);for(let j=d-1;j>=0;j--){let c=0n;for(let l=0;l<=k;l++){const t=k*L-j-l*e;if(t>=0)c+=choose(k,l)*b[t]}if(c)return{degree:j,lc:String(c)}}throw Error('zero remainder')}
+const primes=[3,5,7,11,13,17,19,23],rows=[];for(let a=0;a<primes.length;a++)for(let b=a+1;b<primes.length;b++)for(let c=b+1;c<primes.length;c++){const ps=[primes[a],primes[b],primes[c]],e=ps.reduce((a,b)=>a*b,1),d=ps.reduce((a,b)=>a*(b-1),1);if(e>=2*d||2*e<3*d)continue;const h2=H(ps,2);if(BigInt(h2.lc)>0n)continue;const h3=H(ps,3);rows.push({ps,e,d,h2,h3,quarticCriterion:BigInt(h3.lc)<0n&&3*d+h3.degree>2*e})}
+console.log(JSON.stringify({scope:'Exactly the 56 triple products of the stated eight primes, retaining 1/2<phi(e)/e<=2/3 and nonpositive H2; no unbounded search.',primes,rows},null,2));

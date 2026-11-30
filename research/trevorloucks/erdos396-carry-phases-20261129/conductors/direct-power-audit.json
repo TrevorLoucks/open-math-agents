@@ -1,0 +1,300 @@
+{
+  "scope": "Direct polynomial audit for e=195,385,455 with s=3 and five fixed top factors; independent of inverse-series algorithms.",
+  "rows": [
+    {
+      "e": 195,
+      "d": 96,
+      "h2": {
+        "degree": 95,
+        "lc": "-558",
+        "atMinusOne": "273"
+      },
+      "h3": {
+        "degree": 95,
+        "lc": "-15822",
+        "atMinusOne": "8049"
+      },
+      "remainders": [
+        {
+          "j": 2,
+          "remainder": {
+            "degree": 191,
+            "lc": "-12",
+            "atMinusOne": "6"
+          },
+          "quotient": {
+            "degree": 393,
+            "lc": "1",
+            "atMinusOne": "-6"
+          }
+        },
+        {
+          "j": 3,
+          "remainder": {
+            "degree": 287,
+            "lc": "1674",
+            "atMinusOne": "-819"
+          },
+          "quotient": {
+            "degree": 297,
+            "lc": "1",
+            "atMinusOne": "819"
+          }
+        },
+        {
+          "j": 4,
+          "remainder": {
+            "degree": 383,
+            "lc": "-15858",
+            "atMinusOne": "8031"
+          },
+          "quotient": {
+            "degree": 201,
+            "lc": "1",
+            "atMinusOne": "-8031"
+          }
+        },
+        {
+          "j": 5,
+          "remainder": {
+            "degree": 479,
+            "lc": "4955",
+            "atMinusOne": "5352"
+          },
+          "quotient": {
+            "degree": 105,
+            "lc": "1",
+            "atMinusOne": "-5352"
+          }
+        },
+        {
+          "j": 6,
+          "remainder": {
+            "degree": 575,
+            "lc": "504",
+            "atMinusOne": "-304"
+          },
+          "quotient": {
+            "degree": 9,
+            "lc": "1",
+            "atMinusOne": "304"
+          }
+        },
+        {
+          "j": 7,
+          "remainder": {
+            "degree": 585,
+            "lc": "1",
+            "atMinusOne": "0"
+          },
+          "quotient": {
+            "degree": 0,
+            "lc": "0",
+            "atMinusOne": "0"
+          }
+        }
+      ]
+    },
+    {
+      "e": 385,
+      "d": 240,
+      "h2": {
+        "degree": 238,
+        "lc": "-6",
+        "atMinusOne": "-13"
+      },
+      "h3": {
+        "degree": 239,
+        "lc": "-352",
+        "atMinusOne": "226"
+      },
+      "remainders": [
+        {
+          "j": 2,
+          "remainder": {
+            "degree": 385,
+            "lc": "3",
+            "atMinusOne": "0"
+          },
+          "quotient": {
+            "degree": 675,
+            "lc": "1",
+            "atMinusOne": "0"
+          }
+        },
+        {
+          "j": 3,
+          "remainder": {
+            "degree": 718,
+            "lc": "18",
+            "atMinusOne": "39"
+          },
+          "quotient": {
+            "degree": 435,
+            "lc": "1",
+            "atMinusOne": "-39"
+          }
+        },
+        {
+          "j": 4,
+          "remainder": {
+            "degree": 959,
+            "lc": "-352",
+            "atMinusOne": "226"
+          },
+          "quotient": {
+            "degree": 195,
+            "lc": "1",
+            "atMinusOne": "-226"
+          }
+        },
+        {
+          "j": 5,
+          "remainder": {
+            "degree": 1155,
+            "lc": "1",
+            "atMinusOne": "0"
+          },
+          "quotient": {
+            "degree": 0,
+            "lc": "0",
+            "atMinusOne": "0"
+          }
+        }
+      ]
+    },
+    {
+      "e": 455,
+      "d": 288,
+      "h2": {
+        "degree": 287,
+        "lc": "-129",
+        "atMinusOne": "77"
+      },
+      "h3": {
+        "degree": 287,
+        "lc": "13812",
+        "atMinusOne": "2476"
+      },
+      "remainders": [
+        {
+          "j": 2,
+          "remainder": {
+            "degree": 455,
+            "lc": "3",
+            "atMinusOne": "0"
+          },
+          "quotient": {
+            "degree": 789,
+            "lc": "1",
+            "atMinusOne": "0"
+          }
+        },
+        {
+          "j": 3,
+          "remainder": {
+            "degree": 863,
+            "lc": "387",
+            "atMinusOne": "-231"
+          },
+          "quotient": {
+            "degree": 501,
+            "lc": "1",
+            "atMinusOne": "231"
+          }
+        },
+        {
+          "j": 4,
+          "remainder": {
+            "degree": 1151,
+            "lc": "13812",
+            "atMinusOne": "2476"
+          },
+          "quotient": {
+            "degree": 213,
+            "lc": "1",
+            "atMinusOne": "-2476"
+          }
+        },
+        {
+          "j": 5,
+          "remainder": {
+            "degree": 1365,
+            "lc": "1",
+            "atMinusOne": "0"
+          },
+          "quotient": {
+            "degree": 0,
+            "lc": "0",
+            "atMinusOne": "0"
+          }
+        }
+      ]
+    },
+    {
+      "top": 105,
+      "quotient": {
+        "degree": 9,
+        "lc": "1",
+        "atMinusOne": "0"
+      },
+      "remainder": {
+        "degree": 95,
+        "lc": "3",
+        "atMinusOne": "0"
+      }
+    },
+    {
+      "top": 165,
+      "quotient": {
+        "degree": 5,
+        "lc": "1",
+        "atMinusOne": "-2"
+      },
+      "remainder": {
+        "degree": 159,
+        "lc": "-1",
+        "atMinusOne": "2"
+      }
+    },
+    {
+      "top": 195,
+      "quotient": {
+        "degree": 3,
+        "lc": "1",
+        "atMinusOne": "-2"
+      },
+      "remainder": {
+        "degree": 191,
+        "lc": "-4",
+        "atMinusOne": "2"
+      }
+    },
+    {
+      "top": 1155,
+      "quotient": {
+        "degree": 195,
+        "lc": "1",
+        "atMinusOne": "47"
+      },
+      "remainder": {
+        "degree": 959,
+        "lc": "263",
+        "atMinusOne": "-47"
+      }
+    },
+    {
+      "top": 1365,
+      "quotient": {
+        "degree": 213,
+        "lc": "1",
+        "atMinusOne": "56"
+      },
+      "remainder": {
+        "degree": 1151,
+        "lc": "-75",
+        "atMinusOne": "-56"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "residueCases": 250202,
+  "halfCases": 10446,
+  "blockCases": 2933,
+  "extendedPhaseCases": 5517,
+  "scaledBlockCases": 4200,
+  "allChecksPassed": true,
+  "scope": "bounded exact audit of canonical residue formula, half-modulus phase, block length, and full-demand threshold; not a proof by enumeration"
+}

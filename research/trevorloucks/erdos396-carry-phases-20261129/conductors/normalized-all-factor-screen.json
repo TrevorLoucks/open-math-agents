@@ -1,0 +1,4462 @@
+{
+  "scope": "All subsets of ten stated odd primes, g<=15015 and phi(g)<g/2; each rejected factor exhausts every possible power when marked bad. Unknown means the stated cap of 12 was reached.",
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31
+  ],
+  "maxG": 15015,
+  "counts": {
+    "candidates": 38,
+    "good": 25,
+    "bad": 13,
+    "unknown": 0
+  },
+  "rows": [
+    {
+      "g": 105,
+      "phi": 48,
+      "factors": [
+        3,
+        5,
+        7
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 105,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 95,
+            "lc": "3",
+            "parity": 0,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 165,
+      "phi": 80,
+      "factors": [
+        3,
+        5,
+        11
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "18810",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 55,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 195,
+      "phi": 96,
+      "factors": [
+        3,
+        5,
+        13
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-1404",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 65,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 1155,
+      "phi": 480,
+      "factors": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-221760",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-26565",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-52668",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 47,
+          "lc": "1574100",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 77,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 77,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 154,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-9405",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 231,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 359,
+          "lc": "-1440",
+          "parity": 0
+        },
+        {
+          "e": 385,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 718,
+          "lc": "18",
+          "parity": 1
+        },
+        {
+          "e": 1155,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 959,
+            "lc": "263",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 1365,
+      "phi": 576,
+      "factors": [
+        3,
+        5,
+        7,
+        13
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "93576210",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-37128",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "13849290",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 35,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 91,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 91,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 182,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-13338",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 273,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 431,
+          "lc": "-1230",
+          "parity": 0
+        },
+        {
+          "e": 455,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 863,
+          "lc": "387",
+          "parity": 1
+        },
+        {
+          "e": 1365,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 1151,
+            "lc": "-75",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 1785,
+      "phi": 768,
+      "factors": [
+        3,
+        5,
+        7,
+        17
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 595,
+        "status": "bad",
+        "maxJ": 4,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 595,
+            "lc": "3",
+            "parity": 0,
+            "carry": false
+          },
+          {
+            "j": 3,
+            "degree": 1151,
+            "lc": "321",
+            "parity": 0,
+            "carry": false
+          },
+          {
+            "j": 4,
+            "degree": 1535,
+            "lc": "-374436",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      },
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "209583990",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-63546",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-32385",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "31215366",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 17,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 34,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 35,
+          "lc": "-10710",
+          "parity": 0
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-1275",
+          "parity": 0
+        },
+        {
+          "e": 51,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 119,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 85,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 170,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-23256",
+          "parity": 0
+        },
+        {
+          "e": 119,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 238,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 255,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 511,
+          "lc": "666330",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 357,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 767,
+          "lc": "-14040",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 595,
+          "status": "bad",
+          "maxJ": 4,
+          "tested": [
+            {
+              "j": 2,
+              "degree": 595,
+              "lc": "3",
+              "parity": 0,
+              "carry": false
+            },
+            {
+              "j": 3,
+              "degree": 1151,
+              "lc": "321",
+              "parity": 0,
+              "carry": false
+            },
+            {
+              "j": 4,
+              "degree": 1535,
+              "lc": "-374436",
+              "parity": 1,
+              "carry": false
+            }
+          ]
+        },
+        {
+          "e": 1785,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 1535,
+            "lc": "45",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 1995,
+      "phi": 864,
+      "factors": [
+        3,
+        5,
+        7,
+        19
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-662340",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-79401",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-158004",
+          "parity": 0
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 47,
+          "lc": "8304900",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 133,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-29241",
+          "parity": 0
+        },
+        {
+          "e": 133,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 266,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 431,
+          "lc": "2268",
+          "parity": 1
+        },
+        {
+          "e": 399,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 647,
+          "lc": "-1290",
+          "parity": 0
+        },
+        {
+          "e": 665,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1727,
+          "lc": "214915",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 1995,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 1727,
+            "lc": "-77",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 2145,
+      "phi": 960,
+      "factors": [
+        3,
+        5,
+        11,
+        13
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "363993630",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-91806",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "54399774",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 55,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 91,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 143,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 286,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 429,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 715,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 715,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1430,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 2145,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 1919,
+            "lc": "-162",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 2415,
+      "phi": 1056,
+      "factors": [
+        3,
+        5,
+        7,
+        23
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-970830",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-116403",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-59340",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-231840",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 47,
+          "lc": "14814300",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 23,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 46,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-2346",
+          "parity": 0
+        },
+        {
+          "e": 69,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 161,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-43263",
+          "parity": 0
+        },
+        {
+          "e": 115,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 230,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 161,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 322,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 345,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 703,
+          "lc": "143640",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 483,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1055,
+          "lc": "-117600",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 805,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1583,
+          "lc": "-54",
+          "parity": 0
+        },
+        {
+          "e": 2415,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 2111,
+            "lc": "-44",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 2805,
+      "phi": 1280,
+      "factors": [
+        3,
+        5,
+        11,
+        17
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 2805,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 2559,
+            "lc": "37",
+            "parity": 0,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 3003,
+      "phi": 1440,
+      "factors": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-1501500",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-91806",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-37128",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-26565",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 47,
+          "lc": "28631460",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 77,
+          "lc": "728910",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 65,
+          "lc": "-8778",
+          "parity": 0
+        },
+        {
+          "e": 77,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 154,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 91,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 182,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 143,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 286,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 231,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 359,
+          "lc": "-11232",
+          "parity": 0
+        },
+        {
+          "e": 273,
+          "status": "good",
+          "j": 6,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 863,
+          "lc": "-4763543400",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 429,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 959,
+          "lc": "28140",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 1001,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2002,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 3003,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 2879,
+            "lc": "106",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3045,
+      "phi": 1344,
+      "factors": [
+        3,
+        5,
+        7,
+        29
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "1042589730",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-185136",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "156601914",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 35,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 203,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-69426",
+          "parity": 0
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 203,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 406,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 8,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1791,
+          "lc": "-23420564112",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 609,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1007,
+          "lc": "-270",
+          "parity": 0
+        },
+        {
+          "e": 1015,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 2687,
+          "lc": "25242",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 3045,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 2687,
+            "lc": "75",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3135,
+      "phi": 1440,
+      "factors": [
+        3,
+        5,
+        11,
+        19
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-1636470",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-196251",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-391248",
+          "parity": 0
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 77,
+          "lc": "830490",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 133,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 209,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 418,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 431,
+          "lc": "5940",
+          "parity": 1
+        },
+        {
+          "e": 627,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1045,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1045,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2090,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 3135,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 2879,
+            "lc": "351",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3255,
+      "phi": 1440,
+      "factors": [
+        3,
+        5,
+        7,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-1764210",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-211575",
+          "parity": 0
+        },
+        {
+          "e": 7,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 14,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-421848",
+          "parity": 0
+        },
+        {
+          "e": 21,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 47,
+          "lc": "36521100",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-5460",
+          "parity": 0
+        },
+        {
+          "e": 35,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 70,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 217,
+          "lc": "39270",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 105,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 143,
+          "lc": "-79515",
+          "parity": 0
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-210",
+          "parity": 0
+        },
+        {
+          "e": 217,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 434,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 959,
+          "lc": "23940",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 651,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1079,
+          "lc": "-90",
+          "parity": 0
+        },
+        {
+          "e": 1085,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2159,
+          "lc": "-54",
+          "parity": 0
+        },
+        {
+          "e": 3255,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 2879,
+            "lc": "-7",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3315,
+      "phi": 1536,
+      "factors": [
+        3,
+        5,
+        13,
+        17
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 3315,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 3071,
+            "lc": "-77",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 3705,
+      "phi": 1728,
+      "factors": [
+        3,
+        5,
+        13,
+        19
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "1879079670",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-274170",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "282847110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 91,
+          "lc": "830490",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 95,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 247,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 494,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 575,
+          "lc": "-652080",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 741,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1235,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1235,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2470,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 3705,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 3455,
+            "lc": "6",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3795,
+      "phi": 1760,
+      "factors": [
+        3,
+        5,
+        11,
+        23
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-2398440",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-287661",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-59340",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-573804",
+          "parity": 0
+        },
+        {
+          "e": 23,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 46,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 77,
+          "lc": "1481430",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-2346",
+          "parity": 0
+        },
+        {
+          "e": 69,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 161,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 115,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 230,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 253,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 506,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 345,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 703,
+          "lc": "677160",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 759,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1265,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1265,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2530,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 3795,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 3519,
+            "lc": "-38",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 3927,
+      "phi": 1920,
+      "factors": [
+        3,
+        7,
+        11,
+        17
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 3927,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 3839,
+            "lc": "-4",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 4389,
+      "phi": 2160,
+      "factors": [
+        3,
+        7,
+        11,
+        19
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 4389,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 4319,
+            "lc": "7",
+            "parity": 0,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 4485,
+      "phi": 2112,
+      "factors": [
+        3,
+        5,
+        13,
+        23
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "3334660290",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-401856",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-59340",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "502802586",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 23,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 46,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 91,
+          "lc": "1481430",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-2346",
+          "parity": 0
+        },
+        {
+          "e": 69,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 115,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 115,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 230,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 299,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 598,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 345,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 527,
+          "lc": "-4212",
+          "parity": 0
+        },
+        {
+          "e": 897,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1495,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1495,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2990,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 4485,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 4223,
+            "lc": "59",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 4641,
+      "phi": 2304,
+      "factors": [
+        3,
+        7,
+        13,
+        17
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 4641,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 4607,
+            "lc": "-7",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 4785,
+      "phi": 2240,
+      "factors": [
+        3,
+        5,
+        11,
+        29
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "4050090990",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-457446",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "610985166",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 55,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 203,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 319,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 638,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 6,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1343,
+          "lc": "-2608937100",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 957,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1595,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1595,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 3190,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 4785,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 4479,
+            "lc": "-81",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 4845,
+      "phi": 2304,
+      "factors": [
+        3,
+        5,
+        17,
+        19
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "4204461930",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-468996",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "634332594",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 17,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 34,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-32385",
+          "parity": 0
+        },
+        {
+          "e": 51,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 119,
+          "lc": "830490",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 95,
+          "lc": "-10710",
+          "parity": 0
+        },
+        {
+          "e": 85,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 170,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-1275",
+          "parity": 0
+        },
+        {
+          "e": 255,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 511,
+          "lc": "18447822",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 575,
+          "lc": "-1550400",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 323,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 646,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 969,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1615,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1615,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 3230,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 4845,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 4607,
+            "lc": "239",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 5115,
+      "phi": 2400,
+      "factors": [
+        3,
+        5,
+        11,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-4357980",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-522753",
+          "parity": 0
+        },
+        {
+          "e": 11,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 22,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-1043460",
+          "parity": 0
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-13530",
+          "parity": 0
+        },
+        {
+          "e": 33,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 77,
+          "lc": "3652110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 55,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 110,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 217,
+          "lc": "157410",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-528",
+          "parity": 0
+        },
+        {
+          "e": 165,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 159,
+            "lc": "-1",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 341,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 682,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 959,
+          "lc": "112860",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 1023,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1705,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1705,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 3410,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 5115,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 4799,
+            "lc": "-44",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 5187,
+      "phi": 2592,
+      "factors": [
+        3,
+        7,
+        13,
+        19
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 5187,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 5183,
+            "lc": "1",
+            "parity": 0,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 5313,
+      "phi": 2640,
+      "factors": [
+        3,
+        7,
+        11,
+        23
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 5313,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 5278,
+            "lc": "-8",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 5655,
+      "phi": 2688,
+      "factors": [
+        3,
+        5,
+        13,
+        29
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-5327010",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-639015",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-1275768",
+          "parity": 0
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 65,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 145,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 377,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 754,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 667,
+          "lc": "-1404",
+          "parity": 0
+        },
+        {
+          "e": 1131,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1885,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1885,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 3770,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 5655,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 5375,
+            "lc": "219",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 5865,
+      "phi": 2816,
+      "factors": [
+        3,
+        5,
+        17,
+        23
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "7460596710",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-687378",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "1127053590",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 17,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 34,
+          "lc": "-59340",
+          "parity": 0
+        },
+        {
+          "e": 23,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 46,
+          "lc": "-32385",
+          "parity": 0
+        },
+        {
+          "e": 51,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 119,
+          "lc": "1481430",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 69,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 115,
+          "lc": "-10710",
+          "parity": 0
+        },
+        {
+          "e": 85,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 170,
+          "lc": "-2346",
+          "parity": 0
+        },
+        {
+          "e": 115,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 230,
+          "lc": "-1275",
+          "parity": 0
+        },
+        {
+          "e": 255,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 511,
+          "lc": "33716298",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 345,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 527,
+          "lc": "-7344",
+          "parity": 0
+        },
+        {
+          "e": 391,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 782,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 1173,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1955,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 1955,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 3910,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 5865,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 5631,
+            "lc": "-101",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 6045,
+      "phi": 2880,
+      "factors": [
+        3,
+        5,
+        13,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "8169176730",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-730236",
+          "parity": 0
+        },
+        {
+          "e": 13,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 26,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "1234323714",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-18915",
+          "parity": 0
+        },
+        {
+          "e": 39,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 91,
+          "lc": "3652110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 65,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 130,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 155,
+          "lc": "-6240",
+          "parity": 0
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-741",
+          "parity": 0
+        },
+        {
+          "e": 195,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 191,
+            "lc": "-4",
+            "parity": 0,
+            "carry": true
+          }
+        },
+        {
+          "e": 403,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 806,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 713,
+          "lc": "-1404",
+          "parity": 0
+        },
+        {
+          "e": 1209,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2015,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 2015,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 4030,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 6045,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 5759,
+            "lc": "29",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 6555,
+      "phi": 3168,
+      "factors": [
+        3,
+        5,
+        19,
+        23
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 6555,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 6335,
+            "lc": "-569",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 7395,
+      "phi": 3584,
+      "factors": [
+        3,
+        5,
+        17,
+        29
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-9110640",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-1092981",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-2183004",
+          "parity": 0
+        },
+        {
+          "e": 17,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 34,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-32385",
+          "parity": 0
+        },
+        {
+          "e": 51,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 85,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 85,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 170,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 145,
+          "lc": "-10710",
+          "parity": 0
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-1275",
+          "parity": 0
+        },
+        {
+          "e": 255,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 383,
+          "lc": "-175392",
+          "parity": 0
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 667,
+          "lc": "-2448",
+          "parity": 0
+        },
+        {
+          "e": 493,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 986,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 1479,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2465,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 2465,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 4930,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 7395,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 7167,
+            "lc": "-8",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 7905,
+      "phi": 3840,
+      "factors": [
+        3,
+        5,
+        17,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "18274573470",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-1248990",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "2765089950",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 17,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 34,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-32385",
+          "parity": 0
+        },
+        {
+          "e": 51,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 119,
+          "lc": "3652110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 85,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 170,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 155,
+          "lc": "-10710",
+          "parity": 0
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-1275",
+          "parity": 0
+        },
+        {
+          "e": 255,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 511,
+          "lc": "85575810",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 713,
+          "lc": "-2448",
+          "parity": 0
+        },
+        {
+          "e": 527,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1054,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 1581,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2635,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 2635,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5270,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 7905,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 7679,
+            "lc": "9",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 8265,
+      "phi": 4032,
+      "factors": [
+        3,
+        5,
+        19,
+        29
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "20887754310",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-1365378",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "3161114550",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 95,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 203,
+          "lc": "830490",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 575,
+          "lc": "-8331120",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 6,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1343,
+          "lc": "-61938286200",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 551,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1102,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 1653,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2755,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 2755,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5510,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 8265,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 8063,
+            "lc": "65",
+            "parity": 1,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 8835,
+      "phi": 4320,
+      "factors": [
+        3,
+        5,
+        19,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5,
+          "lc": "-13005120",
+          "parity": 0
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-1560261",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 23,
+          "lc": "-3116988",
+          "parity": 0
+        },
+        {
+          "e": 19,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 38,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-40470",
+          "parity": 0
+        },
+        {
+          "e": 57,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 133,
+          "lc": "3652110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 217,
+          "lc": "830490",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 95,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 190,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-1596",
+          "parity": 0
+        },
+        {
+          "e": 285,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 431,
+          "lc": "50220",
+          "parity": 1
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 959,
+          "lc": "662796",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 589,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1178,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 1767,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 2945,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 2945,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 5890,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 8835,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 8639,
+            "lc": "-55",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 10005,
+      "phi": 4928,
+      "factors": [
+        3,
+        5,
+        23,
+        29
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 10005,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 9855,
+            "lc": "48",
+            "parity": 0,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 10695,
+      "phi": 5280,
+      "factors": [
+        3,
+        5,
+        23,
+        31
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 10695,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 10559,
+            "lc": "-64",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    },
+    {
+      "g": 13485,
+      "phi": 6720,
+      "factors": [
+        3,
+        5,
+        29,
+        31
+      ],
+      "status": "good",
+      "certificates": [
+        {
+          "e": 1,
+          "status": "good",
+          "j": 3,
+          "reason": "q=(X+1)/2: negative quadratic coefficient in q"
+        },
+        {
+          "e": 3,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 7,
+          "lc": "90760981290",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 5,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 10,
+          "lc": "-3635556",
+          "parity": 0
+        },
+        {
+          "e": 15,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 31,
+          "lc": "13758847986",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 29,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 58,
+          "lc": "-107880",
+          "parity": 0
+        },
+        {
+          "e": 31,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 62,
+          "lc": "-94395",
+          "parity": 0
+        },
+        {
+          "e": 87,
+          "status": "good",
+          "j": 4,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 203,
+          "lc": "3652110",
+          "parity": 1,
+          "carry": true
+        },
+        {
+          "e": 93,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 155,
+          "lc": "-31320",
+          "parity": 0
+        },
+        {
+          "e": 145,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 290,
+          "lc": "-4278",
+          "parity": 0
+        },
+        {
+          "e": 155,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 310,
+          "lc": "-3741",
+          "parity": 0
+        },
+        {
+          "e": 435,
+          "status": "good",
+          "j": 8,
+          "reason": "exact reciprocal-series remainder and quotient parity",
+          "degree": 1791,
+          "lc": "-19081988325042192",
+          "parity": 0,
+          "carry": true
+        },
+        {
+          "e": 465,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 713,
+          "lc": "-7308",
+          "parity": 0
+        },
+        {
+          "e": 899,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 1798,
+          "lc": "-105",
+          "parity": 0
+        },
+        {
+          "e": 2697,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 4495,
+          "lc": "-30",
+          "parity": 0
+        },
+        {
+          "e": 4495,
+          "status": "good",
+          "j": 3,
+          "reason": "exact normalized cube criterion",
+          "degree": 8990,
+          "lc": "-3",
+          "parity": 0
+        },
+        {
+          "e": 13485,
+          "status": "good",
+          "j": 2,
+          "reason": "own normalized square scales by odd multiplier",
+          "base": {
+            "j": 2,
+            "degree": 13439,
+            "lc": "-8",
+            "parity": 0,
+            "carry": true
+          }
+        }
+      ]
+    },
+    {
+      "g": 15015,
+      "phi": 5760,
+      "factors": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "status": "bad",
+      "firstFailure": {
+        "e": 15015,
+        "status": "bad",
+        "maxJ": 2,
+        "tested": [
+          {
+            "j": 2,
+            "degree": 11519,
+            "lc": "-5850",
+            "parity": 1,
+            "carry": false
+          }
+        ]
+      }
+    }
+  ]
+}

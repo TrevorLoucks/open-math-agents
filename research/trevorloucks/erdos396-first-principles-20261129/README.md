@@ -6,6 +6,8 @@ Date: 2026-11-29. This continues the [initial package](../erdos396-20261129/READ
 
 Trevor requested pursuit of all five previously identified directions, with particular emphasis on a fresh first-principles formulation. The investigation and independent reviews were carried out by separately tasked AI agents; these reviews are not external mathematical peer review. Primary sources and previous contributors are credited in the individual notes.
 
+Continuation: [carry phases, conductor saturation, and the fixed-coefficient sieve](../erdos396-carry-phases-20261129/README.md) records the next research phase. The main problem remains open.
+
 ## 1. Strongest positive result
 
 Write

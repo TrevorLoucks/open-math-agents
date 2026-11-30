@@ -1,0 +1,30 @@
+{
+  "primeCount": 85,
+  "tested": 4846,
+  "equalityCuts": 170,
+  "adverse": 3538,
+  "example": [
+    {
+      "primeClass": 1,
+      "H": 1,
+      "p": 300007,
+      "residues": [
+        2,
+        2,
+        1
+      ],
+      "valuation": 2
+    },
+    {
+      "primeClass": 2,
+      "H": 2,
+      "p": 300017,
+      "residues": [
+        2,
+        1,
+        1
+      ],
+      "valuation": 1
+    }
+  ]
+}

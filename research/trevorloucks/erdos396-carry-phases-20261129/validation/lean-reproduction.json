@@ -1,0 +1,104 @@
+{
+  "scope": "Five kernel-checked local arithmetic and degree-barrier theorems. Spectral, sieve and density arguments remain written mathematics.",
+  "checkedAt": "2026-11-30T00:49:26.534Z",
+  "pins": {
+    "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "toolchain": "leanprover/lean4:v4.33.1"
+  },
+  "sources": [
+    {
+      "name": "Constructive396CyclotomicDegreeBarrier",
+      "source": "../erdos396-extended-20261129/lemmas/Constructive396CyclotomicDegreeBarrier.lean",
+      "dependency": true,
+      "sourceSha256": "8fb6ac8a765d83b2e07b24d0c8c5e8d3ae4112c41dd281f543d049771cd5a135",
+      "stagedSha256": "8fb6ac8a765d83b2e07b24d0c8c5e8d3ae4112c41dd281f543d049771cd5a135"
+    },
+    {
+      "name": "SignIndependentRemainder",
+      "source": "cofactor/SignIndependentRemainder.lean",
+      "dependency": false,
+      "sourceSha256": "66ab809dcb762c7f51376a5547bd34ac7448b132bb2bdf9a096ec054c6302240",
+      "stagedSha256": "b0710450eb29b5bc6a90123186e60c8befa0ebed630ba20458197a558c9aa858"
+    },
+    {
+      "name": "ResiduePhaseCarry",
+      "source": "algebra/ResiduePhaseCarry.lean",
+      "dependency": false,
+      "sourceSha256": "13b9c20c2db84c71ae7c7b120b2cf984a1695d6ed9efa6b9045096e287577044",
+      "stagedSha256": "13b9c20c2db84c71ae7c7b120b2cf984a1695d6ed9efa6b9045096e287577044"
+    },
+    {
+      "name": "Audit",
+      "source": "algebra/Audit.lean",
+      "audit": true,
+      "sourceSha256": "2a4ca22dceb5b3751bcc8402943dde0ec8becf29a9760f9d24176d6e61550c82",
+      "stagedSha256": "ad6ff01c3d01020608d08575903b3dc80a49b6772b623b53132756ca3c41db64"
+    }
+  ],
+  "checks": [
+    {
+      "module": "Constructive396CyclotomicDegreeBarrier",
+      "exitCode": 0,
+      "durationMs": 5777
+    },
+    {
+      "module": "SignIndependentRemainder",
+      "exitCode": 0,
+      "durationMs": 5640
+    },
+    {
+      "module": "ResiduePhaseCarry",
+      "exitCode": 0,
+      "durationMs": 8270
+    },
+    {
+      "module": "Audit",
+      "exitCode": 0,
+      "durationMs": 7771
+    }
+  ],
+  "axiomAudits": [
+    {
+      "theorem": "Constructive396.binomial_remainder_degree_barrier_of_ne_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Constructive396.binomial_remainder_half_degree_barrier_of_ne_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Erdos396ResiduePhase.carry_of_inverse_phase",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Erdos396ResiduePhase.finite_inverse_phase_carries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Erdos396ResiduePhase.prime_power_dvd_of_inverse_phase_carries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "allPassed": true
+}

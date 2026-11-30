@@ -1,0 +1,123 @@
+{
+  "scope": "Exactly the 56 triple products of the stated eight primes, retaining 1/2<phi(e)/e<=2/3 and nonpositive H2; no unbounded search.",
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23
+  ],
+  "rows": [
+    {
+      "ps": [
+        3,
+        5,
+        19
+      ],
+      "e": 285,
+      "d": 144,
+      "h2": {
+        "degree": 143,
+        "lc": "-108"
+      },
+      "h3": {
+        "degree": 143,
+        "lc": "-2280"
+      },
+      "quarticCriterion": true
+    },
+    {
+      "ps": [
+        3,
+        7,
+        17
+      ],
+      "e": 357,
+      "d": 192,
+      "h2": {
+        "degree": 191,
+        "lc": "-81"
+      },
+      "h3": {
+        "degree": 191,
+        "lc": "-1404"
+      },
+      "quarticCriterion": true
+    },
+    {
+      "ps": [
+        3,
+        7,
+        23
+      ],
+      "e": 483,
+      "d": 264,
+      "h2": {
+        "degree": 263,
+        "lc": "-9"
+      },
+      "h3": {
+        "degree": 263,
+        "lc": "-11760"
+      },
+      "quarticCriterion": true
+    },
+    {
+      "ps": [
+        5,
+        7,
+        11
+      ],
+      "e": 385,
+      "d": 240,
+      "h2": {
+        "degree": 238,
+        "lc": "-6"
+      },
+      "h3": {
+        "degree": 239,
+        "lc": "-352"
+      },
+      "quarticCriterion": true
+    },
+    {
+      "ps": [
+        5,
+        7,
+        13
+      ],
+      "e": 455,
+      "d": 288,
+      "h2": {
+        "degree": 287,
+        "lc": "-129"
+      },
+      "h3": {
+        "degree": 287,
+        "lc": "13812"
+      },
+      "quarticCriterion": false
+    },
+    {
+      "ps": [
+        5,
+        7,
+        17
+      ],
+      "e": 595,
+      "d": 384,
+      "h2": {
+        "degree": 383,
+        "lc": "-107"
+      },
+      "h3": {
+        "degree": 383,
+        "lc": "-374436"
+      },
+      "quarticCriterion": true
+    }
+  ]
+}
