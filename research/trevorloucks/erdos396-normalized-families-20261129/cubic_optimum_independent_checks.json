@@ -1,0 +1,507 @@
+{
+  "status": "passed",
+  "scope": "exact phase flags at compatible integer moduli, complete45-class census, explicit polynomial certificate; moduli are not asserted prime; analytic transfer is separate",
+  "sourceSha256": "05f93f258199d9eba77c4904684b5095dfa98c10f3f0c7aefad827a3e8460047",
+  "directFlags": 26496,
+  "admissibleClasses": 45,
+  "unitClasses": 32,
+  "pareto": [
+    {
+      "residue": 83,
+      "badCounts": [
+        32,
+        16
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "residue": 0,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 3,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 5,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 7,
+      "badCounts": [
+        128,
+        80
+      ]
+    },
+    {
+      "residue": 8,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 13,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 15,
+      "badCounts": [
+        112,
+        56
+      ]
+    },
+    {
+      "residue": 17,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 23,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 25,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 27,
+      "badCounts": [
+        224,
+        96
+      ]
+    },
+    {
+      "residue": 32,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 33,
+      "badCounts": [
+        160,
+        96
+      ]
+    },
+    {
+      "residue": 35,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 37,
+      "badCounts": [
+        224,
+        112
+      ]
+    },
+    {
+      "residue": 40,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 43,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 45,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 47,
+      "badCounts": [
+        192,
+        96
+      ]
+    },
+    {
+      "residue": 48,
+      "badCounts": [
+        224,
+        112
+      ]
+    },
+    {
+      "residue": 53,
+      "badCounts": [
+        256,
+        112
+      ]
+    },
+    {
+      "residue": 55,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 57,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 63,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 65,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 67,
+      "badCounts": [
+        64,
+        48
+      ]
+    },
+    {
+      "residue": 72,
+      "badCounts": [
+        64,
+        32
+      ]
+    },
+    {
+      "residue": 73,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 75,
+      "badCounts": [
+        112,
+        56
+      ]
+    },
+    {
+      "residue": 77,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 80,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 83,
+      "badCounts": [
+        32,
+        16
+      ]
+    },
+    {
+      "residue": 85,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 87,
+      "badCounts": [
+        160,
+        64
+      ]
+    },
+    {
+      "residue": 88,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 93,
+      "badCounts": [
+        96,
+        64
+      ]
+    },
+    {
+      "residue": 95,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 97,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 103,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 105,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 107,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 112,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 113,
+      "badCounts": [
+        192,
+        80
+      ]
+    },
+    {
+      "residue": 115,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 117,
+      "badCounts": [
+        112,
+        56
+      ]
+    }
+  ],
+  "smallCertificate": {
+    "X0": "83",
+    "step": "105840000",
+    "profiles": [
+      {
+        "root": "-8",
+        "content": "7",
+        "slope": "15120000",
+        "intercept": "13",
+        "badCounts": [
+          16,
+          8
+        ]
+      },
+      {
+        "root": "3",
+        "content": "80",
+        "slope": "1323000",
+        "intercept": "1",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "5",
+        "content": "6",
+        "slope": "17640000",
+        "intercept": "13",
+        "badCounts": [
+          16,
+          8
+        ]
+      },
+      {
+        "root": "-7",
+        "content": "90",
+        "slope": "1176000",
+        "intercept": "1",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "0",
+        "content": "1",
+        "slope": "105840000",
+        "intercept": "83",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "7",
+        "content": "4",
+        "slope": "26460000",
+        "intercept": "19",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "-5",
+        "content": "8",
+        "slope": "13230000",
+        "intercept": "11",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "-3",
+        "content": "2",
+        "slope": "52920000",
+        "intercept": "43",
+        "badCounts": [
+          0,
+          0
+        ]
+      },
+      {
+        "root": "8",
+        "content": "75",
+        "slope": "1411200",
+        "intercept": "1",
+        "badCounts": [
+          0,
+          0
+        ]
+      }
+    ],
+    "badCounts": [
+      32,
+      16
+    ],
+    "nPolynomial": [
+      "4732",
+      "18185076000",
+      "23244369120000000",
+      "9880257139200000000000"
+    ],
+    "rowCoefficients": [
+      "28",
+      "3",
+      "10"
+    ],
+    "rowIdentities": 3,
+    "fixed": [
+      {
+        "prime": "2",
+        "demand": 3,
+        "cuts": [
+          {
+            "exponent": 3,
+            "modulus": "8",
+            "residue": "4"
+          },
+          {
+            "exponent": 4,
+            "modulus": "16",
+            "residue": "12"
+          },
+          {
+            "exponent": 5,
+            "modulus": "32",
+            "residue": "28"
+          }
+        ]
+      },
+      {
+        "prime": "3",
+        "demand": 1,
+        "cuts": [
+          {
+            "exponent": 2,
+            "modulus": "9",
+            "residue": "7"
+          }
+        ]
+      },
+      {
+        "prime": "5",
+        "demand": 1,
+        "cuts": [
+          {
+            "exponent": 3,
+            "modulus": "125",
+            "residue": "107"
+          }
+        ]
+      },
+      {
+        "prime": "7",
+        "demand": 1,
+        "cuts": [
+          {
+            "exponent": 2,
+            "modulus": "49",
+            "residue": "28"
+          }
+        ]
+      }
+    ],
+    "persistentCoefficientChecks": 18
+  },
+  "floatingDiagnostic": {
+    "Copt": 0.3082126366137439,
+    "oneMinusCopt": 0.6917873633862561
+  }
+}

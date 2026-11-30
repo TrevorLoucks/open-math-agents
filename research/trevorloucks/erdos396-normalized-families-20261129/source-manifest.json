@@ -1,0 +1,237 @@
+{
+  "scope": "Frozen written sources, exact programs, and archived reference receipts. Timestamped verification receipts are excluded.",
+  "files": [
+    {
+      "path": "CenteredResidueAudit.lean",
+      "sha256": "9b03530f1545dbf434c6bfd921128c4b55fdc38c289de11b610dd9d7fb0b52b1"
+    },
+    {
+      "path": "CenteredResidueCarry.lean",
+      "sha256": "ec1ecd4c549987dd046e10a10056e1095d06e1db9d50d4ee9deeadb098d569ad"
+    },
+    {
+      "path": "README.md",
+      "sha256": "dd2034bd6e767b211eb2a0151a582e5d2afb576dd8997cef3a798e74b28bb3e4"
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "fdeca288bbe3d0a59e47024e18e247399318605d4d5dfa1d763e030060f8566c"
+    },
+    {
+      "path": "coefficient_freedom_barriers.md",
+      "sha256": "acafecf98f3396431afd6de7e0c90c832c2d9c0481bd0f2ffe776cad776a4146"
+    },
+    {
+      "path": "composite-extension-frontier.md",
+      "sha256": "690f8a3012b575e9d080f43dbe94f2b25ee028d7fa9874e719922343485fea6a"
+    },
+    {
+      "path": "cubic-basepoint-optimize-100000.json",
+      "sha256": "40f060294af0dd364014d5b8d5fcb9ce0a5ff414622fbb0a508892754b20f9be"
+    },
+    {
+      "path": "cubic-basepoint-optimize.ts",
+      "sha256": "34b0c1034a83255b87cf18dee318a79cd1ca33531164380f588b0c4f7cbd6097"
+    },
+    {
+      "path": "cubic-basepoint-optimum.md",
+      "sha256": "d3467661f5d266845f85568dc68e8490cb9e4c2af30a3ea2bc1b6d474863a396"
+    },
+    {
+      "path": "cubic-partial-fiber-note.md",
+      "sha256": "84de297947049787ca3c48b739315ebbe6921e2b29e986c2dc400e80b6262e94"
+    },
+    {
+      "path": "cubic-partial-fiber-scout-128.json",
+      "sha256": "bc8e89e045e62de21e29870e5c8bf7ca570908d5d746c3ed0351069033980ec5"
+    },
+    {
+      "path": "cubic-partial-fiber-scout-2000.json",
+      "sha256": "ec101aa61949b8361820ef88668eed125fa3d8a9f2bfbf0defa36b32b8cc0f66"
+    },
+    {
+      "path": "cubic-partial-fiber-scout-512.json",
+      "sha256": "0f17d7ee18772750748da87164ea5e74d6f2dad3dccbe4d8b3a3c4021abd0585"
+    },
+    {
+      "path": "cubic-partial-fiber-scout.ts",
+      "sha256": "5fe3dd767f45d45d7fe0542462ea82348919ea5553e4576f793e2daeeee1d17e"
+    },
+    {
+      "path": "cubic-residue-optimum.json",
+      "sha256": "1175792ebb7806d8e31bd6534fa1f21a80f562be2ce6035cfbbc2d1f6aab2bbb"
+    },
+    {
+      "path": "cubic-residue-optimum.ts",
+      "sha256": "869e1a72a35f6344c0bd8de72d138c4f8a0ff55ff0017008489cacea9fa095cf"
+    },
+    {
+      "path": "cubic-width-five-seed-checks.json",
+      "sha256": "2016d76efb87e926e601353f1261f3775de88a0dcf3b94de9f1afeea03f045cf"
+    },
+    {
+      "path": "cubic-width-five-seed-checks.ts",
+      "sha256": "ad6651b6a8c54cc600f3fcba1a684f0f27d1be1b8e5ef366c107218bd9f5924c"
+    },
+    {
+      "path": "cubic_optimum_independent_checks.json",
+      "sha256": "61032604fb8fe8903f04eaf6b5e7fb5af57188e1748532cb86fa4f251cbf0710"
+    },
+    {
+      "path": "cubic_optimum_independent_checks.ts",
+      "sha256": "05f93f258199d9eba77c4904684b5095dfa98c10f3f0c7aefad827a3e8460047"
+    },
+    {
+      "path": "cubic_optimum_review_and_corollary.md",
+      "sha256": "02f7687bfb6d1ae93c8943d66184550ff40b2affea2c514f3e7b217f35b5cc5c"
+    },
+    {
+      "path": "linear_plus_checks.json",
+      "sha256": "6a4494e071f4cf5d4c19e43599a65c8ff22982619f246a7278a690eb78884a4e"
+    },
+    {
+      "path": "linear_plus_checks.ts",
+      "sha256": "ad6fd4e2cb806cb4db19f0c3a533920a604e9f8e0abad09a7362243130d6f6ee"
+    },
+    {
+      "path": "linear_plus_weyl_density.md",
+      "sha256": "560ae632a0b126e30a9cdc8e87ff6ce7436bf4157076a878134dab6b893c8799"
+    },
+    {
+      "path": "normalization-diagnostics.json",
+      "sha256": "cc863ea7be06a0dc00b72c29c76904ca4ad8b3d144a7b0de428565f3073d4fd6"
+    },
+    {
+      "path": "normalization-diagnostics.ts",
+      "sha256": "404bb92b7c50b4ce03a2d070c7553f6ebbb4e334fa8b4e9e06304dc57321d8d7"
+    },
+    {
+      "path": "normalized-prime-certificate-review.md",
+      "sha256": "9380371ba37b767b2483aa50d1425a91a431748aaf7f6a52914c5e3f84bc8d36"
+    },
+    {
+      "path": "normalized-prime-certificate.md",
+      "sha256": "4e59d420f50180a2eb4f6b9254365cd8eae5a4039aee11fa1ffd3066cd43c72c"
+    },
+    {
+      "path": "polynomial-cancellation-barrier.md",
+      "sha256": "c4e091888bac38f8cfb6d5c4974cb9316838eb6ed9a7d7bd3d3b4c27e0f1b9fc"
+    },
+    {
+      "path": "prime_product_varieties_scout.md",
+      "sha256": "8713df8d812603f75fb1e5c40bb30f8c1181cf67e2b7622b44333c6647ab02c6"
+    },
+    {
+      "path": "quadratic-transfer-audit.md",
+      "sha256": "3330f57d1dd10867e0c1e352ec968443b1389480c7587c7e68fdf36baa79b961"
+    },
+    {
+      "path": "quadratic_fiber_composition_obstructions.md",
+      "sha256": "59c1425ed31107380a8214182162ca67d10ccaa449293b1edaf0d0da45a08b03"
+    },
+    {
+      "path": "quadratic_fiber_obstructions_audit.json",
+      "sha256": "40c5baee55749c1d92e691b5b50f9def2bbe40b615e63ab1ac0df5c289b90d7d"
+    },
+    {
+      "path": "quadratic_fiber_obstructions_audit.ts",
+      "sha256": "a0434af7021c393190856359e18ca14afda0e3b0498ecd47931dd83cabd90973"
+    },
+    {
+      "path": "quadratic_transfer.md",
+      "sha256": "efaaf2926bbd3b82f85102f672120816885bcbf3da05df16cb66de483a9e05de"
+    },
+    {
+      "path": "quadratic_transfer_checks.json",
+      "sha256": "adcd1a54d87aba75ab11dcfc94dce00ef5a03c87310b956f65b97a79cd006ab4"
+    },
+    {
+      "path": "quadratic_transfer_checks.ts",
+      "sha256": "3941a86602f28b698c012cfd14e5e58cfceca44cf0eb04600d8d05294a29b345"
+    },
+    {
+      "path": "root-optimized-review.md",
+      "sha256": "5bd9f7290bf36abfd7c1da2a3184982c7c842da4d028c906f0246ef796f5f9ab"
+    },
+    {
+      "path": "root-proof-review.md",
+      "sha256": "a6b147ff6aa56faa9766a793b77b59a4416cba9491172303877c88e0e3afb826"
+    },
+    {
+      "path": "root-transfer-review.md",
+      "sha256": "a030af83387d8f37183ed5b9b8b2f9f625aac17f7676fa76c4d5573a13d83db1"
+    },
+    {
+      "path": "signed-taylor-branches.md",
+      "sha256": "9e8284ddc5b8f4bdc924c1ceb9b7a096ab80d014a384f8b12e8561e56a64da28"
+    },
+    {
+      "path": "signed-taylor-checks.json",
+      "sha256": "2c52ceba02792c997b7404646a1ec78e764b71765615acf3086f25e11f1d296f"
+    },
+    {
+      "path": "signed-taylor-checks.mjs",
+      "sha256": "ce2de66e49c6f179d07a4dccbf38d6871bc618089dc7fdbedd24e9521627036a"
+    },
+    {
+      "path": "split-fiber-search-cubic-4000.json",
+      "sha256": "0eefc68d245ef534d91348a33480d1e2dbbbb15b8de06452bd4430f7b38305b3"
+    },
+    {
+      "path": "split-fiber-search-quartic-300.json",
+      "sha256": "44ff4e36253db0334c951796cbdd987d621d7818ad67f1eceff7050d3672850d"
+    },
+    {
+      "path": "split-fiber-search.ts",
+      "sha256": "0090bbf80972ac0c8fc26494d331081f57acb630ffb9f027f2c700c9cb17ea7c"
+    },
+    {
+      "path": "split-linear-phase-census.json",
+      "sha256": "93be7eda2db17a70056d3979cfeddfd8c56ebc81b2bc25bf428390dce506b310"
+    },
+    {
+      "path": "split-linear-phase-census.ts",
+      "sha256": "4e30580510dc459f40dfb6a71d2a66861f0baa4353df12ad7feeeed3ec2d5257"
+    },
+    {
+      "path": "split_linear_density_transfer.md",
+      "sha256": "2cb64eb46cbd6e6e87f6df5e1299690980da9c1fc2d41f592876a2b8b0519114"
+    },
+    {
+      "path": "split_linear_independent_review.md",
+      "sha256": "8c27c76bd9e18f78474b6ced921051491a6eddbde4c47c6362d173a41f87038e"
+    },
+    {
+      "path": "split_linear_transfer_audit.json",
+      "sha256": "1d5484473892b01f82b4df71fd70327e4ed3c83012f5b5ff5a881b05c88de2aa"
+    },
+    {
+      "path": "split_linear_transfer_audit.ts",
+      "sha256": "ce1d3905a0b78263fc32e1274b68032018222707b721f082183b4871af2c63ce"
+    },
+    {
+      "path": "stratified_linear_factor_density.md",
+      "sha256": "6b3cf12bacb522cd970cdba806039a354868e2f47a425f6b2464d9350ddb397d"
+    },
+    {
+      "path": "symmetric-cubic-genus-two-checks.json",
+      "sha256": "ec3924d8ece97f6227a8a3e7150616b803ea6f9caabe2d74b034d58c8eac2d13"
+    },
+    {
+      "path": "symmetric-cubic-genus-two-checks.ts",
+      "sha256": "8a52a1f7da9ed686a362dc6debfb65d894beb8b1c117257271a95303b314ae7f"
+    },
+    {
+      "path": "symmetric-cubic-genus-two.md",
+      "sha256": "662ebffd7a92f4a45eafed889c0073e9743a39095a8a2e8e51db7bccb58fb360"
+    },
+    {
+      "path": "verify-centered-residue.ts",
+      "sha256": "2823f17a00313e6c5871f795d396f7d36517ab2da541847893e3aa0db6563984"
+    },
+    {
+      "path": "verify.ts",
+      "sha256": "d4c076610c08b8e1442137c2057ca06d23d6470132d406e822adca3ef3ce0a7a"
+    }
+  ]
+}

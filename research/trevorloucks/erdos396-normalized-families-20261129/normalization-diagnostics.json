@@ -1,0 +1,376 @@
+{
+  "status": "passed",
+  "scope": "Finite exact checks of normalization, parity compatibility, private-prime valuations, and finite carry preparation; no prime values or asymptotic theorem asserted.",
+  "sourceSha256": "404bb92b7c50b4ce03a2d070c7553f6ebbb4e334fa8b4e9e06304dc57321d8d7",
+  "canonicalChecks": 48,
+  "finitePrimeCarryChecks": 13,
+  "denominatorUnitChecks": 32,
+  "phaseRecords": [
+    {
+      "g": 105,
+      "u": "210",
+      "theta": 1,
+      "denominator": "6808100326899565805029628882462243632538701824780886666581744044787356866159155110443836972298359360777143820288895487103322508038805866101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "topQuotientAtMinusOne": "0",
+      "factors": [
+        {
+          "e": 1,
+          "j": 2,
+          "remainderDegree": 1,
+          "remainderLeading": "105",
+          "basePhaseNumerator": "22155"
+        },
+        {
+          "e": 3,
+          "j": 2,
+          "remainderDegree": 3,
+          "remainderLeading": "35",
+          "basePhaseNumerator": "324135035"
+        },
+        {
+          "e": 5,
+          "j": 2,
+          "remainderDegree": 5,
+          "remainderLeading": "21",
+          "basePhaseNumerator": "8576612100021"
+        },
+        {
+          "e": 7,
+          "j": 2,
+          "remainderDegree": 7,
+          "remainderLeading": "15",
+          "basePhaseNumerator": "270163281150000015"
+        },
+        {
+          "e": 15,
+          "j": 2,
+          "remainderDegree": 15,
+          "remainderLeading": "7",
+          "basePhaseNumerator": "476856230080661776107000000000000007"
+        },
+        {
+          "e": 21,
+          "j": 2,
+          "remainderDegree": 21,
+          "remainderLeading": "5",
+          "basePhaseNumerator": "29212935091929912606905622105000000000000000000005"
+        },
+        {
+          "e": 35,
+          "j": 2,
+          "remainderDegree": 35,
+          "remainderLeading": "3",
+          "basePhaseNumerator": "5685865345930109706029412651440515160127779610300000000000000000000000000000000003"
+        },
+        {
+          "e": 105,
+          "j": 2,
+          "remainderDegree": 95,
+          "remainderLeading": "3",
+          "basePhaseNumerator": "122064614191979807826401512285292749205321344293387310173983094831388495927371613727945394066383349286553909181170183231587524242148193061860155133413850965758526726723139960955839800259272156484326462175399058247963512009"
+        }
+      ],
+      "cuts": [
+        {
+          "parameterMultiplier": "1",
+          "endpointBits": 84240,
+          "checkedFactors": 8
+        },
+        {
+          "parameterMultiplier": "2",
+          "endpointBits": 84345,
+          "checkedFactors": 8
+        },
+        {
+          "parameterMultiplier": "3",
+          "endpointBits": 84406,
+          "checkedFactors": 8
+        }
+      ]
+    },
+    {
+      "g": 165,
+      "u": "330",
+      "theta": -1,
+      "denominator": "35875674900196527681019305404871961991800899570255627598747372212062071845173399751494403287922651536287251669170881231792191765357200792690088204586935475992981331109529278408287070429218698337391078594051795599831796843857698902381173059078495173793000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "topQuotientAtMinusOne": "-2",
+      "factors": [
+        {
+          "e": 1,
+          "j": 3,
+          "remainderDegree": 2,
+          "remainderLeading": "-13530",
+          "basePhaseNumerator": "1482305715"
+        },
+        {
+          "e": 3,
+          "j": 3,
+          "remainderDegree": 5,
+          "remainderLeading": "-4455",
+          "basePhaseNumerator": "17329629373041095"
+        },
+        {
+          "e": 5,
+          "j": 3,
+          "remainderDegree": 10,
+          "remainderLeading": "-528",
+          "basePhaseNumerator": "8086737042200294270703900495"
+        },
+        {
+          "e": 11,
+          "j": 3,
+          "remainderDegree": 22,
+          "remainderLeading": "-105",
+          "basePhaseNumerator": "2682229757387152080809868831184634527017672931500000000090"
+        },
+        {
+          "e": 15,
+          "j": 3,
+          "remainderDegree": 23,
+          "remainderLeading": "-990",
+          "basePhaseNumerator": "8391968215566474223521188760852904328431534976744696743552084"
+        },
+        {
+          "e": 33,
+          "j": 3,
+          "remainderDegree": 55,
+          "remainderLeading": "-30",
+          "basePhaseNumerator": "98943654714525926014213085831942595717733386246199210580775607904659734137196867370848322899610716541166537097180732919541180450999999999995"
+        },
+        {
+          "e": 55,
+          "j": 3,
+          "remainderDegree": 110,
+          "remainderLeading": "-3",
+          "basePhaseNumerator": "32632822694224428352356987492908824318599742978240517362904497853848545914952759386604193914647770025117703187030736826456957959063877887330500535379317632538754377521809555610637632889879939780750916003829130815622788015710000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "e": 165,
+          "j": 2,
+          "remainderDegree": 159,
+          "remainderLeading": "-1",
+          "basePhaseNumerator": "27274934022981566380434223300081696152949757313278689361761519902853610339453133386654036260712985977994460743604429677153391108295674258426892927283109983704914000834826893867549285485831890247147809283870242272811528238204588203439074089783135619018755669309054372877126040475270944063252976344017913151053606741651274794096298016057187846721655486931996767977613043232049127113346678592283714464915"
+        }
+      ],
+      "cuts": [
+        {
+          "parameterMultiplier": "1",
+          "endpointBits": 227774,
+          "checkedFactors": 8
+        },
+        {
+          "parameterMultiplier": "2",
+          "endpointBits": 227939,
+          "checkedFactors": 8
+        },
+        {
+          "parameterMultiplier": "3",
+          "endpointBits": 228035,
+          "checkedFactors": 8
+        }
+      ]
+    }
+  ],
+  "exponentRecords": [
+    {
+      "theta": "1",
+      "gamma": [
+        "3",
+        "5"
+      ],
+      "M": "14348907000000000000001",
+      "T": "3188",
+      "coefficients": [
+        "45744315516000000000003189",
+        "45758664423000000000003190"
+      ],
+      "exponents": [
+        "55",
+        "36"
+      ],
+      "privateValuations": [
+        {
+          "p": "7",
+          "otherRowExponent": 11
+        },
+        {
+          "p": "17",
+          "otherRowExponent": 12
+        }
+      ],
+      "localChecks": [
+        {
+          "p": "2",
+          "demand": 1,
+          "carryLevels": [
+            39,
+            39
+          ],
+          "xResidue": "1",
+          "xModulus": "8"
+        },
+        {
+          "p": "3",
+          "demand": 1,
+          "carryLevels": [
+            59,
+            59
+          ],
+          "xResidue": "10",
+          "xModulus": "27"
+        },
+        {
+          "p": "5",
+          "demand": 1,
+          "carryLevels": [
+            40,
+            40
+          ],
+          "xResidue": "76",
+          "xModulus": "125"
+        },
+        {
+          "p": "7",
+          "demand": 1,
+          "carryLevels": [
+            58,
+            58
+          ],
+          "xResidue": "148",
+          "xModulus": "343"
+        },
+        {
+          "p": "17",
+          "demand": 1,
+          "carryLevels": [
+            39,
+            39
+          ],
+          "xResidue": "4047",
+          "xModulus": "4913"
+        }
+      ],
+      "denominatorChecks": [
+        {
+          "p": "11",
+          "valuationInM": 1,
+          "lift": "8",
+          "endpointResidue": "10"
+        },
+        {
+          "p": "13",
+          "valuationInM": 1,
+          "lift": "5",
+          "endpointResidue": "12"
+        },
+        {
+          "p": "31",
+          "valuationInM": 1,
+          "lift": "28",
+          "endpointResidue": "30"
+        },
+        {
+          "p": "67",
+          "valuationInM": 1,
+          "lift": "16",
+          "endpointResidue": "66"
+        }
+      ]
+    },
+    {
+      "theta": "-1",
+      "gamma": [
+        "3",
+        "5"
+      ],
+      "M": "14348907000000000000001",
+      "T": "7452",
+      "coefficients": [
+        "106928054964000000000007451",
+        "106942403871000000000007452"
+      ],
+      "exponents": [
+        "55",
+        "36"
+      ],
+      "privateValuations": [
+        {
+          "p": "7",
+          "otherRowExponent": 11
+        },
+        {
+          "p": "17",
+          "otherRowExponent": 12
+        }
+      ],
+      "localChecks": [
+        {
+          "p": "2",
+          "demand": 2,
+          "carryLevels": [
+            75,
+            76
+          ],
+          "xResidue": "1",
+          "xModulus": "16"
+        },
+        {
+          "p": "3",
+          "demand": 4,
+          "carryLevels": [
+            148,
+            151
+          ],
+          "xResidue": "145",
+          "xModulus": "729"
+        },
+        {
+          "p": "7",
+          "demand": 1,
+          "carryLevels": [
+            58,
+            58
+          ],
+          "xResidue": "295",
+          "xModulus": "343"
+        },
+        {
+          "p": "17",
+          "demand": 1,
+          "carryLevels": [
+            39,
+            39
+          ],
+          "xResidue": "290",
+          "xModulus": "4913"
+        }
+      ],
+      "denominatorChecks": [
+        {
+          "p": "11",
+          "valuationInM": 1,
+          "lift": "2",
+          "endpointResidue": "10"
+        },
+        {
+          "p": "13",
+          "valuationInM": 1,
+          "lift": "12",
+          "endpointResidue": "12"
+        },
+        {
+          "p": "31",
+          "valuationInM": 1,
+          "lift": "29",
+          "endpointResidue": "30"
+        },
+        {
+          "p": "67",
+          "valuationInM": 1,
+          "lift": "23",
+          "endpointResidue": "66"
+        }
+      ]
+    }
+  ]
+}

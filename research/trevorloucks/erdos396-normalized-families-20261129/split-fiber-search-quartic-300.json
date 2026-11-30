@@ -1,0 +1,25 @@
+{
+  "kind": "quartic",
+  "degree": 4,
+  "height": 300,
+  "rootMultisetsAllowRepetitions": true,
+  "quarticSymmetryReduction": "Only p3>0; p3<0 equivalent by root negation, p3=0 excluded by four-squares theorem",
+  "records": 3014950,
+  "estimatedRecordBytes": 60299000,
+  "groupsExamined": 3012624,
+  "eligibleGroups": 0,
+  "maxGroup": 3,
+  "pairsChecked": 0,
+  "exhaustiveAtThisHeight": true,
+  "status": "No witness in the stated bounded scout",
+  "witnesses": [],
+  "elapsedMilliseconds": 881,
+  "memory": {
+    "rss": 520212480,
+    "heapTotal": 213707776,
+    "heapUsed": 166135749,
+    "external": 60353557,
+    "arrayBuffers": 60299288
+  },
+  "limitations": "A negative result is only a bounded integer-root search after centering. Rational centering can enlarge a required root height. No nonexistence theorem is asserted."
+}

@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "started": "2026-11-30T03:42:25.656Z",
+  "completed": "2026-11-30T03:42:36.536Z",
+  "scope": "Exact finite arithmetic, source/reference integrity, and the two local Lean exports if requested. The analytic distribution theorems and the all-width conditional theorem remain written proofs.",
+  "manifestSha256": "0c1dc8dcb1c8be499997eddba3e6e7e7b9b0c0fbc11e6d38e5d4cfef48f128f9",
+  "filesHashChecked": 58,
+  "checks": [
+    {
+      "script": "symmetric-cubic-genus-two-checks.ts",
+      "reference": "symmetric-cubic-genus-two-checks.json",
+      "sourceSha256": "8a52a1f7da9ed686a362dc6debfb65d894beb8b1c117257271a95303b314ae7f",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 54
+    },
+    {
+      "script": "quadratic_fiber_obstructions_audit.ts",
+      "reference": "quadratic_fiber_obstructions_audit.json",
+      "sourceSha256": "a0434af7021c393190856359e18ca14afda0e3b0498ecd47931dd83cabd90973",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 53
+    },
+    {
+      "script": "cubic-width-five-seed-checks.ts",
+      "reference": "cubic-width-five-seed-checks.json",
+      "sourceSha256": "ad6651b6a8c54cc600f3fcba1a684f0f27d1be1b8e5ef366c107218bd9f5924c",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 48
+    },
+    {
+      "script": "normalization-diagnostics.ts",
+      "reference": "normalization-diagnostics.json",
+      "sourceSha256": "404bb92b7c50b4ce03a2d070c7553f6ebbb4e334fa8b4e9e06304dc57321d8d7",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 98
+    },
+    {
+      "script": "linear_plus_checks.ts",
+      "reference": "linear_plus_checks.json",
+      "sourceSha256": "ad6fd4e2cb806cb4db19f0c3a533920a604e9f8e0abad09a7362243130d6f6ee",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 71
+    },
+    {
+      "script": "signed-taylor-checks.mjs",
+      "reference": "signed-taylor-checks.json",
+      "sourceSha256": "ce2de66e49c6f179d07a4dccbf38d6871bc618089dc7fdbedd24e9521627036a",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 64
+    },
+    {
+      "script": "split-linear-phase-census.ts",
+      "reference": "split-linear-phase-census.json",
+      "sourceSha256": "4e30580510dc459f40dfb6a71d2a66861f0baa4353df12ad7feeeed3ec2d5257",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 51
+    },
+    {
+      "script": "split_linear_transfer_audit.ts",
+      "reference": "split_linear_transfer_audit.json",
+      "sourceSha256": "ce1d3905a0b78263fc32e1274b68032018222707b721f082183b4871af2c63ce",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 63
+    },
+    {
+      "script": "quadratic_transfer_checks.ts",
+      "reference": "quadratic_transfer_checks.json",
+      "sourceSha256": "3941a86602f28b698c012cfd14e5e58cfceca44cf0eb04600d8d05294a29b345",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 1533
+    },
+    {
+      "script": "cubic-residue-optimum.ts",
+      "reference": "cubic-residue-optimum.json",
+      "sourceSha256": "869e1a72a35f6344c0bd8de72d138c4f8a0ff55ff0017008489cacea9fa095cf",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 60
+    },
+    {
+      "script": "cubic_optimum_independent_checks.ts",
+      "reference": "cubic_optimum_independent_checks.json",
+      "sourceSha256": "05f93f258199d9eba77c4904684b5095dfa98c10f3f0c7aefad827a3e8460047",
+      "exitCode": 0,
+      "exactReferenceMatch": true,
+      "durationMs": 86
+    }
+  ],
+  "lean": {
+    "replayed": true,
+    "summary": {
+      "allPassed": true,
+      "sources": 2,
+      "theorems": 2
+    },
+    "durationMs": 8697,
+    "receipt": "centered-residue-lean-receipt.json",
+    "receiptSha256": "8f3f4feff05020b1ff04ea7b605df05f66ff6b424085de1d38a664fba7cfec49"
+  },
+  "exploratoryScoutsReplayed": false,
+  "scoutNote": "The bounded four-fiber searches and bounded basepoint search are archived with hashes; the complete 45-class optimum is replayed."
+}

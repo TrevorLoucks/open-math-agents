@@ -1,0 +1,681 @@
+{
+  "status": "exact global finite-phase optimum and explicit algebraic certificate",
+  "modulus": 120,
+  "unitClasses": 32,
+  "admissibleResidueClasses": 45,
+  "globalMinimumBadCounts": [
+    32,
+    16
+  ],
+  "globalMinimumBadProportions": [
+    "1",
+    "1/2"
+  ],
+  "uniqueOptimalBasepointResidue": 83,
+  "reduction": "H->fH maps U(120) uniformly onto gcd(f,120)*U(120/gcd(f,120)); gcd(f,120)=gcd(X0-r,120). Boundary signs depend only on r. Hence the complete45-class table covers every admissible X0>8 in this full-S-part normalization class.",
+  "classTable": [
+    {
+      "residue": 0,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 3,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 5,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 7,
+      "badCounts": [
+        128,
+        80
+      ]
+    },
+    {
+      "residue": 8,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 13,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 15,
+      "badCounts": [
+        112,
+        56
+      ]
+    },
+    {
+      "residue": 17,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 23,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 25,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 27,
+      "badCounts": [
+        224,
+        96
+      ]
+    },
+    {
+      "residue": 32,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 33,
+      "badCounts": [
+        160,
+        96
+      ]
+    },
+    {
+      "residue": 35,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 37,
+      "badCounts": [
+        224,
+        112
+      ]
+    },
+    {
+      "residue": 40,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 43,
+      "badCounts": [
+        208,
+        104
+      ]
+    },
+    {
+      "residue": 45,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 47,
+      "badCounts": [
+        192,
+        96
+      ]
+    },
+    {
+      "residue": 48,
+      "badCounts": [
+        224,
+        112
+      ]
+    },
+    {
+      "residue": 53,
+      "badCounts": [
+        256,
+        112
+      ]
+    },
+    {
+      "residue": 55,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 57,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 63,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 65,
+      "badCounts": [
+        144,
+        88
+      ]
+    },
+    {
+      "residue": 67,
+      "badCounts": [
+        64,
+        48
+      ]
+    },
+    {
+      "residue": 72,
+      "badCounts": [
+        64,
+        32
+      ]
+    },
+    {
+      "residue": 73,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 75,
+      "badCounts": [
+        112,
+        56
+      ]
+    },
+    {
+      "residue": 77,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 80,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 83,
+      "badCounts": [
+        32,
+        16
+      ]
+    },
+    {
+      "residue": 85,
+      "badCounts": [
+        96,
+        48
+      ]
+    },
+    {
+      "residue": 87,
+      "badCounts": [
+        160,
+        64
+      ]
+    },
+    {
+      "residue": 88,
+      "badCounts": [
+        80,
+        40
+      ]
+    },
+    {
+      "residue": 93,
+      "badCounts": [
+        96,
+        64
+      ]
+    },
+    {
+      "residue": 95,
+      "badCounts": [
+        128,
+        64
+      ]
+    },
+    {
+      "residue": 97,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 103,
+      "badCounts": [
+        144,
+        72
+      ]
+    },
+    {
+      "residue": 105,
+      "badCounts": [
+        176,
+        88
+      ]
+    },
+    {
+      "residue": 107,
+      "badCounts": [
+        160,
+        80
+      ]
+    },
+    {
+      "residue": 112,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 113,
+      "badCounts": [
+        192,
+        80
+      ]
+    },
+    {
+      "residue": 115,
+      "badCounts": [
+        176,
+        72
+      ]
+    },
+    {
+      "residue": 117,
+      "badCounts": [
+        112,
+        56
+      ]
+    }
+  ],
+  "certificate": {
+    "X0": "83",
+    "step": "105840000",
+    "nPolynomial": [
+      "4732",
+      "18185076000",
+      "23244369120000000",
+      "9880257139200000000000"
+    ],
+    "rowCoefficients": [
+      "28",
+      "3",
+      "10"
+    ],
+    "factors": [
+      {
+        "root": "-8",
+        "f": "7",
+        "slope": "15120000",
+        "intercept": "13",
+        "A": [
+          "1001",
+          "-1176",
+          "343"
+        ],
+        "phaseCoefficients": [
+          43,
+          103
+        ],
+        "badCounts": [
+          16,
+          8
+        ],
+        "badClasses": [
+          [
+            1,
+            11,
+            19,
+            29,
+            31,
+            41,
+            49,
+            59,
+            61,
+            71,
+            79,
+            89,
+            91,
+            101,
+            109,
+            119
+          ],
+          [
+            11,
+            19,
+            41,
+            49,
+            61,
+            89,
+            91,
+            119
+          ]
+        ]
+      },
+      {
+        "root": "3",
+        "f": "80",
+        "slope": "1323000",
+        "intercept": "1",
+        "A": [
+          "-1760",
+          "57600",
+          "512000"
+        ],
+        "phaseCoefficients": [
+          80,
+          80
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "5",
+        "f": "6",
+        "slope": "17640000",
+        "intercept": "13",
+        "A": [
+          "156",
+          "540",
+          "216"
+        ],
+        "phaseCoefficients": [
+          108,
+          96
+        ],
+        "badCounts": [
+          16,
+          8
+        ],
+        "badClasses": [
+          [
+            7,
+            13,
+            17,
+            23,
+            37,
+            43,
+            47,
+            53,
+            67,
+            73,
+            77,
+            83,
+            97,
+            103,
+            107,
+            113
+          ],
+          [
+            7,
+            17,
+            37,
+            47,
+            67,
+            77,
+            97,
+            107
+          ]
+        ]
+      },
+      {
+        "root": "-7",
+        "f": "90",
+        "slope": "1176000",
+        "intercept": "1",
+        "A": [
+          "8820",
+          "-170100",
+          "729000"
+        ],
+        "phaseCoefficients": [
+          60,
+          0
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "0",
+        "f": "1",
+        "slope": "105840000",
+        "intercept": "83",
+        "A": [
+          "-49",
+          "0",
+          "1"
+        ],
+        "phaseCoefficients": [
+          83,
+          1
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "7",
+        "f": "4",
+        "slope": "26460000",
+        "intercept": "19",
+        "A": [
+          "392",
+          "336",
+          "64"
+        ],
+        "phaseCoefficients": [
+          112,
+          64
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "-5",
+        "f": "8",
+        "slope": "13230000",
+        "intercept": "11",
+        "A": [
+          "208",
+          "-960",
+          "512"
+        ],
+        "phaseCoefficients": [
+          112,
+          32
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "-3",
+        "f": "2",
+        "slope": "52920000",
+        "intercept": "43",
+        "A": [
+          "-44",
+          "-36",
+          "8"
+        ],
+        "phaseCoefficients": [
+          68,
+          8
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      },
+      {
+        "root": "8",
+        "f": "75",
+        "slope": "1411200",
+        "intercept": "1",
+        "A": [
+          "10725",
+          "135000",
+          "421875"
+        ],
+        "phaseCoefficients": [
+          75,
+          75
+        ],
+        "badCounts": [
+          0,
+          0
+        ],
+        "badClasses": [
+          [],
+          []
+        ]
+      }
+    ],
+    "fixedCuts": [
+      {
+        "prime": "2",
+        "demand": 3,
+        "exponents": [
+          3,
+          4,
+          5
+        ],
+        "cuts": [
+          {
+            "exponent": 3,
+            "modulus": "8",
+            "residue": "4"
+          },
+          {
+            "exponent": 4,
+            "modulus": "16",
+            "residue": "12"
+          },
+          {
+            "exponent": 5,
+            "modulus": "32",
+            "residue": "28"
+          }
+        ]
+      },
+      {
+        "prime": "3",
+        "demand": 1,
+        "exponents": [
+          2
+        ],
+        "cuts": [
+          {
+            "exponent": 2,
+            "modulus": "9",
+            "residue": "7"
+          }
+        ]
+      },
+      {
+        "prime": "5",
+        "demand": 1,
+        "exponents": [
+          3
+        ],
+        "cuts": [
+          {
+            "exponent": 3,
+            "modulus": "125",
+            "residue": "107"
+          }
+        ]
+      },
+      {
+        "prime": "7",
+        "demand": 1,
+        "exponents": [
+          2
+        ],
+        "cuts": [
+          {
+            "exponent": 2,
+            "modulus": "49",
+            "residue": "28"
+          }
+        ]
+      }
+    ],
+    "admissibility": "All forms primitive and constant units at2,3,5,7; larger primes have at most9 forbidden classes."
+  },
+  "limitations": "This optimality is for the fixed cubic and specified normalization class and selected cuts only. No analytic density transfer or solution of Erdős396 is asserted."
+}

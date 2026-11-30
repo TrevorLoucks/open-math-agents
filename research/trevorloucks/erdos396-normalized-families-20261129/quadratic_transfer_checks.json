@@ -1,0 +1,208 @@
+{
+  "status": "exact finite diagnostics; not a proof of density estimates",
+  "remainder_identity_checks": 20993,
+  "deterministic_carry_certificates": 2926,
+  "exact_marked_phase_identities": 3620,
+  "finite_counts": [
+    {
+      "g": 9,
+      "parameters": 2999,
+      "quadratic_failures": 62,
+      "cubic_failures": 64,
+      "first_quadratic_examples": [
+        {
+          "t": 13,
+          "F": 157,
+          "unpaid": [
+            [
+              157,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "t": 14,
+          "F": 183,
+          "unpaid": [
+            [
+              61,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "t": 15,
+          "F": 211,
+          "unpaid": [
+            [
+              211,
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "g": 15,
+      "parameters": 2999,
+      "quadratic_failures": 7,
+      "cubic_failures": 7,
+      "first_quadratic_examples": [
+        {
+          "t": 146,
+          "F": 21171,
+          "unpaid": [
+            [
+              7057,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "t": 317,
+          "F": 100173,
+          "unpaid": [
+            [
+              33391,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "t": 473,
+          "F": 223257,
+          "unpaid": [
+            [
+              74419,
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "g": 21,
+      "parameters": 2999,
+      "quadratic_failures": 0,
+      "cubic_failures": 0,
+      "first_quadratic_examples": []
+    },
+    {
+      "g": 33,
+      "parameters": 2999,
+      "quadratic_failures": 0,
+      "cubic_failures": 0,
+      "first_quadratic_examples": []
+    },
+    {
+      "g": 45,
+      "parameters": 2999,
+      "quadratic_failures": 0,
+      "cubic_failures": 0,
+      "first_quadratic_examples": []
+    },
+    {
+      "g": 63,
+      "parameters": 2999,
+      "quadratic_failures": 0,
+      "cubic_failures": 0,
+      "first_quadratic_examples": []
+    },
+    {
+      "g": 81,
+      "parameters": 2999,
+      "quadratic_failures": 0,
+      "cubic_failures": 0,
+      "first_quadratic_examples": []
+    }
+  ],
+  "unit_fiber_checks": 120,
+  "selberg_exact_checks": [
+    {
+      "H": 1,
+      "shift": 0,
+      "z": 120,
+      "supported_divisors": 15,
+      "G": "184949193811724799/87016972775637905",
+      "quadratic_form": "87016972775637905/184949193811724799"
+    },
+    {
+      "H": 1,
+      "shift": 1,
+      "z": 120,
+      "supported_divisors": 15,
+      "G": "73973737/36756720",
+      "quadratic_form": "36756720/73973737"
+    },
+    {
+      "H": 7,
+      "shift": 0,
+      "z": 120,
+      "supported_divisors": 13,
+      "G": "143813897590514153/87016972775637905",
+      "quadratic_form": "87016972775637905/143813897590514153"
+    },
+    {
+      "H": 7,
+      "shift": 1,
+      "z": 120,
+      "supported_divisors": 13,
+      "G": "59679457/36756720",
+      "quadratic_form": "36756720/59679457"
+    },
+    {
+      "H": 13,
+      "shift": 0,
+      "z": 120,
+      "supported_divisors": 13,
+      "G": "32559883784676121/17403394555127581",
+      "quadratic_form": "17403394555127581/32559883784676121"
+    },
+    {
+      "H": 13,
+      "shift": 1,
+      "z": 120,
+      "supported_divisors": 13,
+      "G": "65805577/36756720",
+      "quadratic_form": "36756720/65805577"
+    },
+    {
+      "H": 91,
+      "shift": 0,
+      "z": 120,
+      "supported_divisors": 12,
+      "G": "127992629813125443/87016972775637905",
+      "quadratic_form": "87016972775637905/127992629813125443"
+    },
+    {
+      "H": 91,
+      "shift": 1,
+      "z": 120,
+      "supported_divisors": 12,
+      "G": "53553337/36756720",
+      "quadratic_form": "36756720/53553337"
+    },
+    {
+      "H": 1729,
+      "shift": 0,
+      "z": 120,
+      "supported_divisors": 11,
+      "G": "6926784641079089/5118645457390465",
+      "quadratic_form": "5118645457390465/6926784641079089"
+    },
+    {
+      "H": 1729,
+      "shift": 1,
+      "z": 120,
+      "supported_divisors": 11,
+      "G": "49469257/36756720",
+      "quadratic_form": "36756720/49469257"
+    }
+  ]
+}

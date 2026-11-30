@@ -1,0 +1,253 @@
+{
+  "status": "passed",
+  "scope": "exact identities, persistent fixed carries, all finite class flags checked against actual integer-modulus residues; test moduli are not asserted prime; analytic limit theorem is not tested by this program",
+  "sourceSha256": "ce1d3905a0b78263fc32e1274b68032018222707b721f082183b4871af2c63ce",
+  "totalResidueChecks": 5184,
+  "totalCoefficientChecks": 27,
+  "families": [
+    {
+      "name": "quartic-width-two",
+      "nAtBase": "371132047",
+      "rowIdentities": 2,
+      "taylorIdentities": 8,
+      "fixed": [
+        {
+          "prime": "2",
+          "demand": 1,
+          "cuts": [
+            {
+              "cut": 1,
+              "residue": "1",
+              "modulus": "2"
+            }
+          ]
+        },
+        {
+          "prime": "3",
+          "demand": 2,
+          "cuts": [
+            {
+              "cut": 13,
+              "residue": "1249111",
+              "modulus": "1594323"
+            },
+            {
+              "cut": 14,
+              "residue": "2843434",
+              "modulus": "4782969"
+            }
+          ]
+        }
+      ],
+      "census": [
+        {
+          "factor": 1,
+          "unitClasses": 192,
+          "badCounts": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "factor": 2,
+          "unitClasses": 192,
+          "badCounts": [
+            96,
+            48,
+            48
+          ]
+        },
+        {
+          "factor": 3,
+          "unitClasses": 192,
+          "badCounts": [
+            192,
+            96,
+            32
+          ]
+        },
+        {
+          "factor": 4,
+          "unitClasses": 192,
+          "badCounts": [
+            96,
+            48,
+            32
+          ]
+        },
+        {
+          "factor": 5,
+          "unitClasses": 192,
+          "badCounts": [
+            96,
+            48,
+            32
+          ]
+        },
+        {
+          "factor": 6,
+          "unitClasses": 192,
+          "badCounts": [
+            192,
+            0,
+            0
+          ]
+        },
+        {
+          "factor": 7,
+          "unitClasses": 192,
+          "badCounts": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "factor": 8,
+          "unitClasses": 192,
+          "badCounts": [
+            96,
+            48,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cubic-width-three",
+      "nAtBase": "270044286469763",
+      "rowIdentities": 3,
+      "taylorIdentities": 9,
+      "fixed": [
+        {
+          "prime": "2",
+          "demand": 1,
+          "cuts": [
+            {
+              "cut": 2,
+              "residue": "3",
+              "modulus": "4"
+            }
+          ]
+        },
+        {
+          "prime": "3",
+          "demand": 1,
+          "cuts": [
+            {
+              "cut": 1,
+              "residue": "2",
+              "modulus": "3"
+            }
+          ]
+        },
+        {
+          "prime": "7",
+          "demand": 3,
+          "cuts": [
+            {
+              "cut": 6,
+              "residue": "106674",
+              "modulus": "117649"
+            },
+            {
+              "cut": 7,
+              "residue": "694919",
+              "modulus": "823543"
+            },
+            {
+              "cut": 10,
+              "residue": "208227755",
+              "modulus": "282475249"
+            }
+          ]
+        }
+      ],
+      "census": [
+        {
+          "factor": 1,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        },
+        {
+          "factor": 2,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        },
+        {
+          "factor": 3,
+          "unitClasses": 32,
+          "badCounts": [
+            0,
+            0
+          ]
+        },
+        {
+          "factor": 4,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        },
+        {
+          "factor": 5,
+          "unitClasses": 32,
+          "badCounts": [
+            0,
+            0
+          ]
+        },
+        {
+          "factor": 6,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        },
+        {
+          "factor": 7,
+          "unitClasses": 32,
+          "badCounts": [
+            32,
+            16
+          ]
+        },
+        {
+          "factor": 8,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        },
+        {
+          "factor": 9,
+          "unitClasses": 32,
+          "badCounts": [
+            16,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "rationalBounds": {
+    "I6": "<43/10000",
+    "I8": "<84/100000",
+    "quartic": "<37/100",
+    "cubic": "<391/400"
+  },
+  "floatingDiagnostics": {
+    "C4": 0.3682178646221845,
+    "C3": 0.9754639925748055
+  }
+}

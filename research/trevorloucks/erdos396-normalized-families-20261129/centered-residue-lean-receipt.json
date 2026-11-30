@@ -1,0 +1,66 @@
+{
+  "scope": "Two local exact carry/count equivalences. Taylor coefficient bounds and density claims remain written proofs.",
+  "checkedAt": "2026-11-30T03:42:36.535Z",
+  "pins": {
+    "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "toolchain": "leanprover/lean4:v4.33.1"
+  },
+  "sources": [
+    {
+      "name": "CenteredResidueCarry.lean",
+      "sourceSha256": "ec1ecd4c549987dd046e10a10056e1095d06e1db9d50d4ee9deeadb098d569ad",
+      "stagedSha256": "ec1ecd4c549987dd046e10a10056e1095d06e1db9d50d4ee9deeadb098d569ad"
+    },
+    {
+      "name": "CenteredResidueAudit.lean",
+      "sourceSha256": "9b03530f1545dbf434c6bfd921128c4b55fdc38c289de11b610dd9d7fb0b52b1",
+      "stagedSha256": "9b03530f1545dbf434c6bfd921128c4b55fdc38c289de11b610dd9d7fb0b52b1"
+    }
+  ],
+  "checks": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/SignedTaylorCheck/CenteredResidueCarry.olean",
+        "SignedTaylorCheck/CenteredResidueCarry.lean"
+      ],
+      "exitCode": 0,
+      "durationMs": 6078
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "SignedTaylorCheck/CenteredResidueAudit.lean"
+      ],
+      "exitCode": 0,
+      "durationMs": 2608
+    }
+  ],
+  "axiomAudits": [
+    {
+      "theorem": "Erdos396CenteredResidue.carry_iff_negative_centered",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "Erdos396CenteredResidue.centralBinom_valuation_eq_negative_centered_count",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "allPassed": true
+}

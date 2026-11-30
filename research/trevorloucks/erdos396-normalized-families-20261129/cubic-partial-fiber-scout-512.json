@@ -1,0 +1,223 @@
+{
+  "height": 512,
+  "records": 131585,
+  "groups": 17173,
+  "threeAPs": 281,
+  "symmetricThreeAPs": 281,
+  "nonSymmetricThreeAPs": 0,
+  "rootSearches": 562,
+  "integerFourthRootSearchBound": 1024,
+  "exhaustiveAtHeight": true,
+  "examplesOfThreeFibers": [
+    {
+      "N": 49,
+      "products": [
+        -120,
+        0,
+        120
+      ],
+      "roots": [
+        [
+          -8,
+          3,
+          5
+        ],
+        [
+          -7,
+          0,
+          7
+        ],
+        [
+          -5,
+          -3,
+          8
+        ]
+      ]
+    },
+    {
+      "N": 169,
+      "products": [
+        -840,
+        0,
+        840
+      ],
+      "roots": [
+        [
+          -15,
+          7,
+          8
+        ],
+        [
+          -13,
+          0,
+          13
+        ],
+        [
+          -8,
+          -7,
+          15
+        ]
+      ]
+    },
+    {
+      "N": 196,
+      "products": [
+        -960,
+        0,
+        960
+      ],
+      "roots": [
+        [
+          -16,
+          6,
+          10
+        ],
+        [
+          -14,
+          0,
+          14
+        ],
+        [
+          -10,
+          -6,
+          16
+        ]
+      ]
+    },
+    {
+      "N": 361,
+      "products": [
+        -1680,
+        0,
+        1680
+      ],
+      "roots": [
+        [
+          -21,
+          5,
+          16
+        ],
+        [
+          -19,
+          0,
+          19
+        ],
+        [
+          -16,
+          -5,
+          21
+        ]
+      ]
+    },
+    {
+      "N": 441,
+      "products": [
+        -3240,
+        0,
+        3240
+      ],
+      "roots": [
+        [
+          -24,
+          9,
+          15
+        ],
+        [
+          -21,
+          0,
+          21
+        ],
+        [
+          -15,
+          -9,
+          24
+        ]
+      ]
+    },
+    {
+      "N": 676,
+      "products": [
+        -6720,
+        0,
+        6720
+      ],
+      "roots": [
+        [
+          -30,
+          14,
+          16
+        ],
+        [
+          -26,
+          0,
+          26
+        ],
+        [
+          -16,
+          -14,
+          30
+        ]
+      ]
+    },
+    {
+      "N": 784,
+      "products": [
+        -7680,
+        0,
+        7680
+      ],
+      "roots": [
+        [
+          -32,
+          12,
+          20
+        ],
+        [
+          -28,
+          0,
+          28
+        ],
+        [
+          -20,
+          -12,
+          32
+        ]
+      ]
+    },
+    {
+      "N": 961,
+      "products": [
+        -9240,
+        0,
+        9240
+      ],
+      "roots": [
+        [
+          -35,
+          11,
+          24
+        ],
+        [
+          -31,
+          0,
+          31
+        ],
+        [
+          -24,
+          -11,
+          35
+        ]
+      ]
+    }
+  ],
+  "witnesses": [],
+  "elapsedMilliseconds": 21,
+  "memory": {
+    "rss": 54296576,
+    "heapTotal": 9482240,
+    "heapUsed": 3704901,
+    "external": 3541861,
+    "arrayBuffers": 2627888
+  },
+  "limitations": "Bounded centered-integer-root scout; no endpoint brute force and no carry claim. Fourth roots are searched exactly on all three monotone branches within the proven sufficient bound2H."
+}

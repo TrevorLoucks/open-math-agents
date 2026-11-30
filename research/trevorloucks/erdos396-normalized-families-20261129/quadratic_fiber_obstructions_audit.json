@@ -1,0 +1,109 @@
+{
+  "status": "passed",
+  "scope": "Five exact fiber identities, three irreducible quadratics, and certified finite totient enumeration; no general family search.",
+  "identities": [
+    {
+      "row": 0,
+      "coefficients": [
+        "60",
+        "-31",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "row": 1,
+      "coefficients": [
+        "30",
+        "-31",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "row": 2,
+      "coefficients": [
+        "0",
+        "-31",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "row": 3,
+      "coefficients": [
+        "-30",
+        "-31",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "row": 4,
+      "coefficients": [
+        "-60",
+        "-31",
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "discriminants": [
+    76,
+    124,
+    76
+  ],
+  "totient_bound_16": {
+    "complete_search_limit": 512,
+    "values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      40,
+      42,
+      48,
+      60
+    ],
+    "maximum": 60
+  },
+  "totient_bound_4": {
+    "complete_search_limit": 32,
+    "values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12
+    ],
+    "maximum": 12
+  }
+}

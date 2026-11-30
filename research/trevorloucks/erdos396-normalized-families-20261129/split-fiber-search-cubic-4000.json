@@ -1,0 +1,25 @@
+{
+  "kind": "cubic",
+  "degree": 3,
+  "height": 4000,
+  "rootMultisetsAllowRepetitions": true,
+  "quarticSymmetryReduction": null,
+  "records": 8004001,
+  "estimatedRecordBytes": 144072018,
+  "groupsExamined": 2260303,
+  "eligibleGroups": 1115655,
+  "maxGroup": 36,
+  "pairsChecked": 2585445,
+  "exhaustiveAtThisHeight": true,
+  "status": "No witness in the stated bounded scout",
+  "witnesses": [],
+  "elapsedMilliseconds": 1885,
+  "memory": {
+    "rss": 666021888,
+    "heapTotal": 423226368,
+    "heapUsed": 208352388,
+    "external": 208206820,
+    "arrayBuffers": 208072406
+  },
+  "limitations": "A negative result is only a bounded integer-root search after centering. Rational centering can enlarge a required root height. No nonexistence theorem is asserted."
+}

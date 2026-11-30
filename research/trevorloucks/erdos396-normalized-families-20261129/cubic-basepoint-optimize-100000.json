@@ -1,0 +1,1473 @@
+{
+  "status": "bounded exact finite-phase optimization",
+  "limit": 100000,
+  "roots": [
+    -8,
+    3,
+    5,
+    -7,
+    0,
+    7,
+    -5,
+    -3,
+    8
+  ],
+  "smoothPrimes": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "admissibleBasepoints": 37496,
+  "distinctCoefficientPhaseStates": 17348,
+  "profileCacheSize": 1371,
+  "unitClasses": 32,
+  "baseline": {
+    "basepoint": 318815,
+    "badCounts": [
+      128,
+      64
+    ],
+    "badProportions": [
+      "4/1",
+      "2/1"
+    ]
+  },
+  "scoreDefinition": "Numerical ranking only: B2*(log(6/5)/8+log(10/9)/4)+B23*log(2)/2; not a proof of an analytic density bound.",
+  "pareto": [
+    {
+      "bad": [
+        32,
+        16
+      ],
+      "basepoints": 833,
+      "distinctStates": 303,
+      "examples": [
+        83,
+        203,
+        323,
+        443,
+        563
+      ],
+      "badProportions": [
+        "1/1",
+        "1/2"
+      ],
+      "rankingScore": 0.22241711865368724
+    }
+  ],
+  "scoreDistribution": [
+    {
+      "bad": [
+        32,
+        16
+      ],
+      "basepoints": 833,
+      "distinctStates": 303,
+      "examples": [
+        83,
+        203,
+        323,
+        443,
+        563
+      ]
+    },
+    {
+      "bad": [
+        64,
+        32
+      ],
+      "basepoints": 833,
+      "distinctStates": 586,
+      "examples": [
+        72,
+        192,
+        312,
+        432,
+        552
+      ]
+    },
+    {
+      "bad": [
+        80,
+        40
+      ],
+      "basepoints": 3332,
+      "distinctStates": 1997,
+      "examples": [
+        57,
+        77,
+        80,
+        88,
+        177
+      ]
+    },
+    {
+      "bad": [
+        64,
+        48
+      ],
+      "basepoints": 833,
+      "distinctStates": 316,
+      "examples": [
+        67,
+        187,
+        307,
+        427,
+        547
+      ]
+    },
+    {
+      "bad": [
+        96,
+        48
+      ],
+      "basepoints": 2500,
+      "distinctStates": 971,
+      "examples": [
+        23,
+        73,
+        85,
+        143,
+        193
+      ]
+    },
+    {
+      "bad": [
+        112,
+        56
+      ],
+      "basepoints": 2500,
+      "distinctStates": 1101,
+      "examples": [
+        15,
+        75,
+        117,
+        135,
+        195
+      ]
+    },
+    {
+      "bad": [
+        96,
+        64
+      ],
+      "basepoints": 833,
+      "distinctStates": 390,
+      "examples": [
+        93,
+        213,
+        333,
+        453,
+        573
+      ]
+    },
+    {
+      "bad": [
+        128,
+        64
+      ],
+      "basepoints": 3334,
+      "distinctStates": 1826,
+      "examples": [
+        13,
+        25,
+        95,
+        120,
+        133
+      ]
+    },
+    {
+      "bad": [
+        160,
+        64
+      ],
+      "basepoints": 833,
+      "distinctStates": 216,
+      "examples": [
+        87,
+        207,
+        327,
+        447,
+        567
+      ]
+    },
+    {
+      "bad": [
+        144,
+        72
+      ],
+      "basepoints": 2500,
+      "distinctStates": 1203,
+      "examples": [
+        17,
+        103,
+        123,
+        137,
+        223
+      ]
+    },
+    {
+      "bad": [
+        176,
+        72
+      ],
+      "basepoints": 2499,
+      "distinctStates": 1033,
+      "examples": [
+        55,
+        112,
+        115,
+        175,
+        232
+      ]
+    },
+    {
+      "bad": [
+        128,
+        80
+      ],
+      "basepoints": 833,
+      "distinctStates": 127,
+      "examples": [
+        127,
+        247,
+        367,
+        487,
+        607
+      ]
+    },
+    {
+      "bad": [
+        160,
+        80
+      ],
+      "basepoints": 2500,
+      "distinctStates": 1277,
+      "examples": [
+        35,
+        97,
+        107,
+        155,
+        217
+      ]
+    },
+    {
+      "bad": [
+        192,
+        80
+      ],
+      "basepoints": 833,
+      "distinctStates": 130,
+      "examples": [
+        113,
+        233,
+        353,
+        473,
+        593
+      ]
+    },
+    {
+      "bad": [
+        144,
+        88
+      ],
+      "basepoints": 2499,
+      "distinctStates": 1043,
+      "examples": [
+        65,
+        125,
+        128,
+        185,
+        245
+      ]
+    },
+    {
+      "bad": [
+        176,
+        88
+      ],
+      "basepoints": 2499,
+      "distinctStates": 1098,
+      "examples": [
+        45,
+        63,
+        105,
+        165,
+        183
+      ]
+    },
+    {
+      "bad": [
+        160,
+        96
+      ],
+      "basepoints": 834,
+      "distinctStates": 209,
+      "examples": [
+        33,
+        153,
+        273,
+        393,
+        513
+      ]
+    },
+    {
+      "bad": [
+        192,
+        96
+      ],
+      "basepoints": 833,
+      "distinctStates": 331,
+      "examples": [
+        47,
+        167,
+        287,
+        407,
+        527
+      ]
+    },
+    {
+      "bad": [
+        224,
+        96
+      ],
+      "basepoints": 834,
+      "distinctStates": 390,
+      "examples": [
+        27,
+        147,
+        267,
+        387,
+        507
+      ]
+    },
+    {
+      "bad": [
+        208,
+        104
+      ],
+      "basepoints": 2501,
+      "distinctStates": 1607,
+      "examples": [
+        32,
+        40,
+        43,
+        152,
+        160
+      ]
+    },
+    {
+      "bad": [
+        224,
+        112
+      ],
+      "basepoints": 1667,
+      "distinctStates": 879,
+      "examples": [
+        37,
+        48,
+        157,
+        168,
+        277
+      ]
+    },
+    {
+      "bad": [
+        256,
+        112
+      ],
+      "basepoints": 833,
+      "distinctStates": 315,
+      "examples": [
+        53,
+        173,
+        293,
+        413,
+        533
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "basepoint": 83,
+      "step": "21168000",
+      "baseEndpoint": "4732",
+      "nPolynomial": [
+        "4732",
+        "3637015200",
+        "929774764800000",
+        "79042057113600000000"
+      ],
+      "rowCoefficients": [
+        "28",
+        "3",
+        "10"
+      ],
+      "badCounts": [
+        32,
+        16
+      ],
+      "badProportions": [
+        "1/1",
+        "1/2"
+      ],
+      "factors": [
+        {
+          "root": -8,
+          "f": 7,
+          "b": 13,
+          "Amod": [
+            41,
+            24,
+            103
+          ],
+          "c": [
+            43,
+            103
+          ],
+          "bad": [
+            16,
+            8
+          ],
+          "badClasses": [
+            [
+              1,
+              11,
+              19,
+              29,
+              31,
+              41,
+              49,
+              59,
+              61,
+              71,
+              79,
+              89,
+              91,
+              101,
+              109,
+              119
+            ],
+            [
+              11,
+              19,
+              41,
+              49,
+              61,
+              89,
+              91,
+              119
+            ]
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "1001",
+            "-1176",
+            "343"
+          ],
+          "q0": "13",
+          "slope": "3024000",
+          "intercept": "13"
+        },
+        {
+          "root": 3,
+          "f": 80,
+          "b": 1,
+          "Amod": [
+            40,
+            0,
+            80
+          ],
+          "c": [
+            80,
+            80
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            1
+          ],
+          "A": [
+            "-1760",
+            "57600",
+            "512000"
+          ],
+          "q0": "1",
+          "slope": "264600",
+          "intercept": "1"
+        },
+        {
+          "root": 5,
+          "f": 6,
+          "b": 13,
+          "Amod": [
+            36,
+            60,
+            96
+          ],
+          "c": [
+            108,
+            96
+          ],
+          "bad": [
+            16,
+            8
+          ],
+          "badClasses": [
+            [
+              7,
+              13,
+              17,
+              23,
+              37,
+              43,
+              47,
+              53,
+              67,
+              73,
+              77,
+              83,
+              97,
+              103,
+              107,
+              113
+            ],
+            [
+              7,
+              17,
+              37,
+              47,
+              67,
+              77,
+              97,
+              107
+            ]
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "156",
+            "540",
+            "216"
+          ],
+          "q0": "13",
+          "slope": "3528000",
+          "intercept": "13"
+        },
+        {
+          "root": -7,
+          "f": 90,
+          "b": 1,
+          "Amod": [
+            60,
+            60,
+            0
+          ],
+          "c": [
+            60,
+            0
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "8820",
+            "-170100",
+            "729000"
+          ],
+          "q0": "1",
+          "slope": "235200",
+          "intercept": "1"
+        },
+        {
+          "root": 0,
+          "f": 1,
+          "b": 83,
+          "Amod": [
+            71,
+            0,
+            1
+          ],
+          "c": [
+            83,
+            1
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            -1
+          ],
+          "A": [
+            "-49",
+            "0",
+            "1"
+          ],
+          "q0": "83",
+          "slope": "21168000",
+          "intercept": "83"
+        },
+        {
+          "root": 7,
+          "f": 4,
+          "b": 19,
+          "Amod": [
+            32,
+            96,
+            64
+          ],
+          "c": [
+            112,
+            64
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "392",
+            "336",
+            "64"
+          ],
+          "q0": "19",
+          "slope": "5292000",
+          "intercept": "19"
+        },
+        {
+          "root": -5,
+          "f": 8,
+          "b": 11,
+          "Amod": [
+            88,
+            0,
+            32
+          ],
+          "c": [
+            112,
+            32
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "208",
+            "-960",
+            "512"
+          ],
+          "q0": "11",
+          "slope": "2646000",
+          "intercept": "11"
+        },
+        {
+          "root": -3,
+          "f": 2,
+          "b": 43,
+          "Amod": [
+            76,
+            84,
+            8
+          ],
+          "c": [
+            68,
+            8
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            -1
+          ],
+          "A": [
+            "-44",
+            "-36",
+            "8"
+          ],
+          "q0": "43",
+          "slope": "10584000",
+          "intercept": "43"
+        },
+        {
+          "root": 8,
+          "f": 75,
+          "b": 1,
+          "Amod": [
+            45,
+            0,
+            75
+          ],
+          "c": [
+            75,
+            75
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "10725",
+            "135000",
+            "421875"
+          ],
+          "q0": "1",
+          "slope": "282240",
+          "intercept": "1"
+        }
+      ],
+      "preparedParameterOffset": "12520872000",
+      "preparedParameterStride": "62233920000",
+      "preparedNPolynomial": [
+        "155153637516694185336716522418989320284981254404732",
+        "2313533529834729139690627691957866021616995584000000",
+        "11499219911604567270760879508567377182720000000000000",
+        "19051961983723537440901018995916800000000000000000000"
+      ],
+      "preparedFactors": [
+        {
+          "root": -8,
+          "slope": "188195374080000000",
+          "intercept": "37863116928000013"
+        },
+        {
+          "root": 3,
+          "slope": "16467095232000000",
+          "intercept": "3313022731200001"
+        },
+        {
+          "root": 5,
+          "slope": "219561269760000000",
+          "intercept": "44173636416000013"
+        },
+        {
+          "root": -7,
+          "slope": "14637417984000000",
+          "intercept": "2944909094400001"
+        },
+        {
+          "root": 0,
+          "slope": "1317367618560000000",
+          "intercept": "265041818496000083"
+        },
+        {
+          "root": 7,
+          "slope": "329341904640000000",
+          "intercept": "66260454624000019"
+        },
+        {
+          "root": -5,
+          "slope": "164670952320000000",
+          "intercept": "33130227312000011"
+        },
+        {
+          "root": -3,
+          "slope": "658683809280000000",
+          "intercept": "132520909248000043"
+        },
+        {
+          "root": 8,
+          "slope": "17564901580800000",
+          "intercept": "3533890913280001"
+        }
+      ],
+      "fixedPayments": [
+        {
+          "prime": "2",
+          "demand": 3,
+          "derivativeValuation": 5,
+          "parameterInitialPower": 6,
+          "parameterModulus": "512",
+          "parameterResidue": "64",
+          "carryExponents": [
+            12,
+            13,
+            14
+          ],
+          "cuts": [
+            {
+              "exponent": 12,
+              "modulus": "4096",
+              "residue": "2684"
+            },
+            {
+              "exponent": 13,
+              "modulus": "8192",
+              "residue": "6780"
+            },
+            {
+              "exponent": 14,
+              "modulus": "16384",
+              "residue": "14972"
+            }
+          ]
+        },
+        {
+          "prime": "3",
+          "demand": 1,
+          "derivativeValuation": 2,
+          "parameterInitialPower": 3,
+          "parameterModulus": "81",
+          "parameterResidue": "54",
+          "carryExponents": [
+            6
+          ],
+          "cuts": [
+            {
+              "exponent": 6,
+              "modulus": "729",
+              "residue": "601"
+            }
+          ]
+        },
+        {
+          "prime": "5",
+          "demand": 1,
+          "derivativeValuation": 2,
+          "parameterInitialPower": 3,
+          "parameterModulus": "625",
+          "parameterResidue": "125",
+          "carryExponents": [
+            6
+          ],
+          "cuts": [
+            {
+              "exponent": 6,
+              "modulus": "15625",
+              "residue": "14107"
+            }
+          ]
+        },
+        {
+          "prime": "7",
+          "demand": 1,
+          "derivativeValuation": 2,
+          "parameterInitialPower": 3,
+          "parameterModulus": "2401",
+          "parameterResidue": "343",
+          "carryExponents": [
+            6
+          ],
+          "cuts": [
+            {
+              "exponent": 6,
+              "modulus": "117649",
+              "residue": "105574"
+            }
+          ]
+        }
+      ],
+      "admissibility": "All forms are primitive and units at2,3,5,7; each larger prime has at most9 forbidden classes.",
+      "limitation": "Algebra, exact phase counts and fixed-prime preparation only; no analytic density estimate is proved here."
+    },
+    {
+      "basepoint": 203,
+      "step": "148176000",
+      "baseEndpoint": "69630",
+      "nPolynomial": [
+        "69630",
+        "152594114400",
+        "111427344403200000",
+        "27111425589964800000000"
+      ],
+      "rowCoefficients": [
+        "30",
+        "2401",
+        "4"
+      ],
+      "badCounts": [
+        32,
+        16
+      ],
+      "badProportions": [
+        "1/1",
+        "1/2"
+      ],
+      "factors": [
+        {
+          "root": -8,
+          "f": 1,
+          "b": 211,
+          "Amod": [
+            23,
+            96,
+            1
+          ],
+          "c": [
+            67,
+            1
+          ],
+          "bad": [
+            16,
+            8
+          ],
+          "badClasses": [
+            [
+              7,
+              13,
+              17,
+              23,
+              37,
+              43,
+              47,
+              53,
+              67,
+              73,
+              77,
+              83,
+              97,
+              103,
+              107,
+              113
+            ],
+            [
+              13,
+              23,
+              37,
+              47,
+              67,
+              77,
+              103,
+              113
+            ]
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "143",
+            "-24",
+            "1"
+          ],
+          "q0": "91",
+          "slope": "148176000",
+          "intercept": "211"
+        },
+        {
+          "root": 3,
+          "f": 200,
+          "b": 1,
+          "Amod": [
+            40,
+            0,
+            80
+          ],
+          "c": [
+            80,
+            80
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            1
+          ],
+          "A": [
+            "-4400",
+            "360000",
+            "8000000"
+          ],
+          "q0": "1",
+          "slope": "740880",
+          "intercept": "1"
+        },
+        {
+          "root": 5,
+          "f": 18,
+          "b": 11,
+          "Amod": [
+            108,
+            60,
+            72
+          ],
+          "c": [
+            12,
+            72
+          ],
+          "bad": [
+            16,
+            8
+          ],
+          "badClasses": [
+            [
+              1,
+              11,
+              19,
+              29,
+              31,
+              41,
+              49,
+              59,
+              61,
+              71,
+              79,
+              89,
+              91,
+              101,
+              109,
+              119
+            ],
+            [
+              19,
+              29,
+              49,
+              59,
+              79,
+              89,
+              109,
+              119
+            ]
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "468",
+            "4860",
+            "5832"
+          ],
+          "q0": "11",
+          "slope": "8232000",
+          "intercept": "11"
+        },
+        {
+          "root": -7,
+          "f": 210,
+          "b": 1,
+          "Amod": [
+            60,
+            60,
+            0
+          ],
+          "c": [
+            60,
+            0
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "20580",
+            "-926100",
+            "9261000"
+          ],
+          "q0": "1",
+          "slope": "705600",
+          "intercept": "1"
+        },
+        {
+          "root": 0,
+          "f": 7,
+          "b": 29,
+          "Amod": [
+            17,
+            0,
+            103
+          ],
+          "c": [
+            107,
+            103
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            -1
+          ],
+          "A": [
+            "-343",
+            "0",
+            "343"
+          ],
+          "q0": "29",
+          "slope": "21168000",
+          "intercept": "29"
+        },
+        {
+          "root": 7,
+          "f": 196,
+          "b": 1,
+          "Amod": [
+            8,
+            96,
+            16
+          ],
+          "c": [
+            112,
+            16
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "19208",
+            "806736",
+            "7529536"
+          ],
+          "q0": "1",
+          "slope": "756000",
+          "intercept": "1"
+        },
+        {
+          "root": -5,
+          "f": 16,
+          "b": 13,
+          "Amod": [
+            56,
+            0,
+            16
+          ],
+          "c": [
+            88,
+            16
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            -1
+          ],
+          "A": [
+            "416",
+            "-3840",
+            "4096"
+          ],
+          "q0": "13",
+          "slope": "9261000",
+          "intercept": "13"
+        },
+        {
+          "root": -3,
+          "f": 2,
+          "b": 103,
+          "Amod": [
+            76,
+            84,
+            8
+          ],
+          "c": [
+            68,
+            8
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            -1,
+            -1
+          ],
+          "A": [
+            "-44",
+            "-36",
+            "8"
+          ],
+          "q0": "103",
+          "slope": "74088000",
+          "intercept": "103"
+        },
+        {
+          "root": 8,
+          "f": 15,
+          "b": 13,
+          "Amod": [
+            105,
+            0,
+            15
+          ],
+          "c": [
+            75,
+            15
+          ],
+          "bad": [
+            0,
+            0
+          ],
+          "badClasses": [
+            [],
+            []
+          ],
+          "lowerSigns": [
+            1,
+            1
+          ],
+          "A": [
+            "2145",
+            "5400",
+            "3375"
+          ],
+          "q0": "13",
+          "slope": "9878400",
+          "intercept": "13"
+        }
+      ],
+      "preparedParameterOffset": "2992691260944000",
+      "preparedParameterStride": "7321758454080000",
+      "preparedNPolynomial": [
+        "726671455359180481828554819182132851263182820687246342404187993669630",
+        "5333506607630905705152948301149987085614346228618663416778666752000000",
+        "13048672144681967221167094063819854147550384363570359828480000000000000",
+        "10641394568680740892280573571847524080478267742617600000000000000000000"
+      ],
+      "preparedFactors": [
+        {
+          "root": -8,
+          "slope": "1084908880691758080000000",
+          "intercept": "443445020281638144000211"
+        },
+        {
+          "root": 3,
+          "slope": "5424544403458790400000",
+          "intercept": "2217225101408190720001"
+        },
+        {
+          "root": 5,
+          "slope": "60272715593986560000000",
+          "intercept": "24635834460091008000011"
+        },
+        {
+          "root": -7,
+          "slope": "5166232765198848000000",
+          "intercept": "2111642953722086400001"
+        },
+        {
+          "root": 0,
+          "slope": "154986982955965440000000",
+          "intercept": "63349288611662592000029"
+        },
+        {
+          "root": 7,
+          "slope": "5535249391284480000000",
+          "intercept": "2262474593273664000001"
+        },
+        {
+          "root": -5,
+          "slope": "67806805043234880000000",
+          "intercept": "27715313767602384000013"
+        },
+        {
+          "root": -3,
+          "slope": "542454440345879040000000",
+          "intercept": "221722510140819072000103"
+        },
+        {
+          "root": 8,
+          "slope": "72327258712783872000000",
+          "intercept": "29563001352109209600013"
+        }
+      ],
+      "fixedPayments": [
+        {
+          "prime": "2",
+          "demand": 3,
+          "derivativeValuation": 5,
+          "parameterInitialPower": 6,
+          "parameterModulus": "512",
+          "parameterResidue": "128",
+          "carryExponents": [
+            12,
+            13,
+            14
+          ],
+          "cuts": [
+            {
+              "exponent": 12,
+              "modulus": "4096",
+              "residue": "4094"
+            },
+            {
+              "exponent": 13,
+              "modulus": "8192",
+              "residue": "8190"
+            },
+            {
+              "exponent": 14,
+              "modulus": "16384",
+              "residue": "16382"
+            }
+          ]
+        },
+        {
+          "prime": "3",
+          "demand": 1,
+          "derivativeValuation": 2,
+          "parameterInitialPower": 3,
+          "parameterModulus": "81",
+          "parameterResidue": "54",
+          "carryExponents": [
+            6
+          ],
+          "cuts": [
+            {
+              "exponent": 6,
+              "modulus": "729",
+              "residue": "618"
+            }
+          ]
+        },
+        {
+          "prime": "5",
+          "demand": 1,
+          "derivativeValuation": 2,
+          "parameterInitialPower": 3,
+          "parameterModulus": "625",
+          "parameterResidue": "250",
+          "carryExponents": [
+            6
+          ],
+          "cuts": [
+            {
+              "exponent": 6,
+              "modulus": "15625",
+              "residue": "13380"
+            }
+          ]
+        },
+        {
+          "prime": "7",
+          "demand": 4,
+          "derivativeValuation": 5,
+          "parameterInitialPower": 6,
+          "parameterModulus": "282475249",
+          "parameterResidue": "173532275",
+          "carryExponents": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "cuts": [
+            {
+              "exponent": 12,
+              "modulus": "13841287201",
+              "residue": "11864030088"
+            },
+            {
+              "exponent": 13,
+              "modulus": "96889010407",
+              "residue": "94911753294"
+            },
+            {
+              "exponent": 14,
+              "modulus": "678223072849",
+              "residue": "676245815736"
+            },
+            {
+              "exponent": 15,
+              "modulus": "4747561509943",
+              "residue": "4745584252830"
+            }
+          ]
+        }
+      ],
+      "admissibility": "All forms are primitive and units at2,3,5,7; each larger prime has at most9 forbidden classes.",
+      "limitation": "Algebra, exact phase counts and fixed-prime preparation only; no analytic density estimate is proved here."
+    }
+  ],
+  "elapsedMilliseconds": 181,
+  "memory": {
+    "rss": 50786304,
+    "heapTotal": 10525696,
+    "heapUsed": 7204490,
+    "external": 2356858,
+    "arrayBuffers": 0
+  }
+}

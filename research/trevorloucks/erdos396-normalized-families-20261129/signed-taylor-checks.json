@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "signedCases": 18744,
+  "zeroCarryObstructionCases": 2904,
+  "chebyshevCases": 61,
+  "progressionCases": 10608,
+  "sourceSha256": "ce2de66e49c6f179d07a4dccbf38d6871bc618089dc7fdbedd24e9521627036a",
+  "scope": "Finite exact validation only. Density and polynomial-divisibility theorems have written proofs."
+}

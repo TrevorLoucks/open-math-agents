@@ -1,0 +1,4 @@
+import SignedTaylorCheck.CenteredResidueCarry
+
+#print axioms Erdos396CenteredResidue.carry_iff_negative_centered
+#print axioms Erdos396CenteredResidue.centralBinom_valuation_eq_negative_centered_count
